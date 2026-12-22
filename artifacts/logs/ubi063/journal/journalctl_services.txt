@@ -1,0 +1,102 @@
+Dec 22 00:24:05 debian sshd-session[1845]: Accepted publickey for root from 192.168.56.1 port 48077 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:24:05 debian sshd-session[1845]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:24:05 debian sshd-session[1845]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:24:05 debian sshd-session[1856]: Accepted publickey for user from 192.168.56.1 port 48078 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:24:05 debian sshd-session[1856]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
+Dec 22 00:24:05 debian sshd-session[1856]: pam_unix(sshd:session): session closed for user user
+Dec 22 00:24:12 debian sshd-session[1868]: Accepted publickey for root from 192.168.56.1 port 34829 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:24:12 debian sshd-session[1868]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:24:32 debian sshd-session[1879]: Accepted publickey for root from 192.168.56.1 port 37869 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:24:32 debian sshd-session[1879]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:25:13 debian sshd-session[1891]: Accepted publickey for root from 192.168.56.1 port 20665 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:25:13 debian sshd-session[1891]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:25:27 debian sshd-session[1905]: Accepted publickey for root from 192.168.56.1 port 20669 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:25:27 debian sshd-session[1905]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:26:22 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
+Dec 22 00:26:22 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
+Dec 22 00:26:37 debian sshd-session[5214]: Accepted publickey for root from 192.168.56.1 port 17977 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:26:37 debian sshd-session[5214]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:26:51 debian sshd-session[5879]: Accepted publickey for root from 192.168.56.1 port 30422 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:26:51 debian sshd-session[5879]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:26:51 debian sshd-session[5879]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:27:06 debian sshd-session[5923]: Accepted publickey for user from 192.168.56.1 port 28435 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:27:06 debian sshd-session[5923]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
+Dec 22 00:28:04 debian sshd-session[5958]: Accepted publickey for root from 192.168.56.1 port 50315 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:28:04 debian sshd-session[5958]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:28:12 debian sshd-session[5973]: Accepted publickey for root from 192.168.56.1 port 50322 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:28:12 debian sshd-session[5973]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:28:21 debian sshd-session[5999]: Accepted publickey for root from 192.168.56.1 port 11520 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:28:21 debian sshd-session[5999]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:28:31 debian sshd-session[6026]: Accepted publickey for dev from 192.168.56.1 port 25758 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:28:31 debian sshd-session[6026]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
+Dec 22 00:29:04 debian sshd-session[6059]: Accepted publickey for dev from 192.168.56.1 port 4620 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:29:04 debian sshd-session[6059]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
+Dec 22 00:29:15 debian sshd-session[6076]: Accepted publickey for dev from 192.168.56.1 port 22095 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:29:15 debian sshd-session[6076]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
+Dec 22 00:29:23 debian sshd-session[6091]: Accepted publickey for dev from 192.168.56.1 port 22096 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:29:23 debian sshd-session[6091]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
+Dec 22 00:29:34 debian sshd-session[6113]: Accepted publickey for dev from 192.168.56.1 port 43246 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:29:34 debian sshd-session[6113]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
+Dec 22 00:29:44 debian sshd-session[6132]: Accepted publickey for dev from 192.168.56.1 port 4237 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:29:44 debian sshd-session[6132]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
+Dec 22 00:30:12 debian sshd-session[6150]: Accepted publickey for dev from 192.168.56.1 port 5017 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:30:12 debian sshd-session[6150]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
+Dec 22 00:30:23 debian sshd-session[6167]: Accepted publickey for dev from 192.168.56.1 port 45914 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:30:23 debian sshd-session[6167]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
+Dec 22 00:30:36 debian sshd-session[6184]: Accepted publickey for root from 192.168.56.1 port 1757 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:30:36 debian sshd-session[6184]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:30:45 debian sshd-session[6198]: Accepted publickey for root from 192.168.56.1 port 1758 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:30:45 debian sshd-session[6198]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:30:59 debian sshd-session[6213]: Accepted publickey for root from 192.168.56.1 port 8387 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:30:59 debian sshd-session[6213]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:30:59 debian sshd-session[6213]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:30:59 debian sshd-session[6227]: Accepted publickey for root from 192.168.56.1 port 8388 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:30:59 debian sshd-session[6227]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:30:59 debian sshd-session[6227]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:30:59 debian sshd-session[6238]: Accepted publickey for root from 192.168.56.1 port 8389 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:30:59 debian sshd-session[6238]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:30:59 debian sshd-session[6238]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:00 debian sshd-session[6248]: Accepted publickey for root from 192.168.56.1 port 8390 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:00 debian sshd-session[6248]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:00 debian sshd-session[6248]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:00 debian sshd-session[6258]: Accepted publickey for root from 192.168.56.1 port 8391 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:00 debian sshd-session[6258]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:00 debian sshd-session[6258]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:00 debian sshd-session[6268]: Accepted publickey for root from 192.168.56.1 port 8392 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:00 debian sshd-session[6268]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:00 debian sshd-session[6268]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:00 debian sshd-session[6278]: Accepted publickey for root from 192.168.56.1 port 8393 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:00 debian sshd-session[6278]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:00 debian sshd-session[6278]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:00 debian sshd-session[6288]: Accepted publickey for root from 192.168.56.1 port 8394 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:00 debian sshd-session[6288]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:00 debian sshd-session[6288]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:01 debian sshd-session[6298]: Accepted publickey for root from 192.168.56.1 port 8395 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:01 debian sshd-session[6298]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:01 debian sshd-session[6298]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:01 debian sshd-session[6308]: Accepted publickey for root from 192.168.56.1 port 8396 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:01 debian sshd-session[6308]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:01 debian sshd-session[6308]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:01 debian sshd-session[6318]: Accepted publickey for root from 192.168.56.1 port 8397 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:01 debian sshd-session[6318]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:01 debian sshd-session[6318]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:01 debian sshd-session[6328]: Accepted publickey for root from 192.168.56.1 port 8398 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:01 debian sshd-session[6328]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:01 debian sshd-session[6328]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:02 debian sshd-session[6338]: Accepted publickey for root from 192.168.56.1 port 8399 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:02 debian sshd-session[6338]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:02 debian sshd-session[6338]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:02 debian sshd-session[6348]: Accepted publickey for root from 192.168.56.1 port 8401 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:02 debian sshd-session[6348]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:02 debian sshd-session[6348]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:02 debian sshd-session[6358]: Accepted publickey for root from 192.168.56.1 port 8402 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:02 debian sshd-session[6358]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:02 debian sshd-session[6358]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:02 debian sshd-session[6368]: Accepted publickey for root from 192.168.56.1 port 8403 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:02 debian sshd-session[6368]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:03 debian sshd-session[6368]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:03 debian sshd-session[6378]: Accepted publickey for root from 192.168.56.1 port 8404 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:03 debian sshd-session[6378]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 22 00:31:03 debian sshd-session[6378]: pam_unix(sshd:session): session closed for user root
+Dec 22 00:31:03 debian sshd-session[6388]: Accepted publickey for root from 192.168.56.1 port 8405 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
+Dec 22 00:31:03 debian sshd-session[6388]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
