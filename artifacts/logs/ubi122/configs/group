@@ -18,7 +18,7 @@ voice:x:22:
 cdrom:x:24:user
 floppy:x:25:user
 tape:x:26:
-sudo:x:27:user
+sudo:x:27:user,sysadmin
 audio:x:29:user
 dip:x:30:user
 www-data:x:33:
@@ -50,6 +50,7 @@ messagebus:x:990:
 _ssh:x:102:
 bluetooth:x:103:user
 user:x:1000:
+sysadmin:x:2000:
 ssl-cert:x:104:postgres
 postgres:x:105:
 developer:x:1001:

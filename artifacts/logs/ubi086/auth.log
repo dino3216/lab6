@@ -1,52 +1,145 @@
-2026-12-23T05:23:04.276063-05:00 debian sudo:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/truncate -s 0 /var/log/postgresql/postgresql-17-main.log
-2026-12-23T05:23:04.277579-05:00 debian sudo: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-2026-12-23T05:23:04.285530-05:00 debian sudo: pam_unix(sudo:session): session closed for user postgres
-2026-12-23T05:23:06.259232-05:00 debian sshd-session[1789]: Received disconnect from 192.168.56.1 port 15119:11: disconnected by user
-2026-12-23T05:23:06.259561-05:00 debian sshd-session[1789]: Disconnected from user root 192.168.56.1 port 15119
-2026-12-23T05:23:06.261950-05:00 debian sshd-session[1782]: pam_unix(sshd:session): session closed for user root
-2026-12-23T05:23:06.277895-05:00 debian systemd-logind[661]: Session 14 logged out. Waiting for processes to exit.
-2026-12-23T05:23:06.282212-05:00 debian systemd-logind[661]: Removed session 14.
-2026-12-23T05:23:10.750955-05:00 debian sshd-session[1860]: Accepted publickey for root from 192.168.56.1 port 3773 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-2026-12-23T05:23:10.752701-05:00 debian sshd-session[1860]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-2026-12-23T05:23:10.784134-05:00 debian systemd-logind[661]: New session 15 of user root.
-2026-12-23T05:23:23.664166-05:00 debian usermod[1876]: change user 'operator' password
-2026-12-23T05:23:34.529052-05:00 debian sudo:     root : TTY=pts/7 ; PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'ALTER ROLE lab6_operator PASSWORD \'Lab6NewDbPass2026\';'
-2026-12-23T05:23:34.543653-05:00 debian sudo: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-2026-12-23T05:23:34.655736-05:00 debian sudo: pam_unix(sudo:session): session closed for user postgres
-2026-12-23T05:23:48.067752-05:00 debian sshd-session[1896]: Accepted publickey for root from 192.168.56.1 port 23382 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-2026-12-23T05:23:48.071842-05:00 debian sshd-session[1896]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-2026-12-23T05:23:48.105624-05:00 debian systemd-logind[661]: New session 16 of user root.
-2026-12-23T05:23:59.818145-05:00 debian sshd-session[1909]: Accepted publickey for operator from 192.168.56.108 port 43262 ssh2: ED25519 SHA256:84/oTtJkUTXvgdfNFeTTaig/C+hup1o8i94BbWxiCu8
-2026-12-23T05:23:59.819060-05:00 debian sshd-session[1909]: pam_unix(sshd:session): session opened for user operator(uid=1001) by operator(uid=0)
-2026-12-23T05:23:59.869717-05:00 debian systemd-logind[661]: New session 17 of user operator.
-2026-12-23T05:24:00.005453-05:00 debian (systemd): pam_unix(systemd-user:session): session opened for user operator(uid=1001) by operator(uid=0)
-2026-12-23T05:24:00.017562-05:00 debian systemd-logind[661]: New session 18 of user operator.
-2026-12-23T05:24:00.487439-05:00 debian sshd-session[1932]: Received disconnect from 192.168.56.108 port 43262:11: disconnected by user
-2026-12-23T05:24:00.489720-05:00 debian sshd-session[1932]: Disconnected from user operator 192.168.56.108 port 43262
-2026-12-23T05:24:00.490052-05:00 debian sshd-session[1909]: pam_unix(sshd:session): session closed for user operator
-2026-12-23T05:24:00.515925-05:00 debian systemd-logind[661]: Session 17 logged out. Waiting for processes to exit.
-2026-12-23T05:24:00.518796-05:00 debian systemd-logind[661]: Removed session 17.
-2026-12-23T05:24:10.764410-05:00 debian (sd-pam): pam_unix(systemd-user:session): session closed for user operator
-2026-12-23T05:24:10.766915-05:00 debian systemd-logind[661]: Removed session 18.
-2026-12-23T05:24:11.148233-05:00 debian sshd-session[1950]: Accepted publickey for root from 192.168.56.1 port 14066 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-2026-12-23T05:24:11.152646-05:00 debian sshd-session[1950]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-2026-12-23T05:24:11.170428-05:00 debian systemd-logind[661]: New session 19 of user root.
-2026-12-23T05:24:11.323183-05:00 debian sshd-session[1957]: Received disconnect from 192.168.56.1 port 14066:11: disconnected by user
-2026-12-23T05:24:11.327566-05:00 debian sshd-session[1957]: Disconnected from user root 192.168.56.1 port 14066
-2026-12-23T05:24:11.327858-05:00 debian sshd-session[1950]: pam_unix(sshd:session): session closed for user root
-2026-12-23T05:24:11.346054-05:00 debian systemd-logind[661]: Session 19 logged out. Waiting for processes to exit.
-2026-12-23T05:24:11.357664-05:00 debian systemd-logind[661]: Removed session 19.
-2026-12-23T05:24:17.527690-05:00 debian sshd-session[1969]: Accepted publickey for root from 192.168.56.1 port 59672 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-2026-12-23T05:24:17.532251-05:00 debian sshd-session[1969]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-2026-12-23T05:24:17.558916-05:00 debian systemd-logind[661]: New session 20 of user root.
-2026-12-23T05:24:33.137955-05:00 debian sshd-session[1983]: Accepted publickey for root from 192.168.56.1 port 50580 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-2026-12-23T05:24:33.143560-05:00 debian sshd-session[1983]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-2026-12-23T05:24:33.162739-05:00 debian systemd-logind[661]: New session 21 of user root.
-2026-12-23T05:25:02.007042-05:00 debian CRON[2018]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
-2026-12-23T05:25:02.024681-05:00 debian CRON[2018]: pam_unix(cron:session): session closed for user root
-2026-12-23T05:25:02.394633-05:00 debian sshd-session[2017]: Accepted publickey for root from 192.168.56.1 port 25495 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-2026-12-23T05:25:02.399010-05:00 debian sshd-session[2017]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-2026-12-23T05:25:02.431828-05:00 debian systemd-logind[661]: New session 23 of user root.
-2026-12-23T05:25:26.626199-05:00 debian sshd-session[2040]: Accepted publickey for root from 192.168.56.1 port 16286 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-2026-12-23T05:25:26.632877-05:00 debian sshd-session[2040]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-2026-12-23T05:25:26.656047-05:00 debian systemd-logind[661]: New session 24 of user root.
+2026-12-23T06:17:03.419556-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:03.448880-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=postgres ; COMMAND=/usr/bin/truncate -s 0 /var/log/postgresql/postgresql-17-main.log
+2026-12-23T06:17:03.449356-05:00 debian sudo: pam_unix(sudo:session): session opened for user postgres(uid=101) by sysadmin(uid=2000)
+2026-12-23T06:17:03.453836-05:00 debian sudo: pam_unix(sudo:session): session closed for user postgres
+2026-12-23T06:17:03.478507-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/rm -f /home/sysadmin/.bash_history
+2026-12-23T06:17:03.480523-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:03.485748-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:03.511347-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/systemctl start auditd
+2026-12-23T06:17:03.512579-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:03.761990-05:00 debian CRON[1719]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T06:17:03.774024-05:00 debian CRON[1719]: pam_unix(cron:session): session closed for user root
+2026-12-23T06:17:03.863434-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:03.889709-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/systemctl restart rsyslog
+2026-12-23T06:17:03.890160-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:04.060813-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:05.355147-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/auditctl -w /etc/passwd -p wa -k lab6_identity
+2026-12-23T06:17:05.359014-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:05.373133-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:05.397252-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/auditctl -w /etc/shadow -p wa -k lab6_identity
+2026-12-23T06:17:05.398221-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:05.407235-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:05.432131-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/auditctl -w /etc/sudoers.d -p wa -k lab6_sudo
+2026-12-23T06:17:05.433545-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:05.442418-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:05.466770-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/auditctl -w /usr/local/bin -p wa -k lab6_bin
+2026-12-23T06:17:05.467566-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:05.475169-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:05.498552-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/auditctl -w /etc/postgresql -p wa -k lab6_pg
+2026-12-23T06:17:05.499046-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:05.508174-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:05.533134-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/auditctl -w /home/operator/.ssh -p wa -k lab6_auth
+2026-12-23T06:17:05.533396-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:05.542595-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:05.548796-05:00 debian sshd-session[1683]: Received disconnect from 192.168.56.1 port 40679:11: disconnected by user
+2026-12-23T06:17:05.549156-05:00 debian sshd-session[1683]: Disconnected from user sysadmin 192.168.56.1 port 40679
+2026-12-23T06:17:05.550718-05:00 debian sshd-session[1676]: pam_unix(sshd:session): session closed for user sysadmin
+2026-12-23T06:17:05.561016-05:00 debian systemd-logind[682]: Session 5 logged out. Waiting for processes to exit.
+2026-12-23T06:17:05.564685-05:00 debian systemd-logind[682]: Removed session 5.
+2026-12-23T06:17:09.322355-05:00 debian sshd-session[1768]: Accepted publickey for sysadmin from 192.168.56.1 port 23510 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+2026-12-23T06:17:09.327182-05:00 debian sshd-session[1768]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+2026-12-23T06:17:09.343718-05:00 debian systemd-logind[682]: New session 7 of user sysadmin.
+2026-12-23T06:17:23.363029-05:00 debian sudo: sysadmin : TTY=pts/1 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/passwd -S operator
+2026-12-23T06:17:23.363490-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:23.380749-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:24.988842-05:00 debian sudo: sysadmin : TTY=pts/1 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/ls -l /home/operator/.ssh/authorized_keys
+2026-12-23T06:17:24.989767-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:17:24.997131-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:17:26.585488-05:00 debian sudo: sysadmin : TTY=pts/1 ; PWD=/home/sysadmin ; USER=postgres ; COMMAND=/usr/bin/psql -c '\\du lab6_operator'
+2026-12-23T06:17:26.585922-05:00 debian sudo: pam_unix(sudo:session): session opened for user postgres(uid=101) by sysadmin(uid=2000)
+2026-12-23T06:17:26.699943-05:00 debian sudo: pam_unix(sudo:session): session closed for user postgres
+2026-12-23T06:17:29.876261-05:00 debian sshd-session[1800]: Accepted publickey for sysadmin from 192.168.56.1 port 38640 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+2026-12-23T06:17:29.877425-05:00 debian sshd-session[1800]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+2026-12-23T06:17:29.890885-05:00 debian systemd-logind[682]: New session 8 of user sysadmin.
+2026-12-23T06:17:50.333410-05:00 debian sshd-session[1817]: Accepted publickey for sysadmin from 192.168.56.1 port 1109 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+2026-12-23T06:17:50.335586-05:00 debian sshd-session[1817]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+2026-12-23T06:17:50.346649-05:00 debian systemd-logind[682]: New session 9 of user sysadmin.
+2026-12-23T06:18:02.825254-05:00 debian sudo: sysadmin : TTY=pts/3 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/systemctl status ssh --no-pager
+2026-12-23T06:18:02.826719-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:18:02.881127-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:18:04.441914-05:00 debian sudo: sysadmin : TTY=pts/3 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/ss -tnp
+2026-12-23T06:18:04.443300-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:18:04.549760-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:18:07.604008-05:00 debian sshd-session[1845]: Accepted publickey for sysadmin from 192.168.56.1 port 31949 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+2026-12-23T06:18:07.607014-05:00 debian sshd-session[1845]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+2026-12-23T06:18:07.625545-05:00 debian systemd-logind[682]: New session 10 of user sysadmin.
+2026-12-23T06:18:46.762178-05:00 debian sshd-session[1861]: Accepted publickey for sysadmin from 192.168.56.1 port 4824 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+2026-12-23T06:18:46.767137-05:00 debian sshd-session[1861]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+2026-12-23T06:18:46.797163-05:00 debian systemd-logind[682]: New session 11 of user sysadmin.
+2026-12-23T06:18:58.929195-05:00 debian sudo: sysadmin : TTY=pts/5 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/grep ^operator: /etc/shadow
+2026-12-23T06:18:58.930154-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:18:58.940539-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:00.849197-05:00 debian sudo: sysadmin : TTY=pts/5 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/usermod -p $6$PnF45EOE/uFS1mN.$97cuFidgT4Epr4DONjHEOmBR5Yx5vCKU5ZflqTA..sJhc4HIycVHyxgPCqaAOWzvO9q6vex9kfV5vyLc71X7w/ operator
+2026-12-23T06:19:00.850264-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:00.885411-05:00 debian usermod[1884]: change user 'operator' password
+2026-12-23T06:19:00.931196-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:06.402369-05:00 debian sudo: sysadmin : TTY=pts/5 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/install -d -m 700 -o operator -g operator /home/operator/.ssh
+2026-12-23T06:19:06.405743-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:06.414491-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:08.239823-05:00 debian sudo: sysadmin : TTY=pts/5 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/tee -a /home/operator/.ssh/authorized_keys
+2026-12-23T06:19:08.240883-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:08.260839-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:10.125929-05:00 debian sudo: sysadmin : TTY=pts/5 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/chown operator:operator /home/operator/.ssh/authorized_keys
+2026-12-23T06:19:10.126559-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:10.145885-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:11.929076-05:00 debian sudo: sysadmin : TTY=pts/5 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/chmod 600 /home/operator/.ssh/authorized_keys
+2026-12-23T06:19:11.929829-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:11.936940-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:13.830123-05:00 debian sudo: sysadmin : TTY=pts/5 ; PWD=/home/sysadmin ; USER=postgres ; COMMAND=/usr/bin/psql -c 'ALTER ROLE lab6_operator PASSWORD \'Lab6NewDbPass2026\';'
+2026-12-23T06:19:13.830956-05:00 debian sudo: pam_unix(sudo:session): session opened for user postgres(uid=101) by sysadmin(uid=2000)
+2026-12-23T06:19:13.951941-05:00 debian sudo: pam_unix(sudo:session): session closed for user postgres
+2026-12-23T06:19:15.679160-05:00 debian sudo: sysadmin : TTY=pts/5 ; PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/grep ^operator: /etc/shadow
+2026-12-23T06:19:15.681601-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:15.692761-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:19.865028-05:00 debian sshd-session[1918]: Accepted publickey for sysadmin from 192.168.56.1 port 6756 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+2026-12-23T06:19:19.872500-05:00 debian sshd-session[1918]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+2026-12-23T06:19:19.894664-05:00 debian systemd-logind[682]: New session 12 of user sysadmin.
+2026-12-23T06:19:32.846569-05:00 debian sshd-session[1933]: Accepted publickey for operator from 192.168.56.108 port 39876 ssh2: ED25519 SHA256:sTFJYpW9zX3z2xHuBra/mOC4iEM5IUurAPJ1qi9Ig04
+2026-12-23T06:19:32.850987-05:00 debian sshd-session[1933]: pam_unix(sshd:session): session opened for user operator(uid=1001) by operator(uid=0)
+2026-12-23T06:19:32.893038-05:00 debian systemd-logind[682]: New session 13 of user operator.
+2026-12-23T06:19:33.008245-05:00 debian (systemd): pam_unix(systemd-user:session): session opened for user operator(uid=1001) by operator(uid=0)
+2026-12-23T06:19:33.017903-05:00 debian systemd-logind[682]: New session 14 of user operator.
+2026-12-23T06:19:33.423918-05:00 debian sshd-session[1957]: Received disconnect from 192.168.56.108 port 39876:11: disconnected by user
+2026-12-23T06:19:33.424781-05:00 debian sshd-session[1957]: Disconnected from user operator 192.168.56.108 port 39876
+2026-12-23T06:19:33.424898-05:00 debian sshd-session[1933]: pam_unix(sshd:session): session closed for user operator
+2026-12-23T06:19:33.445348-05:00 debian systemd-logind[682]: Session 13 logged out. Waiting for processes to exit.
+2026-12-23T06:19:33.450343-05:00 debian systemd-logind[682]: Removed session 13.
+2026-12-23T06:19:44.985803-05:00 debian systemd-logind[682]: Removed session 14.
+2026-12-23T06:19:44.986794-05:00 debian (sd-pam): pam_unix(systemd-user:session): session closed for user operator
+2026-12-23T06:19:48.634084-05:00 debian sshd-session[1972]: Accepted publickey for sysadmin from 192.168.56.1 port 1920 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+2026-12-23T06:19:48.642782-05:00 debian sshd-session[1972]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+2026-12-23T06:19:48.666451-05:00 debian systemd-logind[682]: New session 15 of user sysadmin.
+2026-12-23T06:19:48.821307-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/grep -E 'Accepted publickey for sysadmin|Accepted publickey for operator|session opened for user operator|sudo: sysadmin' /var/log/auth.log
+2026-12-23T06:19:48.823555-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:48.832198-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:48.884935-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/ausearch --input /var/log/audit/audit.log -k lab6_identity -i
+2026-12-23T06:19:48.887937-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:48.902776-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:48.945768-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/sbin/ausearch --input /var/log/audit/audit.log -k lab6_auth -i
+2026-12-23T06:19:48.947987-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:48.958801-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:49.012900-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/tail -n 8 /var/log/postgresql/postgresql-17-main.log
+2026-12-23T06:19:49.018907-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:49.027328-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:49.036088-05:00 debian sshd-session[1979]: Received disconnect from 192.168.56.1 port 1920:11: disconnected by user
+2026-12-23T06:19:49.036340-05:00 debian sshd-session[1979]: Disconnected from user sysadmin 192.168.56.1 port 1920
+2026-12-23T06:19:49.038055-05:00 debian sshd-session[1972]: pam_unix(sshd:session): session closed for user sysadmin
+2026-12-23T06:19:49.059537-05:00 debian systemd-logind[682]: Session 15 logged out. Waiting for processes to exit.
+2026-12-23T06:19:49.067080-05:00 debian systemd-logind[682]: Removed session 15.
+2026-12-23T06:19:54.976979-05:00 debian sshd-session[1998]: Accepted publickey for sysadmin from 192.168.56.1 port 27468 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+2026-12-23T06:19:54.985358-05:00 debian sshd-session[1998]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+2026-12-23T06:19:55.017545-05:00 debian systemd-logind[682]: New session 16 of user sysadmin.
+2026-12-23T06:19:55.149942-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/tee /root/journalctl_services.txt
+2026-12-23T06:19:55.150622-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh -u auditd -u rsyslog -u postgresql --no-pager
+2026-12-23T06:19:55.151061-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:55.151419-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:55.276857-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:55.280300-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:55.319246-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/journalctl -b --no-pager
+2026-12-23T06:19:55.320285-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/tee /root/journalctl_boot_full.txt
+2026-12-23T06:19:55.321094-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:55.321620-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)
+2026-12-23T06:19:55.383516-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:55.386592-05:00 debian sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T06:19:55.430222-05:00 debian sudo: sysadmin : PWD=/home/sysadmin ; USER=root ; COMMAND=/usr/bin/tar -czf /root/lab6_ubi086_logs.tar.gz -C / etc/postgresql etc/network/interfaces etc/passwd etc/group etc/shadow var/log/auth.log var/log/syslog var/log/ufw.log var/log/audit/audit.log var/log/cron.log var/log/kern.log var/log/user.log var/log/postgresql var/lib/postgresql/17/main/postgresql.auto.conf home/operator/.ssh/authorized_keys home/sysadmin/.ssh/lab6_operator_key.pub root/journalctl_services.txt root/journalctl_boot_full.txt
+2026-12-23T06:19:55.432579-05:00 debian sudo: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin(uid=2000)

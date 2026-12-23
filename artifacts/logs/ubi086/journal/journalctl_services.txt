@@ -6,435 +6,160 @@ Dec 21 01:30:03 debian sshd-session[1008]: Accepted password for user from 192.1
 Dec 21 01:30:03 debian sshd-session[1008]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
 Dec 21 01:33:24 debian sshd-session[1063]: Accepted password for user from 192.168.56.1 port 40594 ssh2
 Dec 21 01:33:24 debian sshd-session[1063]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 21 01:33:40 debian sshd-session[1105]: Accepted password for user from 192.168.56.1 port 6873 ssh2
-Dec 21 01:33:40 debian sshd-session[1105]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 21 01:33:40 debian sshd-session[1105]: pam_unix(sshd:session): session closed for user user
-Dec 21 01:33:40 debian sshd-session[1135]: Accepted publickey for user from 192.168.56.1 port 6874 ssh2: ED25519 SHA256:UMndXM1ysxtlNgp/4tQiufZxhruLSuvy2W7okRFj2X8
-Dec 21 01:33:40 debian sshd-session[1135]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 21 01:33:41 debian sshd-session[1135]: pam_unix(sshd:session): session closed for user user
-Dec 21 01:33:41 debian sshd-session[1154]: Accepted password for user from 192.168.56.1 port 6875 ssh2
-Dec 21 01:33:41 debian sshd-session[1154]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 21 01:33:41 debian sshd-session[1154]: pam_unix(sshd:session): session closed for user user
-Dec 21 01:34:47 debian sshd-session[1330]: Accepted publickey for root from 192.168.56.1 port 5945 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 21 01:34:47 debian sshd-session[1330]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 21 01:34:47 debian sshd-session[1330]: pam_unix(sshd:session): session closed for user root
-Dec 21 01:34:47 debian sshd-session[1342]: Accepted publickey for root from 192.168.56.1 port 5946 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 21 01:34:47 debian sshd-session[1342]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 21 01:35:57 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 21 01:35:57 debian auditd[2369]: No plugins found, not dispatching events
-Dec 21 01:35:57 debian auditd[2369]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 21 01:35:57 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 21 01:35:58 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 21 01:35:58 debian rsyslogd[2422]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 21 01:35:58 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 21 01:35:58 debian rsyslogd[2422]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="2422" x-info="https://www.rsyslog.com"] start
-Dec 21 01:36:01 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
-Dec 21 01:36:01 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
-Dec 21 01:36:18 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 21 01:36:18 debian rsyslogd[2422]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="2422" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 21 01:36:18 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 21 01:36:18 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 21 01:36:18 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 21 01:36:18 debian rsyslogd[4483]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 21 01:36:18 debian rsyslogd[4483]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4483" x-info="https://www.rsyslog.com"] start
-Dec 21 01:36:18 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 21 01:36:27 debian sshd-session[4491]: Accepted publickey for root from 192.168.56.1 port 18192 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 21 01:36:27 debian sshd-session[4491]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 21 01:36:31 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 21 01:36:31 debian auditd[2369]: The audit daemon is exiting.
-Dec 21 01:36:31 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 21 01:36:31 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
-Dec 21 01:36:32 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 21 01:36:32 debian auditd[4846]: No plugins found, not dispatching events
-Dec 21 01:36:32 debian auditd[4846]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 21 01:36:32 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 21 01:36:32 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 21 01:36:32 debian rsyslogd[4483]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4483" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 21 01:36:32 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 21 01:36:32 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 21 01:36:32 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 21 01:36:32 debian rsyslogd[4853]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 21 01:36:32 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 21 01:36:32 debian rsyslogd[4853]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4853" x-info="https://www.rsyslog.com"] start
-Dec 23 01:01:34 debian sshd-session[5271]: Accepted publickey for root from 192.168.56.1 port 20191 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:01:34 debian sshd-session[5271]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:01:34 debian sshd-session[5271]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:01:35 debian sshd-session[5338]: Accepted publickey for user from 192.168.56.1 port 20192 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:01:35 debian sshd-session[5338]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 23 01:01:56 debian sshd-session[5623]: Accepted publickey for root from 192.168.56.1 port 18598 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:01:56 debian sshd-session[5623]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:02:07 debian sshd-session[5640]: Accepted publickey for root from 192.168.56.1 port 15135 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:02:07 debian sshd-session[5640]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:02:16 debian sshd-session[5655]: Accepted publickey for installer from 192.168.56.1 port 50838 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:02:16 debian sshd-session[5655]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
-Dec 23 01:02:35 debian sshd-session[5692]: Accepted publickey for installer from 192.168.56.1 port 17336 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:02:35 debian sshd-session[5692]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
-Dec 23 01:02:45 debian sshd-session[5709]: Accepted publickey for installer from 192.168.56.1 port 46653 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:02:45 debian sshd-session[5709]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
-Dec 23 01:02:56 debian sshd-session[5764]: Accepted publickey for installer from 192.168.56.1 port 2958 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:02:56 debian sshd-session[5764]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
-Dec 23 01:03:05 debian sshd-session[5785]: Accepted publickey for installer from 192.168.56.1 port 2959 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:03:05 debian sshd-session[5785]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
-Dec 23 01:03:27 debian sshd-session[5812]: Accepted publickey for installer from 192.168.56.1 port 53396 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:03:27 debian sshd-session[5812]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
-Dec 23 01:03:37 debian sshd-session[5829]: Accepted publickey for installer from 192.168.56.1 port 53398 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:03:37 debian sshd-session[5829]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
-Dec 23 01:03:46 debian sshd-session[5849]: Accepted publickey for installer from 192.168.56.1 port 30781 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:03:46 debian sshd-session[5849]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
-Dec 23 01:04:07 debian sshd-session[5876]: Accepted publickey for root from 192.168.56.1 port 47392 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:07 debian sshd-session[5876]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:07 debian sshd-session[5876]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:07 debian sshd-session[5889]: Accepted publickey for root from 192.168.56.1 port 47393 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:07 debian sshd-session[5889]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:08 debian sshd-session[5889]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:08 debian sshd-session[5899]: Accepted publickey for root from 192.168.56.1 port 47394 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:08 debian sshd-session[5899]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:08 debian sshd-session[5899]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:08 debian sshd-session[5910]: Accepted publickey for root from 192.168.56.1 port 47395 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:08 debian sshd-session[5910]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:08 debian sshd-session[5910]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:08 debian sshd-session[5920]: Accepted publickey for root from 192.168.56.1 port 47396 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:08 debian sshd-session[5920]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:08 debian sshd-session[5920]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:09 debian sshd-session[5930]: Accepted publickey for root from 192.168.56.1 port 47397 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:09 debian sshd-session[5930]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:09 debian sshd-session[5930]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:09 debian sshd-session[5940]: Accepted publickey for root from 192.168.56.1 port 18647 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:09 debian sshd-session[5940]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:09 debian sshd-session[5940]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:09 debian sshd-session[5950]: Accepted publickey for root from 192.168.56.1 port 1829 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:09 debian sshd-session[5950]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:09 debian sshd-session[5950]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:10 debian sshd-session[5961]: Accepted publickey for root from 192.168.56.1 port 1830 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:10 debian sshd-session[5961]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:10 debian sshd-session[5961]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:10 debian sshd-session[5971]: Accepted publickey for root from 192.168.56.1 port 1832 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:10 debian sshd-session[5971]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:10 debian sshd-session[5971]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:10 debian sshd-session[5981]: Accepted publickey for root from 192.168.56.1 port 1833 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:10 debian sshd-session[5981]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:10 debian sshd-session[5981]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:11 debian sshd-session[5991]: Accepted publickey for root from 192.168.56.1 port 1834 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:11 debian sshd-session[5991]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:11 debian sshd-session[5991]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:11 debian sshd-session[6001]: Accepted publickey for root from 192.168.56.1 port 1835 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:11 debian sshd-session[6001]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:11 debian sshd-session[6001]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:11 debian sshd-session[6011]: Accepted publickey for root from 192.168.56.1 port 1836 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:11 debian sshd-session[6011]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:11 debian sshd-session[6011]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:11 debian sshd-session[6021]: Accepted publickey for root from 192.168.56.1 port 1837 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:11 debian sshd-session[6021]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:12 debian sshd-session[6021]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:12 debian sshd-session[6031]: Accepted publickey for root from 192.168.56.1 port 1838 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:12 debian sshd-session[6031]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:12 debian sshd-session[6031]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:12 debian sshd-session[6041]: Accepted publickey for root from 192.168.56.1 port 1839 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:12 debian sshd-session[6041]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:12 debian sshd-session[6041]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:12 debian sshd-session[6051]: Accepted publickey for root from 192.168.56.1 port 1840 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:12 debian sshd-session[6051]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:13 debian sshd-session[6051]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:13 debian sshd-session[6061]: Accepted publickey for root from 192.168.56.1 port 1841 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:13 debian sshd-session[6061]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:13 debian sshd-session[6061]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:13 debian sshd-session[6071]: Accepted publickey for root from 192.168.56.1 port 1842 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:13 debian sshd-session[6071]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:13 debian sshd-session[6071]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:13 debian sshd-session[6081]: Accepted publickey for root from 192.168.56.1 port 1843 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:13 debian sshd-session[6081]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:13 debian sshd-session[6081]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:04:14 debian sshd-session[6091]: Accepted publickey for root from 192.168.56.1 port 1844 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:14 debian sshd-session[6091]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:23 debian sshd-session[6105]: Accepted publickey for root from 192.168.56.1 port 45331 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:23 debian sshd-session[6105]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:31 debian sshd-session[6121]: Accepted publickey for root from 192.168.56.1 port 45332 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:31 debian sshd-session[6121]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:48 debian sshd-session[6137]: Accepted publickey for root from 192.168.56.1 port 50350 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:48 debian sshd-session[6137]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:04:48 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 23 01:04:48 debian auditd[4846]: The audit daemon is exiting.
-Dec 23 01:04:48 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 23 01:04:48 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
-Dec 23 01:04:49 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 23 01:04:49 debian auditd[6178]: No plugins found, not dispatching events
-Dec 23 01:04:49 debian auditd[6178]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 23 01:04:49 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 23 01:04:49 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 23 01:04:49 debian rsyslogd[4853]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4853" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 23 01:04:49 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 23 01:04:49 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 23 01:04:49 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 23 01:04:49 debian rsyslogd[6185]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 23 01:04:49 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 23 01:04:49 debian rsyslogd[6185]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="6185" x-info="https://www.rsyslog.com"] start
-Dec 23 01:04:56 debian sshd-session[6213]: Accepted publickey for root from 192.168.56.1 port 50352 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:04:56 debian sshd-session[6213]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:05:07 debian sshd-session[6255]: Accepted publickey for root from 192.168.56.1 port 14018 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:05:07 debian sshd-session[6255]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:05:07 debian sshd-session[6255]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:05:14 debian sshd-session[6270]: Accepted publickey for root from 192.168.56.1 port 16728 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:05:14 debian sshd-session[6270]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:05:15 debian sshd-session[6270]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:05:28 debian sshd-session[6296]: Accepted publickey for root from 192.168.56.1 port 8428 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:05:28 debian sshd-session[6296]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:05:36 debian sshd-session[6311]: Accepted publickey for root from 192.168.56.1 port 52082 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:05:36 debian sshd-session[6311]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:05:45 debian sshd-session[6335]: Accepted publickey for root from 192.168.56.1 port 11259 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:05:45 debian sshd-session[6335]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:05:56 debian sshd-session[6362]: Accepted publickey for root from 192.168.56.1 port 11260 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:05:56 debian sshd-session[6362]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:06:05 debian sshd-session[6376]: Accepted publickey for root from 192.168.56.1 port 11261 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:06:05 debian sshd-session[6376]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:06:16 debian sshd-session[6392]: Accepted publickey for root from 192.168.56.1 port 1647 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:06:16 debian sshd-session[6392]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:06:25 debian sshd-session[6417]: Accepted publickey for root from 192.168.56.1 port 1648 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:06:25 debian sshd-session[6417]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:06:35 debian sshd-session[6440]: Accepted publickey for root from 192.168.56.1 port 1649 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:06:35 debian sshd-session[6440]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:07:02 debian sshd-session[6642]: Accepted publickey for root from 192.168.56.1 port 5444 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:07:02 debian sshd-session[6642]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:07:05 debian sshd-session[6966]: Accepted publickey for root from 192.168.56.1 port 5447 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:07:05 debian sshd-session[6966]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:07:34 debian sshd-session[7153]: Accepted publickey for root from 192.168.56.1 port 24021 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:07:34 debian sshd-session[7153]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:07:37 debian sshd-session[7475]: Accepted publickey for root from 192.168.56.1 port 24023 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:07:37 debian sshd-session[7475]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:07:48 debian sshd-session[7653]: Accepted publickey for root from 192.168.56.1 port 1946 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:07:48 debian sshd-session[7653]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:08 debian sshd-session[7679]: Accepted publickey for root from 192.168.56.1 port 4174 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:08 debian sshd-session[7679]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:08 debian sshd-session[7679]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:19 debian sshd-session[7693]: Accepted publickey for root from 192.168.56.1 port 46306 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:19 debian sshd-session[7693]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:19 debian sshd-session[7693]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:20 debian sshd-session[7706]: Accepted publickey for root from 192.168.56.1 port 46307 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:20 debian sshd-session[7706]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:20 debian sshd-session[7706]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:20 debian sshd-session[7716]: Accepted publickey for root from 192.168.56.1 port 46308 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:20 debian sshd-session[7716]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:20 debian sshd-session[7716]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:20 debian sshd-session[7726]: Accepted publickey for root from 192.168.56.1 port 46309 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:20 debian sshd-session[7726]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:20 debian sshd-session[7726]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:21 debian sshd-session[7736]: Accepted publickey for root from 192.168.56.1 port 46310 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:21 debian sshd-session[7736]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:21 debian sshd-session[7736]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:21 debian sshd-session[7746]: Accepted publickey for root from 192.168.56.1 port 46311 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:21 debian sshd-session[7746]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:21 debian sshd-session[7746]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:21 debian sshd-session[7756]: Accepted publickey for root from 192.168.56.1 port 46312 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:21 debian sshd-session[7756]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:21 debian sshd-session[7756]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:21 debian sshd-session[7766]: Accepted publickey for root from 192.168.56.1 port 46313 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:21 debian sshd-session[7766]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:22 debian sshd-session[7766]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:22 debian sshd-session[7776]: Accepted publickey for root from 192.168.56.1 port 46314 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:22 debian sshd-session[7776]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:22 debian sshd-session[7776]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:22 debian sshd-session[7786]: Accepted publickey for root from 192.168.56.1 port 46315 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:22 debian sshd-session[7786]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:22 debian sshd-session[7786]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:22 debian sshd-session[7796]: Accepted publickey for root from 192.168.56.1 port 46316 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:22 debian sshd-session[7796]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:22 debian sshd-session[7796]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:23 debian sshd-session[7806]: Accepted publickey for root from 192.168.56.1 port 46318 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:23 debian sshd-session[7806]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:23 debian sshd-session[7806]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:23 debian sshd-session[7816]: Accepted publickey for root from 192.168.56.1 port 46320 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:23 debian sshd-session[7816]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:23 debian sshd-session[7816]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:23 debian sshd-session[7826]: Accepted publickey for root from 192.168.56.1 port 46321 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:23 debian sshd-session[7826]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:23 debian sshd-session[7826]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:23 debian sshd-session[7836]: Accepted publickey for root from 192.168.56.1 port 46322 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:23 debian sshd-session[7836]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:24 debian sshd-session[7836]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:24 debian sshd-session[7846]: Accepted publickey for root from 192.168.56.1 port 46323 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:24 debian sshd-session[7846]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:24 debian sshd-session[7846]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:24 debian sshd-session[7856]: Accepted publickey for root from 192.168.56.1 port 46324 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:24 debian sshd-session[7856]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:24 debian sshd-session[7856]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:24 debian sshd-session[7866]: Accepted publickey for root from 192.168.56.1 port 46325 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:24 debian sshd-session[7866]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:25 debian sshd-session[7866]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:25 debian sshd-session[7876]: Accepted publickey for root from 192.168.56.1 port 46326 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:25 debian sshd-session[7876]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:25 debian sshd-session[7876]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:25 debian sshd-session[7886]: Accepted publickey for root from 192.168.56.1 port 46327 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:25 debian sshd-session[7886]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:25 debian sshd-session[7886]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:08:26 debian sshd-session[7896]: Accepted publickey for root from 192.168.56.1 port 46328 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:26 debian sshd-session[7896]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:08:34 debian sshd-session[7911]: Accepted publickey for root from 192.168.56.1 port 1026 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:08:34 debian sshd-session[7911]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:10:15 debian sshd-session[7930]: Accepted publickey for root from 192.168.56.1 port 9868 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:10:15 debian sshd-session[7930]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:12:28 debian sshd-session[7953]: Accepted publickey for root from 192.168.56.1 port 15041 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
-Dec 23 01:12:28 debian sshd-session[7953]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 01:12:28 debian sshd-session[7953]: pam_unix(sshd:session): session closed for user root
-Dec 23 01:12:28 debian sshd[725]: Received signal 15; terminating.
-Dec 23 01:12:28 debian systemd[1]: postgresql.service: Deactivated successfully.
-Dec 23 01:12:28 debian systemd[1]: Stopped postgresql.service - PostgreSQL RDBMS.
-Dec 23 01:12:28 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 23 01:12:28 debian systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
-Dec 23 01:12:28 debian rsyslogd[6185]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="6185" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 23 01:12:29 debian systemd[1]: ssh.service: Deactivated successfully.
-Dec 23 01:12:29 debian systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
-Dec 23 01:12:29 debian systemd[1]: ssh.service: Consumed 7.279s CPU time, 48.1M memory peak.
-Dec 23 01:12:29 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 23 01:12:29 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 23 01:12:30 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 23 01:12:30 debian auditd[6178]: The audit daemon is exiting.
-Dec 23 01:12:30 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 23 01:12:30 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
--- Boot 2cacee03e87e4556bc7a299cbc25f7f1 --
-Dec 23 05:04:02 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 23 05:04:02 debian auditd[639]: No plugins found, not dispatching events
-Dec 23 05:04:02 debian auditd[639]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 23 05:04:02 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 23 05:04:02 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 23 05:04:03 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 23 05:04:03 debian rsyslogd[668]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 23 05:04:03 debian rsyslogd[668]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="668" x-info="https://www.rsyslog.com"] start
-Dec 23 05:04:05 debian systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
-Dec 23 05:04:05 debian sshd[782]: Server listening on 0.0.0.0 port 22.
-Dec 23 05:04:05 debian sshd[782]: Server listening on :: port 22.
-Dec 23 05:04:05 debian systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
-Dec 23 05:04:10 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
-Dec 23 05:04:10 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
-Dec 23 05:04:57 debian sshd-session[941]: Accepted publickey for root from 192.168.56.1 port 59457 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:04:57 debian sshd-session[941]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:04:58 debian sshd-session[941]: pam_unix(sshd:session): session closed for user root
-Dec 23 05:05:01 debian sshd-session[969]: Accepted publickey for root from 192.168.56.1 port 24472 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:05:01 debian sshd-session[969]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:05:48 debian sshd-session[1013]: Accepted publickey for root from 192.168.56.1 port 1773 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:05:48 debian sshd-session[1013]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:06:04 debian sshd-session[1041]: Accepted publickey for root from 192.168.56.1 port 9915 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:06:04 debian sshd-session[1041]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:06:04 debian sshd-session[1041]: error: mm_reap: preauth child terminated by signal 1
-Dec 23 05:06:04 debian sshd-session[1041]: pam_unix(sshd:session): session closed for user root
-Dec 23 05:06:04 debian systemd[1]: postgresql.service: Deactivated successfully.
-Dec 23 05:06:04 debian systemd[1]: Stopped postgresql.service - PostgreSQL RDBMS.
-Dec 23 05:06:04 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 23 05:06:04 debian sshd[782]: Received signal 15; terminating.
-Dec 23 05:06:04 debian systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
-Dec 23 05:06:04 debian rsyslogd[668]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="668" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 23 05:06:04 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 23 05:06:04 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 23 05:06:04 debian systemd[1]: ssh.service: Deactivated successfully.
-Dec 23 05:06:04 debian systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
-Dec 23 05:06:04 debian systemd[1]: ssh.service: Consumed 1.013s CPU time, 10.6M memory peak.
-Dec 23 05:06:05 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 23 05:06:05 debian auditd[639]: The audit daemon is exiting.
-Dec 23 05:06:05 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 23 05:06:05 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
--- Boot 01650394b963453dbbac2129310e2ccd --
-Dec 23 05:18:32 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 23 05:18:32 debian auditd[554]: No plugins found, not dispatching events
-Dec 23 05:18:32 debian auditd[554]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 23 05:18:32 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 23 05:18:33 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 23 05:18:34 debian rsyslogd[633]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 23 05:18:34 debian rsyslogd[633]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="633" x-info="https://www.rsyslog.com"] start
-Dec 23 05:18:34 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 23 05:18:35 debian systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
-Dec 23 05:18:36 debian sshd[782]: Server listening on 0.0.0.0 port 22.
-Dec 23 05:18:36 debian sshd[782]: Server listening on :: port 22.
-Dec 23 05:18:36 debian systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
-Dec 23 05:18:41 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
-Dec 23 05:18:41 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
-Dec 23 05:19:13 debian sshd-session[889]: Accepted publickey for root from 192.168.56.1 port 6889 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:19:13 debian sshd-session[889]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:19:20 debian sshd-session[914]: Accepted publickey for root from 192.168.56.1 port 9760 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:19:20 debian sshd-session[914]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:19:36 debian sshd-session[1414]: Accepted publickey for root from 192.168.56.1 port 39895 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:19:36 debian sshd-session[1414]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:19:36 debian sshd-session[1414]: pam_unix(sshd:session): session closed for user root
-Dec 23 05:19:41 debian sshd-session[1428]: Accepted publickey for root from 192.168.56.1 port 39899 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:19:41 debian sshd-session[1428]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:19:43 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 23 05:19:43 debian auditd[554]: The audit daemon is exiting.
-Dec 23 05:19:43 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 23 05:19:43 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
-Dec 23 05:19:43 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 23 05:19:43 debian auditd[1514]: No plugins found, not dispatching events
-Dec 23 05:19:43 debian auditd[1514]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 23 05:19:43 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 23 05:19:43 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 23 05:19:43 debian rsyslogd[633]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="633" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 23 05:19:43 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 23 05:19:43 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 23 05:19:43 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 23 05:19:44 debian rsyslogd[1521]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 23 05:19:44 debian rsyslogd[1521]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1521" x-info="https://www.rsyslog.com"] start
-Dec 23 05:19:44 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 23 05:19:50 debian sshd-session[1559]: Accepted publickey for root from 192.168.56.1 port 22657 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:19:50 debian sshd-session[1559]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:20:16 debian sshd-session[1591]: Accepted publickey for root from 192.168.56.1 port 48673 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:20:16 debian sshd-session[1591]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:20:16 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 23 05:20:16 debian auditd[1514]: The audit daemon is exiting.
-Dec 23 05:20:16 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 23 05:20:16 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
-Dec 23 05:20:17 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 23 05:20:17 debian auditd[1632]: No plugins found, not dispatching events
-Dec 23 05:20:17 debian auditd[1632]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 23 05:20:17 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 23 05:20:17 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 23 05:20:17 debian rsyslogd[1521]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1521" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 23 05:20:17 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 23 05:20:17 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 23 05:20:17 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 23 05:20:17 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 23 05:20:17 debian rsyslogd[1639]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 23 05:20:17 debian rsyslogd[1639]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1639" x-info="https://www.rsyslog.com"] start
-Dec 23 05:20:26 debian sshd-session[1658]: Accepted publickey for root from 192.168.56.1 port 13722 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:20:26 debian sshd-session[1658]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:20:44 debian sshd-session[1679]: Accepted publickey for root from 192.168.56.1 port 52040 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:20:44 debian sshd-session[1679]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:21:03 debian sshd-session[1695]: Accepted publickey for root from 192.168.56.1 port 53304 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:21:03 debian sshd-session[1695]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:21:19 debian sshd-session[1716]: Accepted publickey for root from 192.168.56.1 port 44538 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:21:19 debian sshd-session[1716]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:21:57 debian sshd-session[1731]: Accepted publickey for root from 192.168.56.1 port 7053 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:21:57 debian sshd-session[1731]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:22:24 debian sshd-session[1752]: Accepted publickey for root from 192.168.56.1 port 14813 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:22:24 debian sshd-session[1752]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:23:03 debian sshd-session[1782]: Accepted publickey for root from 192.168.56.1 port 15119 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:23:03 debian sshd-session[1782]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:23:04 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 23 05:23:04 debian auditd[1632]: The audit daemon is exiting.
-Dec 23 05:23:04 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 23 05:23:04 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
-Dec 23 05:23:04 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 23 05:23:04 debian auditd[1834]: No plugins found, not dispatching events
-Dec 23 05:23:04 debian auditd[1834]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 23 05:23:04 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 23 05:23:04 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 23 05:23:04 debian rsyslogd[1639]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1639" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 23 05:23:04 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 23 05:23:04 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 23 05:23:04 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 23 05:23:05 debian rsyslogd[1841]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 23 05:23:05 debian rsyslogd[1841]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1841" x-info="https://www.rsyslog.com"] start
-Dec 23 05:23:05 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 23 05:23:10 debian sshd-session[1860]: Accepted publickey for root from 192.168.56.1 port 3773 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:23:10 debian sshd-session[1860]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:23:48 debian sshd-session[1896]: Accepted publickey for root from 192.168.56.1 port 23382 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:23:48 debian sshd-session[1896]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:23:59 debian sshd-session[1909]: Accepted publickey for operator from 192.168.56.108 port 43262 ssh2: ED25519 SHA256:84/oTtJkUTXvgdfNFeTTaig/C+hup1o8i94BbWxiCu8
-Dec 23 05:23:59 debian sshd-session[1909]: pam_unix(sshd:session): session opened for user operator(uid=1001) by operator(uid=0)
-Dec 23 05:24:00 debian sshd-session[1909]: pam_unix(sshd:session): session closed for user operator
-Dec 23 05:24:11 debian sshd-session[1950]: Accepted publickey for root from 192.168.56.1 port 14066 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:24:11 debian sshd-session[1950]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:24:11 debian sshd-session[1950]: pam_unix(sshd:session): session closed for user root
-Dec 23 05:24:17 debian sshd-session[1969]: Accepted publickey for root from 192.168.56.1 port 59672 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:24:17 debian sshd-session[1969]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:24:33 debian sshd-session[1983]: Accepted publickey for root from 192.168.56.1 port 50580 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:24:33 debian sshd-session[1983]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:25:02 debian sshd-session[2017]: Accepted publickey for root from 192.168.56.1 port 25495 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:25:02 debian sshd-session[2017]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 23 05:25:26 debian sshd-session[2040]: Accepted publickey for root from 192.168.56.1 port 16286 ssh2: ED25519 SHA256:dG+mFpTzaD1l/0pPIuPvn4bgXKZAz23etekzAnU6AlA
-Dec 23 05:25:26 debian sshd-session[2040]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+-- Boot b0d7f3f7c15e466ea6c9e9421ab584a5 --
+Dec 23 06:03:35 debian systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 23 06:03:35 debian sshd[898]: Server listening on 0.0.0.0 port 22.
+Dec 23 06:03:35 debian sshd[898]: Server listening on :: port 22.
+Dec 23 06:03:35 debian systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 23 06:04:17 debian sshd-session[966]: Accepted publickey for sysadmin from 192.168.56.1 port 45026 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:04:17 debian sshd-session[966]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:04:18 debian sshd-session[966]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:04:21 debian sshd-session[996]: Accepted publickey for sysadmin from 192.168.56.1 port 10895 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:04:21 debian sshd-session[996]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:04:21 debian systemd[1]: Reloading ssh.service - OpenBSD Secure Shell server...
+Dec 23 06:04:22 debian sshd[898]: Received SIGHUP; restarting.
+Dec 23 06:04:22 debian systemd[1]: Reloaded ssh.service - OpenBSD Secure Shell server.
+Dec 23 06:04:22 debian sshd[898]: Server listening on 0.0.0.0 port 22.
+Dec 23 06:04:22 debian sshd[898]: Server listening on :: port 22.
+Dec 23 06:04:22 debian sshd-session[996]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:04:24 debian sshd-session[1028]: Failed password for root from 192.168.56.1 port 10896 ssh2
+Dec 23 06:04:24 debian sshd-session[1028]: Failed password for root from 192.168.56.1 port 10896 ssh2
+Dec 23 06:04:24 debian sshd-session[1028]: Connection closed by authenticating user root 192.168.56.1 port 10896 [preauth]
+Dec 23 06:04:27 debian sshd-session[1030]: Accepted publickey for sysadmin from 192.168.56.1 port 12894 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:04:27 debian sshd-session[1030]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:04:27 debian sshd-session[1030]: error: mm_reap: preauth child terminated by signal 15
+Dec 23 06:04:27 debian sshd-session[1030]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:04:27 debian systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Dec 23 06:04:27 debian sshd[898]: Received signal 15; terminating.
+Dec 23 06:04:27 debian systemd[1]: ssh.service: Deactivated successfully.
+Dec 23 06:04:27 debian systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 98e6fdbc716e4c23a18664d91b616f21 --
+Dec 23 06:05:16 debian systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 23 06:05:17 debian sshd[799]: Server listening on 0.0.0.0 port 22.
+Dec 23 06:05:17 debian sshd[799]: Server listening on :: port 22.
+Dec 23 06:05:17 debian systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 23 06:05:17 debian sshd-session[827]: Accepted publickey for sysadmin from 192.168.56.1 port 1346 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:05:17 debian sshd-session[827]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:05:18 debian sshd-session[827]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:05:22 debian sshd-session[871]: Accepted publickey for sysadmin from 192.168.56.1 port 26268 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:05:22 debian sshd-session[871]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:05:28 debian sshd-session[1004]: Accepted publickey for sysadmin from 192.168.56.1 port 26269 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:05:28 debian sshd-session[1004]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:05:28 debian sshd-session[1004]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:05:32 debian sshd-session[1018]: Accepted publickey for sysadmin from 192.168.56.1 port 26270 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:05:32 debian sshd-session[1018]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:05:32 debian sshd-session[1018]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:05:41 debian sshd-session[1030]: Accepted publickey for sysadmin from 192.168.56.1 port 2631 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:05:41 debian sshd-session[1030]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:06:19 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
+Dec 23 06:06:19 debian auditd[2070]: No plugins found, not dispatching events
+Dec 23 06:06:19 debian auditd[2070]: Init complete, auditd 4.0.2 listening for events (startup state enable)
+Dec 23 06:06:19 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
+Dec 23 06:06:20 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 23 06:06:20 debian rsyslogd[2125]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+Dec 23 06:06:20 debian rsyslogd[2125]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="2125" x-info="https://www.rsyslog.com"] start
+Dec 23 06:06:20 debian systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 23 06:06:24 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
+Dec 23 06:06:24 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
+Dec 23 06:06:42 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
+Dec 23 06:06:42 debian rsyslogd[2125]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="2125" x-info="https://www.rsyslog.com"] exiting on signal 15.
+Dec 23 06:06:42 debian systemd[1]: rsyslog.service: Deactivated successfully.
+Dec 23 06:06:42 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
+Dec 23 06:06:42 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 23 06:06:42 debian rsyslogd[4191]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+Dec 23 06:06:42 debian rsyslogd[4191]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4191" x-info="https://www.rsyslog.com"] start
+Dec 23 06:06:42 debian systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 23 06:06:47 debian sshd-session[4203]: Accepted publickey for sysadmin from 192.168.56.1 port 24781 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:06:47 debian sshd-session[4203]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:06:47 debian sshd-session[4203]: error: mm_reap: preauth child terminated by signal 1
+Dec 23 06:06:47 debian sshd-session[4203]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:06:47 debian sshd[799]: Received signal 15; terminating.
+Dec 23 06:06:47 debian systemd[1]: postgresql.service: Deactivated successfully.
+Dec 23 06:06:47 debian systemd[1]: Stopped postgresql.service - PostgreSQL RDBMS.
+Dec 23 06:06:47 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
+Dec 23 06:06:47 debian systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Dec 23 06:06:47 debian rsyslogd[4191]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4191" x-info="https://www.rsyslog.com"] exiting on signal 15.
+Dec 23 06:06:47 debian systemd[1]: ssh.service: Deactivated successfully.
+Dec 23 06:06:47 debian systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+Dec 23 06:06:47 debian systemd[1]: rsyslog.service: Deactivated successfully.
+Dec 23 06:06:47 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
+Dec 23 06:06:47 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
+Dec 23 06:06:48 debian auditd[2070]: The audit daemon is exiting.
+Dec 23 06:06:48 debian systemd[1]: auditd.service: Deactivated successfully.
+Dec 23 06:06:48 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
+-- Boot 2147c2bc342544e08d613ff1ada526c7 --
+Dec 23 06:15:54 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
+Dec 23 06:15:54 debian auditd[629]: No plugins found, not dispatching events
+Dec 23 06:15:54 debian auditd[629]: Init complete, auditd 4.0.2 listening for events (startup state enable)
+Dec 23 06:15:54 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
+Dec 23 06:15:54 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 23 06:15:55 debian rsyslogd[680]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+Dec 23 06:15:55 debian rsyslogd[680]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="680" x-info="https://www.rsyslog.com"] start
+Dec 23 06:15:55 debian systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 23 06:16:06 debian systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 23 06:16:06 debian sshd[889]: Server listening on 0.0.0.0 port 22.
+Dec 23 06:16:06 debian sshd[889]: Server listening on :: port 22.
+Dec 23 06:16:06 debian systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 23 06:16:08 debian sshd-session[907]: Accepted publickey for sysadmin from 192.168.56.1 port 50074 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:16:08 debian sshd-session[907]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:16:09 debian sshd-session[907]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:16:09 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
+Dec 23 06:16:09 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
+Dec 23 06:16:14 debian sshd-session[943]: Accepted publickey for sysadmin from 192.168.56.1 port 4225 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:16:14 debian sshd-session[943]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:16:23 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
+Dec 23 06:16:23 debian auditd[629]: The audit daemon is exiting.
+Dec 23 06:16:23 debian systemd[1]: auditd.service: Deactivated successfully.
+Dec 23 06:16:23 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
+Dec 23 06:16:24 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
+Dec 23 06:16:24 debian auditd[1586]: No plugins found, not dispatching events
+Dec 23 06:16:24 debian auditd[1586]: Init complete, auditd 4.0.2 listening for events (startup state enable)
+Dec 23 06:16:24 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
+Dec 23 06:16:24 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
+Dec 23 06:16:24 debian rsyslogd[680]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="680" x-info="https://www.rsyslog.com"] exiting on signal 15.
+Dec 23 06:16:24 debian systemd[1]: rsyslog.service: Deactivated successfully.
+Dec 23 06:16:24 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
+Dec 23 06:16:24 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 23 06:16:24 debian rsyslogd[1595]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+Dec 23 06:16:24 debian rsyslogd[1595]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1595" x-info="https://www.rsyslog.com"] start
+Dec 23 06:16:24 debian systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 23 06:16:33 debian sshd-session[1629]: Accepted publickey for sysadmin from 192.168.56.1 port 36934 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:16:33 debian sshd-session[1629]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:17:03 debian sshd-session[1676]: Accepted publickey for sysadmin from 192.168.56.1 port 40679 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:17:03 debian sshd-session[1676]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:17:03 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
+Dec 23 06:17:03 debian auditd[1586]: The audit daemon is exiting.
+Dec 23 06:17:03 debian systemd[1]: auditd.service: Deactivated successfully.
+Dec 23 06:17:03 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
+Dec 23 06:17:03 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
+Dec 23 06:17:03 debian auditd[1729]: No plugins found, not dispatching events
+Dec 23 06:17:03 debian auditd[1729]: Init complete, auditd 4.0.2 listening for events (startup state enable)
+Dec 23 06:17:03 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
+Dec 23 06:17:03 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
+Dec 23 06:17:03 debian rsyslogd[1595]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1595" x-info="https://www.rsyslog.com"] exiting on signal 15.
+Dec 23 06:17:03 debian systemd[1]: rsyslog.service: Deactivated successfully.
+Dec 23 06:17:03 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
+Dec 23 06:17:03 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 23 06:17:04 debian rsyslogd[1738]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+Dec 23 06:17:04 debian rsyslogd[1738]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1738" x-info="https://www.rsyslog.com"] start
+Dec 23 06:17:04 debian systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 23 06:17:09 debian sshd-session[1768]: Accepted publickey for sysadmin from 192.168.56.1 port 23510 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:17:09 debian sshd-session[1768]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:17:29 debian sshd-session[1800]: Accepted publickey for sysadmin from 192.168.56.1 port 38640 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:17:29 debian sshd-session[1800]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:17:50 debian sshd-session[1817]: Accepted publickey for sysadmin from 192.168.56.1 port 1109 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:17:50 debian sshd-session[1817]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:18:07 debian sshd-session[1845]: Accepted publickey for sysadmin from 192.168.56.1 port 31949 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:18:07 debian sshd-session[1845]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:18:46 debian sshd-session[1861]: Accepted publickey for sysadmin from 192.168.56.1 port 4824 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:18:46 debian sshd-session[1861]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:19:19 debian sshd-session[1918]: Accepted publickey for sysadmin from 192.168.56.1 port 6756 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:19:19 debian sshd-session[1918]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:19:32 debian sshd-session[1933]: Accepted publickey for operator from 192.168.56.108 port 39876 ssh2: ED25519 SHA256:sTFJYpW9zX3z2xHuBra/mOC4iEM5IUurAPJ1qi9Ig04
+Dec 23 06:19:32 debian sshd-session[1933]: pam_unix(sshd:session): session opened for user operator(uid=1001) by operator(uid=0)
+Dec 23 06:19:33 debian sshd-session[1933]: pam_unix(sshd:session): session closed for user operator
+Dec 23 06:19:48 debian sshd-session[1972]: Accepted publickey for sysadmin from 192.168.56.1 port 1920 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:19:48 debian sshd-session[1972]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)
+Dec 23 06:19:49 debian sshd-session[1972]: pam_unix(sshd:session): session closed for user sysadmin
+Dec 23 06:19:54 debian sshd-session[1998]: Accepted publickey for sysadmin from 192.168.56.1 port 27468 ssh2: ED25519 SHA256:1O9RQEJUEQqy21fF1QR809BlpkKqnd7Q6i2vqOMdHoM
+Dec 23 06:19:54 debian sshd-session[1998]: pam_unix(sshd:session): session opened for user sysadmin(uid=2000) by sysadmin(uid=0)

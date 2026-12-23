@@ -14,8 +14,4 @@ iface enp0s3 inet dhcp
 iface enp0s3 inet6 auto
 
 auto enp0s8
-iface enp0s8 inet static
-    address 192.168.56.108
-    netmask 255.255.255.0
-    network 192.168.56.0
-    broadcast 192.168.56.255
+iface enp0s8 inet dhcp

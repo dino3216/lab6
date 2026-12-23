@@ -1,95 +1,68 @@
-2026-12-23T05:12:24.551937-05:00 debian kernel: audit: type=1101 audit(1798020744.548:593): pid=1954 uid=0 auid=0 ses=25 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
-2026-12-23T05:12:24.552178-05:00 debian kernel: audit: type=1123 audit(1798020744.548:594): pid=1954 uid=0 auid=0 ses=25 subj=unconfined msg='cwd="/root" cmd=7472756E63617465202D732030202F7661722F6C6F672F706F737467726573716C2F706F737467726573716C2D31372D6D61696E2E6C6F67 exe="/usr/bin/sudo" terminal=? res=success'
-2026-12-23T05:12:24.556003-05:00 debian kernel: audit: type=1110 audit(1798020744.548:595): pid=1954 uid=0 auid=0 ses=25 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="postgres" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
-2026-12-23T05:12:24.556164-05:00 debian kernel: audit: type=1105 audit(1798020744.548:596): pid=1954 uid=0 auid=0 ses=25 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_permit,pam_umask,pam_unix acct="postgres" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
-2026-12-23T05:12:24.564145-05:00 debian kernel: audit: type=1106 audit(1798020744.556:597): pid=1954 uid=0 auid=0 ses=25 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_permit,pam_umask,pam_unix acct="postgres" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
-2026-12-23T05:12:24.564245-05:00 debian kernel: audit: type=1104 audit(1798020744.556:598): pid=1954 uid=0 auid=0 ses=25 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="postgres" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
-2026-12-23T05:12:24.589546-05:00 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
-2026-12-23T05:12:24.674252-05:00 debian augenrules[1958]: /usr/sbin/augenrules: No change
-2026-12-23T05:12:24.712134-05:00 debian kernel: audit: type=1305 audit(1798020744.688:599): auid=4294967295 ses=4294967295 subj=unconfined op=remove_rule key="lab6_identity" list=4 res=1
-2026-12-23T05:12:24.712460-05:00 debian kernel: audit: type=1300 audit(1798020744.688:599): arch=c000003e syscall=44 success=yes exit=1080 a0=3 a1=7ffe87ab1660 a2=438 a3=0 items=0 ppid=1958 pid=1973 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
-2026-12-23T05:12:24.862723-05:00 debian augenrules[1973]: No rules
-2026-12-23T05:12:24.863617-05:00 debian augenrules[1973]: enabled 1
-2026-12-23T05:12:24.863659-05:00 debian augenrules[1973]: failure 1
-2026-12-23T05:12:24.863680-05:00 debian augenrules[1973]: pid 0
-2026-12-23T05:12:24.863701-05:00 debian augenrules[1973]: rate_limit 0
-2026-12-23T05:12:24.863720-05:00 debian augenrules[1973]: backlog_limit 8192
-2026-12-23T05:12:24.863738-05:00 debian augenrules[1973]: lost 0
-2026-12-23T05:12:24.863752-05:00 debian augenrules[1973]: backlog 4
-2026-12-23T05:12:24.863767-05:00 debian augenrules[1973]: backlog_wait_time 60000
-2026-12-23T05:12:24.863803-05:00 debian augenrules[1973]: backlog_wait_time_actual 0
-2026-12-23T05:12:24.863824-05:00 debian augenrules[1973]: enabled 1
-2026-12-23T05:12:24.863841-05:00 debian augenrules[1973]: failure 1
-2026-12-23T05:12:24.863859-05:00 debian augenrules[1973]: pid 0
-2026-12-23T05:12:24.863878-05:00 debian augenrules[1973]: rate_limit 0
-2026-12-23T05:12:24.863895-05:00 debian augenrules[1973]: backlog_limit 8192
-2026-12-23T05:12:24.863914-05:00 debian augenrules[1973]: lost 0
-2026-12-23T05:12:24.864009-05:00 debian augenrules[1973]: backlog 4
-2026-12-23T05:12:24.864069-05:00 debian augenrules[1973]: backlog_wait_time 60000
-2026-12-23T05:12:24.864099-05:00 debian augenrules[1973]: backlog_wait_time_actual 0
-2026-12-23T05:12:24.864573-05:00 debian augenrules[1973]: enabled 1
-2026-12-23T05:12:24.864614-05:00 debian augenrules[1973]: failure 1
-2026-12-23T05:12:24.864636-05:00 debian augenrules[1973]: pid 0
-2026-12-23T05:12:24.864654-05:00 debian augenrules[1973]: rate_limit 0
-2026-12-23T05:12:24.864672-05:00 debian augenrules[1973]: backlog_limit 8192
-2026-12-23T05:12:24.864691-05:00 debian augenrules[1973]: lost 0
-2026-12-23T05:12:24.864708-05:00 debian augenrules[1973]: backlog 4
-2026-12-23T05:12:24.864729-05:00 debian augenrules[1973]: backlog_wait_time 60000
-2026-12-23T05:12:24.864809-05:00 debian augenrules[1973]: backlog_wait_time_actual 0
-2026-12-23T05:12:24.865669-05:00 debian systemd[1]: audit-rules.service: Deactivated successfully.
-2026-12-23T05:12:24.865830-05:00 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
-2026-12-23T05:12:24.875066-05:00 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-2026-12-23T05:12:24.933917-05:00 debian auditd[1982]: No plugins found, not dispatching events
-2026-12-23T05:12:24.938095-05:00 debian auditd[1982]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-2026-12-23T05:12:24.939673-05:00 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-2026-12-23T05:12:24.973567-05:00 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-2026-12-23T05:12:24.974137-05:00 debian rsyslogd: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1720" x-info="https://www.rsyslog.com"] exiting on signal 15.
-2026-12-23T05:12:24.982419-05:00 debian systemd[1]: rsyslog.service: Deactivated successfully.
-2026-12-23T05:12:24.984117-05:00 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-2026-12-23T05:12:24.999109-05:00 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-2026-12-23T05:12:25.240355-05:00 debian rsyslogd: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-2026-12-23T05:12:25.240806-05:00 debian systemd[1]: Started rsyslog.service - System Logging Service.
-2026-12-23T05:12:25.240912-05:00 debian rsyslogd: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1989" x-info="https://www.rsyslog.com"] start
-2026-12-23T05:12:26.731143-05:00 debian systemd[1]: session-25.scope: Deactivated successfully.
-2026-12-23T05:12:31.922470-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=44544 DF PROTO=TCP SPT=58456 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:12:32.183062-05:00 debian systemd[1]: Started session-26.scope - Session 26 of User developer.
-2026-12-23T05:12:51.995365-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=44974 DF PROTO=TCP SPT=54201 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:12:52.218316-05:00 debian systemd[1]: Started session-27.scope - Session 27 of User developer.
-2026-12-23T05:13:01.915558-05:00 debian cron[668]: (installer) ORPHAN (no passwd entry)
-2026-12-23T05:13:09.588888-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=45352 DF PROTO=TCP SPT=11564 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:13:09.817640-05:00 debian systemd[1]: Started session-28.scope - Session 28 of User developer.
-2026-12-23T05:13:22.086576-05:00 debian crontab[2062]: (developer) LIST (developer)
-2026-12-23T05:13:23.517423-05:00 debian crontab[2065]: (developer) LIST (developer)
-2026-12-23T05:13:23.534016-05:00 debian crontab[2064]: (developer) REPLACE (developer)
-2026-12-23T05:13:24.765130-05:00 debian crontab[2066]: (developer) LIST (developer)
-2026-12-23T05:13:28.354563-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=45755 DF PROTO=TCP SPT=13773 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:13:28.586402-05:00 debian systemd[1]: Started session-29.scope - Session 29 of User developer.
-2026-12-23T05:13:44.500360-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=45946 DF PROTO=TCP SPT=18719 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:13:44.748886-05:00 debian systemd[1]: Started session-30.scope - Session 30 of User developer.
-2026-12-23T05:14:02.260273-05:00 debian cron[668]: (installer) ORPHAN (no passwd entry)
-2026-12-23T05:14:17.491868-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=46328 DF PROTO=TCP SPT=52137 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:14:17.805577-05:00 debian systemd[1]: Started session-31.scope - Session 31 of User root.
-2026-12-23T05:14:17.987291-05:00 debian systemd[1]: session-31.scope: Deactivated successfully.
-2026-12-23T05:14:20.216938-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=46352 DF PROTO=TCP SPT=52139 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:14:20.494234-05:00 debian systemd[1]: Started session-32.scope - Session 32 of User root.
-2026-12-23T05:14:20.586629-05:00 debian systemd[1]: session-32.scope: Deactivated successfully.
-2026-12-23T05:14:22.961552-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=46377 DF PROTO=TCP SPT=12651 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:14:23.166710-05:00 debian systemd[1]: Started session-33.scope - Session 33 of User root.
-2026-12-23T05:14:23.229682-05:00 debian systemd[1]: session-33.scope: Deactivated successfully.
-2026-12-23T05:14:26.478115-05:00 debian systemd[1]: Started session-34.scope - Session 34 of User root.
-2026-12-23T05:14:26.611285-05:00 debian systemd[1]: session-34.scope: Deactivated successfully.
-2026-12-23T05:14:29.424558-05:00 debian systemd[1]: Started session-35.scope - Session 35 of User root.
-2026-12-23T05:14:29.505016-05:00 debian systemd[1]: session-35.scope: Deactivated successfully.
-2026-12-23T05:14:33.587860-05:00 debian systemd[1]: Started session-36.scope - Session 36 of User root.
-2026-12-23T05:14:33.669560-05:00 debian systemd[1]: session-36.scope: Deactivated successfully.
-2026-12-23T05:14:39.802766-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=46468 DF PROTO=TCP SPT=50840 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:14:44.116189-05:00 debian kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 4184756162 wd_nsec: 4184754667
-2026-12-23T05:14:44.187211-05:00 debian systemd[1]: Started session-37.scope - Session 37 of User root.
-2026-12-23T05:14:56.472377-05:00 debian systemd[1]: Started session-38.scope - Session 38 of User root.
-2026-12-23T05:15:01.323066-05:00 debian CRON[2251]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
-2026-12-23T05:15:20.465018-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=46895 DF PROTO=TCP SPT=30369 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:15:20.797767-05:00 debian systemd[1]: Started session-40.scope - Session 40 of User root.
-2026-12-23T05:15:34.288433-05:00 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=85.193.65.152 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=9063 DF PROTO=UDP SPT=53618 DPT=123 LEN=56 
-2026-12-23T05:15:34.288462-05:00 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=85.193.65.152 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=9063 DF PROTO=UDP SPT=53618 DPT=123 LEN=56 
-2026-12-23T05:15:42.080580-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=47040 DF PROTO=TCP SPT=29752 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-2026-12-23T05:15:42.415046-05:00 debian systemd[1]: Started session-41.scope - Session 41 of User root.
+2026-12-23T06:12:11.634389-05:00 debian kernel: audit: type=1106 audit(1798024331.627:890): pid=2071 uid=2000 auid=2000 ses=18 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_permit,pam_umask,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+2026-12-23T06:12:11.634431-05:00 debian kernel: audit: type=1104 audit(1798024331.627:891): pid=2071 uid=2000 auid=2000 ses=18 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+2026-12-23T06:12:11.716787-05:00 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
+2026-12-23T06:12:11.810248-05:00 debian augenrules[2080]: /usr/sbin/augenrules: No change
+2026-12-23T06:12:12.015640-05:00 debian augenrules[2095]: No rules
+2026-12-23T06:12:12.015720-05:00 debian augenrules[2095]: enabled 1
+2026-12-23T06:12:12.015744-05:00 debian augenrules[2095]: failure 1
+2026-12-23T06:12:12.015766-05:00 debian augenrules[2095]: pid 0
+2026-12-23T06:12:12.015782-05:00 debian augenrules[2095]: rate_limit 0
+2026-12-23T06:12:12.015796-05:00 debian augenrules[2095]: backlog_limit 8192
+2026-12-23T06:12:12.015811-05:00 debian augenrules[2095]: lost 0
+2026-12-23T06:12:12.015824-05:00 debian augenrules[2095]: backlog 4
+2026-12-23T06:12:12.015838-05:00 debian augenrules[2095]: backlog_wait_time 60000
+2026-12-23T06:12:12.015859-05:00 debian augenrules[2095]: backlog_wait_time_actual 0
+2026-12-23T06:12:12.015874-05:00 debian augenrules[2095]: enabled 1
+2026-12-23T06:12:12.015888-05:00 debian augenrules[2095]: failure 1
+2026-12-23T06:12:12.015901-05:00 debian augenrules[2095]: pid 0
+2026-12-23T06:12:12.015914-05:00 debian augenrules[2095]: rate_limit 0
+2026-12-23T06:12:12.015927-05:00 debian augenrules[2095]: backlog_limit 8192
+2026-12-23T06:12:12.015940-05:00 debian augenrules[2095]: lost 0
+2026-12-23T06:12:12.015968-05:00 debian augenrules[2095]: backlog 4
+2026-12-23T06:12:12.015984-05:00 debian augenrules[2095]: backlog_wait_time 60000
+2026-12-23T06:12:12.016001-05:00 debian augenrules[2095]: backlog_wait_time_actual 0
+2026-12-23T06:12:12.016015-05:00 debian augenrules[2095]: enabled 1
+2026-12-23T06:12:12.016030-05:00 debian augenrules[2095]: failure 1
+2026-12-23T06:12:12.016047-05:00 debian augenrules[2095]: pid 0
+2026-12-23T06:12:12.016061-05:00 debian augenrules[2095]: rate_limit 0
+2026-12-23T06:12:12.016086-05:00 debian augenrules[2095]: backlog_limit 8192
+2026-12-23T06:12:12.016100-05:00 debian augenrules[2095]: lost 0
+2026-12-23T06:12:12.016115-05:00 debian augenrules[2095]: backlog 4
+2026-12-23T06:12:12.016129-05:00 debian augenrules[2095]: backlog_wait_time 60000
+2026-12-23T06:12:12.016144-05:00 debian augenrules[2095]: backlog_wait_time_actual 0
+2026-12-23T06:12:12.016895-05:00 debian systemd[1]: audit-rules.service: Deactivated successfully.
+2026-12-23T06:12:12.018101-05:00 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
+2026-12-23T06:12:12.022336-05:00 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
+2026-12-23T06:12:12.078334-05:00 debian auditd[2104]: No plugins found, not dispatching events
+2026-12-23T06:12:12.079511-05:00 debian auditd[2104]: Init complete, auditd 4.0.2 listening for events (startup state enable)
+2026-12-23T06:12:12.081591-05:00 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
+2026-12-23T06:12:12.131590-05:00 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
+2026-12-23T06:12:12.133685-05:00 debian rsyslogd: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="1873" x-info="https://www.rsyslog.com"] exiting on signal 15.
+2026-12-23T06:12:12.139239-05:00 debian systemd[1]: rsyslog.service: Deactivated successfully.
+2026-12-23T06:12:12.140238-05:00 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
+2026-12-23T06:12:12.154412-05:00 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+2026-12-23T06:12:12.300287-05:00 debian rsyslogd: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+2026-12-23T06:12:12.300716-05:00 debian systemd[1]: Started rsyslog.service - System Logging Service.
+2026-12-23T06:12:12.301061-05:00 debian rsyslogd: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="2113" x-info="https://www.rsyslog.com"] start
+2026-12-23T06:12:13.914194-05:00 debian systemd[1]: session-18.scope: Deactivated successfully.
+2026-12-23T06:12:14.535452-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=59140 DF PROTO=TCP SPT=4939 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+2026-12-23T06:12:14.694840-05:00 debian systemd[1]: Started session-19.scope - Session 19 of User developer.
+2026-12-23T06:12:28.876832-05:00 debian anacron[566]: Job `cron.daily' started
+2026-12-23T06:12:28.892659-05:00 debian anacron[2166]: Updated timestamp for job `cron.daily' to 2026-12-23
+2026-12-23T06:12:28.919339-05:00 debian anacron[566]: Job `cron.daily' terminated
+2026-12-23T06:12:37.157106-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=59528 DF PROTO=TCP SPT=24337 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+2026-12-23T06:12:37.310903-05:00 debian systemd[1]: Started session-20.scope - Session 20 of User developer.
+2026-12-23T06:12:39.126391-05:00 debian kernel: [UFW AUDIT] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.100 LEN=328 TOS=0x00 PREC=0x00 TTL=64 ID=56441 DF PROTO=UDP SPT=68 DPT=67 LEN=308 
+2026-12-23T06:12:39.126475-05:00 debian kernel: [UFW ALLOW] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.100 LEN=328 TOS=0x00 PREC=0x00 TTL=64 ID=56441 DF PROTO=UDP SPT=68 DPT=67 LEN=308 
+2026-12-23T06:12:56.343367-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=59862 DF PROTO=TCP SPT=36344 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+2026-12-23T06:12:56.540658-05:00 debian systemd[1]: Started session-21.scope - Session 21 of User developer.
+2026-12-23T06:13:10.667717-05:00 debian crontab[2223]: (developer) LIST (developer)
+2026-12-23T06:13:12.372794-05:00 debian crontab[2226]: (developer) LIST (developer)
+2026-12-23T06:13:12.384994-05:00 debian crontab[2225]: (developer) REPLACE (developer)
+2026-12-23T06:13:14.079113-05:00 debian crontab[2227]: (developer) LIST (developer)
+2026-12-23T06:13:17.250234-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=60275 DF PROTO=TCP SPT=2420 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+2026-12-23T06:13:17.460184-05:00 debian systemd[1]: Started session-22.scope - Session 22 of User developer.
+2026-12-23T06:13:34.825766-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=60516 DF PROTO=TCP SPT=6905 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+2026-12-23T06:13:35.046796-05:00 debian systemd[1]: Started session-23.scope - Session 23 of User developer.
+2026-12-23T06:14:04.914311-05:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=60899 DF PROTO=TCP SPT=39135 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+2026-12-23T06:14:05.111203-05:00 debian systemd[1]: Started session-24.scope - Session 24 of User sysadmin.
