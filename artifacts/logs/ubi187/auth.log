@@ -1,0 +1,145 @@
+2026-12-23T01:04:48.911908-05:00 debian runuser: pam_unix(runuser:session): session opened for user postgres(uid=101) by root(uid=0)
+2026-12-23T01:04:48.916733-05:00 debian runuser: pam_unix(runuser:session): session closed for user postgres
+2026-12-23T01:04:49.709646-05:00 debian sshd-session[6144]: Received disconnect from 192.168.56.1 port 50350:11: disconnected by user
+2026-12-23T01:04:49.710096-05:00 debian sshd-session[6144]: Disconnected from user root 192.168.56.1 port 50350
+2026-12-23T01:04:49.712270-05:00 debian sshd-session[6137]: pam_unix(sshd:session): session closed for user root
+2026-12-23T01:04:49.720291-05:00 debian systemd-logind[656]: Session 52 logged out. Waiting for processes to exit.
+2026-12-23T01:04:49.721266-05:00 debian systemd-logind[656]: Removed session 52.
+2026-12-23T01:04:56.642126-05:00 debian sshd-session[6213]: Accepted publickey for root from 192.168.56.1 port 50352 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:04:56.644930-05:00 debian sshd-session[6213]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:04:56.655969-05:00 debian systemd-logind[656]: New session 53 of user root.
+2026-12-23T01:04:56.767871-05:00 debian sshd-session[5709]: error: mm_reap: preauth child terminated by signal 15
+2026-12-23T01:04:56.768156-05:00 debian sshd-session[5655]: error: mm_reap: preauth child terminated by signal 15
+2026-12-23T01:04:56.768235-05:00 debian sshd-session[5655]: pam_unix(sshd:session): session closed for user installer
+2026-12-23T01:04:56.768276-05:00 debian sshd-session[5709]: pam_unix(sshd:session): session closed for user installer
+2026-12-23T01:04:56.770937-05:00 debian sshd-session[5849]: error: mm_reap: preauth child terminated by signal 15
+2026-12-23T01:04:56.772184-05:00 debian sshd-session[5849]: pam_unix(sshd:session): session closed for user installer
+2026-12-23T01:04:56.772615-05:00 debian sshd-session[5764]: error: mm_reap: preauth child terminated by signal 15
+2026-12-23T01:04:56.776610-05:00 debian sshd-session[5764]: pam_unix(sshd:session): session closed for user installer
+2026-12-23T01:04:56.777595-05:00 debian sshd-session[5812]: error: mm_reap: preauth child terminated by signal 15
+2026-12-23T01:04:56.778196-05:00 debian sshd-session[5812]: pam_unix(sshd:session): session closed for user installer
+2026-12-23T01:04:56.778900-05:00 debian sshd-session[5785]: error: mm_reap: preauth child terminated by signal 15
+2026-12-23T01:04:56.780784-05:00 debian sshd-session[5785]: pam_unix(sshd:session): session closed for user installer
+2026-12-23T01:04:56.781458-05:00 debian sshd-session[5692]: error: mm_reap: preauth child terminated by signal 15
+2026-12-23T01:04:56.781615-05:00 debian sshd-session[5692]: pam_unix(sshd:session): session closed for user installer
+2026-12-23T01:04:56.781698-05:00 debian sshd-session[5709]: syslogin_perform_logout: logout() returned an error
+2026-12-23T01:04:56.792509-05:00 debian sshd-session[5764]: syslogin_perform_logout: logout() returned an error
+2026-12-23T01:04:56.797129-05:00 debian sshd-session[5812]: syslogin_perform_logout: logout() returned an error
+2026-12-23T01:04:56.797961-05:00 debian sshd-session[5829]: error: mm_reap: preauth child terminated by signal 15
+2026-12-23T01:04:56.798914-05:00 debian sshd-session[5829]: pam_unix(sshd:session): session closed for user installer
+2026-12-23T01:04:56.800127-05:00 debian sshd-session[5785]: syslogin_perform_logout: logout() returned an error
+2026-12-23T01:04:56.800516-05:00 debian sshd-session[5655]: syslogin_perform_logout: logout() returned an error
+2026-12-23T01:04:56.800560-05:00 debian sshd-session[5849]: syslogin_perform_logout: logout() returned an error
+2026-12-23T01:04:56.804176-05:00 debian sshd-session[5692]: syslogin_perform_logout: logout() returned an error
+2026-12-23T01:04:56.807320-05:00 debian sshd-session[5829]: syslogin_perform_logout: logout() returned an error
+2026-12-23T01:04:56.835602-05:00 debian systemd-logind[656]: Session 22 logged out. Waiting for processes to exit.
+2026-12-23T01:04:56.845004-05:00 debian systemd-logind[656]: Removed session 22.
+2026-12-23T01:04:56.866186-05:00 debian systemd-logind[656]: Session 26 logged out. Waiting for processes to exit.
+2026-12-23T01:04:56.875990-05:00 debian systemd-logind[656]: Removed session 26.
+2026-12-23T01:04:56.889627-05:00 debian systemd-logind[656]: Session 19 logged out. Waiting for processes to exit.
+2026-12-23T01:04:56.893960-05:00 debian systemd-logind[656]: Removed session 19.
+2026-12-23T01:04:56.912117-05:00 debian systemd-logind[656]: Removed session 20.
+2026-12-23T01:04:56.926478-05:00 debian systemd-logind[656]: Session 27 logged out. Waiting for processes to exit.
+2026-12-23T01:04:56.943188-05:00 debian systemd-logind[656]: Removed session 27.
+2026-12-23T01:04:56.948013-05:00 debian systemd-logind[656]: Session 25 logged out. Waiting for processes to exit.
+2026-12-23T01:04:56.955265-05:00 debian systemd-logind[656]: Removed session 25.
+2026-12-23T01:04:56.960549-05:00 debian systemd-logind[656]: Session 21 logged out. Waiting for processes to exit.
+2026-12-23T01:04:56.964987-05:00 debian systemd-logind[656]: Removed session 21.
+2026-12-23T01:04:56.978368-05:00 debian systemd-logind[656]: Session 24 logged out. Waiting for processes to exit.
+2026-12-23T01:04:56.985237-05:00 debian systemd-logind[656]: Removed session 24.
+2026-12-23T01:04:57.022990-05:00 debian systemd-logind[656]: Session 23 logged out. Waiting for processes to exit.
+2026-12-23T01:04:57.027246-05:00 debian systemd-logind[656]: Removed session 23.
+2026-12-23T01:04:57.830184-05:00 debian userdel[6243]: delete user 'installer'
+2026-12-23T01:04:57.832782-05:00 debian userdel[6243]: removed group 'installer' owned by 'installer'
+2026-12-23T01:04:57.833045-05:00 debian userdel[6243]: removed shadow group 'installer' owned by 'installer'
+2026-12-23T01:04:57.920473-05:00 debian sshd-session[6220]: Received disconnect from 192.168.56.1 port 50352:11: disconnected by user
+2026-12-23T01:04:57.920870-05:00 debian sshd-session[6220]: Disconnected from user root 192.168.56.1 port 50352
+2026-12-23T01:04:57.922374-05:00 debian sshd-session[6213]: pam_unix(sshd:session): session closed for user root
+2026-12-23T01:04:57.930886-05:00 debian systemd-logind[656]: Session 53 logged out. Waiting for processes to exit.
+2026-12-23T01:04:57.934761-05:00 debian systemd-logind[656]: Removed session 53.
+2026-12-23T01:05:01.733456-05:00 debian CRON[6251]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:05:01.742841-05:00 debian CRON[6251]: pam_unix(cron:session): session closed for user root
+2026-12-23T01:05:07.072490-05:00 debian sshd-session[6255]: Accepted publickey for root from 192.168.56.1 port 14018 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:05:07.075373-05:00 debian sshd-session[6255]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:05:07.092367-05:00 debian systemd-logind[656]: New session 55 of user root.
+2026-12-23T01:05:07.412996-05:00 debian sshd-session[6263]: Received disconnect from 192.168.56.1 port 14018:11: disconnected by user
+2026-12-23T01:05:07.413433-05:00 debian sshd-session[6263]: Disconnected from user root 192.168.56.1 port 14018
+2026-12-23T01:05:07.414128-05:00 debian sshd-session[6255]: pam_unix(sshd:session): session closed for user root
+2026-12-23T01:05:07.424985-05:00 debian systemd-logind[656]: Session 55 logged out. Waiting for processes to exit.
+2026-12-23T01:05:07.429143-05:00 debian systemd-logind[656]: Removed session 55.
+2026-12-23T01:05:14.755017-05:00 debian sshd-session[6270]: Accepted publickey for root from 192.168.56.1 port 16728 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:05:14.759349-05:00 debian sshd-session[6270]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:05:14.773911-05:00 debian systemd-logind[656]: New session 56 of user root.
+2026-12-23T01:05:15.070534-05:00 debian sshd-session[6277]: Received disconnect from 192.168.56.1 port 16728:11: disconnected by user
+2026-12-23T01:05:15.071048-05:00 debian sshd-session[6277]: Disconnected from user root 192.168.56.1 port 16728
+2026-12-23T01:05:15.071228-05:00 debian sshd-session[6270]: pam_unix(sshd:session): session closed for user root
+2026-12-23T01:05:15.081344-05:00 debian systemd-logind[656]: Session 56 logged out. Waiting for processes to exit.
+2026-12-23T01:05:15.083947-05:00 debian systemd-logind[656]: Removed session 56.
+2026-12-23T01:05:28.302129-05:00 debian sshd-session[6296]: Accepted publickey for root from 192.168.56.1 port 8428 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:05:28.305024-05:00 debian sshd-session[6296]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:05:28.317091-05:00 debian systemd-logind[656]: New session 57 of user root.
+2026-12-23T01:05:36.587745-05:00 debian sshd-session[6311]: Accepted publickey for root from 192.168.56.1 port 52082 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:05:36.591702-05:00 debian sshd-session[6311]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:05:36.605584-05:00 debian systemd-logind[656]: New session 58 of user root.
+2026-12-23T01:05:45.809829-05:00 debian sshd-session[6335]: Accepted publickey for root from 192.168.56.1 port 11259 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:05:45.810106-05:00 debian sshd-session[6335]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:05:45.822365-05:00 debian systemd-logind[656]: New session 59 of user root.
+2026-12-23T01:05:56.204918-05:00 debian sshd-session[6362]: Accepted publickey for root from 192.168.56.1 port 11260 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:05:56.207909-05:00 debian sshd-session[6362]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:05:56.222094-05:00 debian systemd-logind[656]: New session 60 of user root.
+2026-12-23T01:06:05.510108-05:00 debian sshd-session[6376]: Accepted publickey for root from 192.168.56.1 port 11261 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:06:05.513370-05:00 debian sshd-session[6376]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:06:05.525097-05:00 debian systemd-logind[656]: New session 61 of user root.
+2026-12-23T01:06:16.466415-05:00 debian sshd-session[6392]: Accepted publickey for root from 192.168.56.1 port 1647 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:06:16.471207-05:00 debian sshd-session[6392]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:06:16.488445-05:00 debian systemd-logind[656]: New session 62 of user root.
+2026-12-23T01:06:25.848511-05:00 debian sshd-session[6417]: Accepted publickey for root from 192.168.56.1 port 1648 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:06:25.852244-05:00 debian sshd-session[6417]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:06:25.865674-05:00 debian systemd-logind[656]: New session 63 of user root.
+2026-12-23T01:06:35.109652-05:00 debian sshd-session[6440]: Accepted publickey for root from 192.168.56.1 port 1649 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:06:35.112638-05:00 debian sshd-session[6440]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:06:35.128097-05:00 debian systemd-logind[656]: New session 64 of user root.
+2026-12-23T01:07:02.180864-05:00 debian sshd-session[6642]: Accepted publickey for root from 192.168.56.1 port 5444 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:07:02.182993-05:00 debian sshd-session[6642]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:07:02.198819-05:00 debian systemd-logind[656]: New session 65 of user root.
+2026-12-23T01:07:04.732319-05:00 debian sshd-session[6649]: Received disconnect from 192.168.56.1 port 5444:11: disconnected by user
+2026-12-23T01:07:04.732850-05:00 debian sshd-session[6649]: Disconnected from user root 192.168.56.1 port 5444
+2026-12-23T01:07:04.733189-05:00 debian sshd-session[6642]: pam_unix(sshd:session): session closed for user root
+2026-12-23T01:07:04.744427-05:00 debian systemd-logind[656]: Session 65 logged out. Waiting for processes to exit.
+2026-12-23T01:07:04.748739-05:00 debian systemd-logind[656]: Removed session 65.
+2026-12-23T01:07:05.586799-05:00 debian sshd-session[6966]: Accepted publickey for root from 192.168.56.1 port 5447 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:07:05.590691-05:00 debian sshd-session[6966]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:07:05.607560-05:00 debian systemd-logind[656]: New session 66 of user root.
+2026-12-23T01:07:34.690099-05:00 debian sshd-session[7153]: Accepted publickey for root from 192.168.56.1 port 24021 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:07:34.694490-05:00 debian sshd-session[7153]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:07:34.708088-05:00 debian systemd-logind[656]: New session 67 of user root.
+2026-12-23T01:07:37.021588-05:00 debian sshd-session[7160]: Received disconnect from 192.168.56.1 port 24021:11: disconnected by user
+2026-12-23T01:07:37.023314-05:00 debian sshd-session[7160]: Disconnected from user root 192.168.56.1 port 24021
+2026-12-23T01:07:37.024695-05:00 debian sshd-session[7153]: pam_unix(sshd:session): session closed for user root
+2026-12-23T01:07:37.040552-05:00 debian systemd-logind[656]: Session 67 logged out. Waiting for processes to exit.
+2026-12-23T01:07:37.043497-05:00 debian systemd-logind[656]: Removed session 67.
+2026-12-23T01:07:37.842744-05:00 debian sshd-session[7475]: Accepted publickey for root from 192.168.56.1 port 24023 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:07:37.845413-05:00 debian sshd-session[7475]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:07:37.863505-05:00 debian systemd-logind[656]: New session 68 of user root.
+2026-12-23T01:07:48.244218-05:00 debian sshd-session[7653]: Accepted publickey for root from 192.168.56.1 port 1946 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:07:48.246332-05:00 debian sshd-session[7653]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:07:48.268204-05:00 debian systemd-logind[656]: New session 69 of user root.
+2026-12-23T01:08:08.598749-05:00 debian sshd-session[7679]: Accepted publickey for root from 192.168.56.1 port 4174 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:08:08.612288-05:00 debian sshd-session[7679]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:08:08.613476-05:00 debian systemd-logind[656]: New session 70 of user root.
+2026-12-23T01:08:08.697553-05:00 debian sshd-session[7686]: Received disconnect from 192.168.56.1 port 4174:11: disconnected by user
+2026-12-23T01:08:08.697775-05:00 debian sshd-session[7686]: Disconnected from user root 192.168.56.1 port 4174
+2026-12-23T01:08:08.697850-05:00 debian sshd-session[7679]: pam_unix(sshd:session): session closed for user root
+2026-12-23T01:08:08.710169-05:00 debian systemd-logind[656]: Session 70 logged out. Waiting for processes to exit.
+2026-12-23T01:08:08.714601-05:00 debian systemd-logind[656]: Removed session 70.
+2026-12-23T01:08:19.843857-05:00 debian sshd-session[7693]: Accepted publickey for root from 192.168.56.1 port 46306 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:08:19.846208-05:00 debian sshd-session[7693]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:08:19.868584-05:00 debian systemd-logind[656]: New session 71 of user root.
+2026-12-23T01:08:19.961528-05:00 debian sshd-session[7700]: Received disconnect from 192.168.56.1 port 46306:11: disconnected by user
+2026-12-23T01:08:19.961828-05:00 debian sshd-session[7700]: Disconnected from user root 192.168.56.1 port 46306
+2026-12-23T01:08:19.961874-05:00 debian sshd-session[7693]: pam_unix(sshd:session): session closed for user root
+2026-12-23T01:08:19.969672-05:00 debian systemd-logind[656]: Session 71 logged out. Waiting for processes to exit.
+2026-12-23T01:08:19.973269-05:00 debian systemd-logind[656]: Removed session 71.
+2026-12-23T01:08:20.156344-05:00 debian sshd-session[7706]: Accepted publickey for root from 192.168.56.1 port 46307 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+2026-12-23T01:08:20.158458-05:00 debian sshd-session[7706]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+2026-12-23T01:08:20.176037-05:00 debian systemd-logind[656]: New session 72 of user root.

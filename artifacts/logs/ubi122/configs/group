@@ -52,4 +52,4 @@ bluetooth:x:103:user
 user:x:1000:
 ssl-cert:x:104:postgres
 postgres:x:105:
-dev:x:1001:
+installer:x:1001:

@@ -996,1192 +996,779 @@ Dec 21 01:33:51 debian systemd[1111]: Activating special unit exit.target...
 Dec 21 01:33:51 debian systemd[1111]: Stopped target default.target - Main User Target.
 Dec 21 01:33:51 debian systemd[1111]: Stopping mpris-proxy.service - Bluetooth mpris proxy...
 Dec 21 01:33:51 debian systemd[1111]: Stopped mpris-proxy.service - Bluetooth mpris proxy.
-Dec 21 01:33:51 debian systemd[1111]: Stopping dbus.service - D-Bus User Message Bus...
-Dec 21 01:33:51 debian systemd[1111]: Stopped dbus.service - D-Bus User Message Bus.
-Dec 21 01:33:51 debian systemd[1111]: Removed slice session.slice - User Core Session Slice.
-Dec 21 01:33:51 debian systemd[1111]: Stopped target basic.target - Basic System.
-Dec 21 01:33:51 debian systemd[1111]: Stopped target paths.target - Paths.
-Dec 21 01:33:51 debian systemd[1111]: Stopped target sockets.target - Sockets.
-Dec 21 01:33:51 debian systemd[1111]: Stopped target timers.target - Timers.
-Dec 21 01:33:51 debian systemd[1111]: Closed dbus.socket - D-Bus User Message Bus Socket.
-Dec 21 01:33:51 debian systemd[1111]: Stopping ssh-agent.socket - OpenSSH Agent socket...
-Dec 21 01:33:51 debian systemd[1111]: Closed ssh-agent.socket - OpenSSH Agent socket.
-Dec 21 01:33:51 debian systemd[1111]: Removed slice app.slice - User Application Slice.
-Dec 21 01:33:51 debian systemd[1111]: Reached target shutdown.target - Shutdown.
-Dec 21 01:33:51 debian systemd[1111]: Finished systemd-exit.service - Exit the Session.
-Dec 21 01:33:51 debian systemd[1111]: Reached target exit.target - Exit the Session.
-Dec 21 01:33:51 debian systemd-logind[656]: Removed session 8.
-Dec 21 01:33:51 debian systemd[1]: user@1000.service: Deactivated successfully.
-Dec 21 01:33:51 debian systemd[1]: Stopped user@1000.service - User Manager for UID 1000.
-Dec 21 01:33:51 debian systemd[1]: Stopping user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
-Dec 21 01:33:51 debian systemd[1]: run-user-1000.mount: Deactivated successfully.
-Dec 21 01:33:51 debian systemd[1]: user-runtime-dir@1000.service: Deactivated successfully.
-Dec 21 01:33:51 debian systemd[1]: Stopped user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
-Dec 21 01:33:51 debian systemd[1]: Removed slice user-1000.slice - User Slice of UID 1000.
+Dec 21 01:33:52 debian systemd[1111]: Stopping dbus.service - D-Bus User Message Bus...
+Dec 21 01:33:52 debian systemd[1111]: Stopped dbus.service - D-Bus User Message Bus.
+Dec 21 01:33:52 debian systemd[1111]: Removed slice session.slice - User Core Session Slice.
+Dec 21 01:33:52 debian systemd[1111]: Stopped target basic.target - Basic System.
+Dec 21 01:33:52 debian systemd[1111]: Stopped target paths.target - Paths.
+Dec 21 01:33:52 debian systemd[1111]: Stopped target sockets.target - Sockets.
+Dec 21 01:33:52 debian systemd[1111]: Stopped target timers.target - Timers.
+Dec 21 01:33:52 debian systemd[1111]: Closed dbus.socket - D-Bus User Message Bus Socket.
+Dec 21 01:33:52 debian systemd[1111]: Stopping ssh-agent.socket - OpenSSH Agent socket...
 Dec 21 01:33:52 debian kernel: e1000: enp0s3 NIC Link is Down
 Dec 21 01:33:52 debian dhcpcd[696]: enp0s3: carrier lost
+Dec 21 01:33:52 debian systemd[1111]: Closed ssh-agent.socket - OpenSSH Agent socket.
+Dec 21 01:33:52 debian systemd[1111]: Removed slice app.slice - User Application Slice.
+Dec 21 01:33:52 debian systemd[1111]: Reached target shutdown.target - Shutdown.
+Dec 21 01:33:52 debian systemd[1111]: Finished systemd-exit.service - Exit the Session.
+Dec 21 01:33:52 debian systemd[1111]: Reached target exit.target - Exit the Session.
 Dec 21 01:33:52 debian dhcpcd[696]: enp0s3: deleting address fd17:625c:f037:2:c811:8e2d:4678:bcb/64
 Dec 21 01:33:52 debian dhcpcd[696]: enp0s3: deleting route to fd17:625c:f037:2::/64
 Dec 21 01:33:52 debian dhcpcd[696]: enp0s3: deleting default route via fe80::2
+Dec 21 01:33:52 debian systemd-logind[656]: Removed session 8.
+Dec 21 01:33:52 debian (sd-pam)[1113]: pam_unix(systemd-user:session): session closed for user user
+Dec 21 01:33:52 debian systemd[1]: user@1000.service: Deactivated successfully.
+Dec 21 01:33:52 debian systemd[1]: Stopped user@1000.service - User Manager for UID 1000.
+Dec 21 01:33:52 debian systemd[1]: Stopping user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
 Dec 21 01:33:52 debian dhcpcd[696]: enp0s3: deleting address fe80::cea7:8cdb:6ed3:ea86
 Dec 21 01:33:52 debian dhcpcd[696]: enp0s3: deleting route to 10.0.2.0/24
 Dec 21 01:33:52 debian dhcpcd[696]: enp0s3: deleting default route via 10.0.2.2
+Dec 21 01:33:52 debian systemd[1]: run-user-1000.mount: Deactivated successfully.
+Dec 21 01:33:52 debian systemd[1]: user-runtime-dir@1000.service: Deactivated successfully.
+Dec 21 01:33:52 debian systemd[1]: Stopped user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
+Dec 21 01:33:52 debian systemd[1]: Removed slice user-1000.slice - User Slice of UID 1000.
 Dec 21 01:33:52 debian kernel: usb 2-1: new full-speed USB device number 4 using ohci-pci
-Dec 21 01:33:52 debian kernel: usb 2-1: New USB device found, idVendor=80ee, idProduct=0021, bcdDevice= 1.00
-Dec 21 01:33:52 debian kernel: usb 2-1: New USB device strings: Mfr=1, Product=3, SerialNumber=0
-Dec 21 01:33:52 debian kernel: usb 2-1: Product: USB Tablet
-Dec 21 01:33:52 debian kernel: usb 2-1: Manufacturer: VirtualBox
-Dec 21 01:33:52 debian kernel: input: VirtualBox USB Tablet as /devices/pci0000:00/0000:00:06.0/usb2/2-1/2-1:1.0/0003:80EE:0021.0003/input/input10
-Dec 21 01:33:52 debian kernel: hid-generic 0003:80EE:0021.0003: input,hidraw0: USB HID v1.10 Mouse [VirtualBox USB Tablet] on usb-0000:00:06.0-1/input0
 Dec 21 01:33:53 debian kernel: e1000: enp0s8 NIC Link is Down
 Dec 21 01:33:53 debian dhcpcd[965]: enp0s8: carrier lost
 Dec 21 01:33:53 debian dhcpcd[965]: enp0s8: deleting address fe80::7ad5:4626:27c9:5c1
 Dec 21 01:33:53 debian dhcpcd[965]: enp0s8: deleting route to 192.168.56.0/24
-Dec 21 01:33:57 debian dhcpcd[965]: enp0s8: carrier acquired
+Dec 21 01:33:53 debian kernel: usb 2-1: New USB device found, idVendor=80ee, idProduct=0021, bcdDevice= 1.00
+Dec 21 01:33:53 debian kernel: usb 2-1: New USB device strings: Mfr=1, Product=3, SerialNumber=0
+Dec 21 01:33:53 debian kernel: usb 2-1: Product: USB Tablet
+Dec 21 01:33:53 debian kernel: usb 2-1: Manufacturer: VirtualBox
+Dec 21 01:33:53 debian kernel: input: VirtualBox USB Tablet as /devices/pci0000:00/0000:00:06.0/usb2/2-1/2-1:1.0/0003:80EE:0021.0003/input/input10
+Dec 21 01:33:53 debian kernel: hid-generic 0003:80EE:0021.0003: input,hidraw0: USB HID v1.10 Mouse [VirtualBox USB Tablet] on usb-0000:00:06.0-1/input0
 Dec 21 01:33:57 debian kernel: e1000: enp0s8 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
+Dec 21 01:33:57 debian dhcpcd[965]: enp0s8: carrier acquired
 Dec 21 01:33:57 debian dhcpcd[965]: enp0s8: IAID 27:ba:b1:34
 Dec 21 01:33:57 debian dhcpcd[965]: enp0s8: adding address fe80::7ad5:4626:27c9:5c1
 Dec 21 01:33:57 debian dhcpcd[965]: enp0s8: rebinding lease of 192.168.56.108
 Dec 21 01:33:57 debian dhcpcd[965]: enp0s8: probing address 192.168.56.108/24
-Dec 21 01:33:58 debian kernel: e1000: enp0s3 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
 Dec 21 01:33:58 debian dhcpcd[696]: enp0s3: carrier acquired
+Dec 21 01:33:58 debian kernel: e1000: enp0s3 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
 Dec 21 01:33:58 debian dhcpcd[696]: enp0s3: IAID 27:53:2c:73
 Dec 21 01:33:58 debian dhcpcd[696]: enp0s3: adding address fe80::cea7:8cdb:6ed3:ea86
 Dec 21 01:33:58 debian dhcpcd[965]: enp0s8: soliciting an IPv6 router
-Dec 21 01:33:58 debian dhcpcd[696]: enp0s3: rebinding lease of 10.0.2.15
-Dec 21 01:33:58 debian dhcpcd[696]: enp0s3: probing address 10.0.2.15/24
-Dec 21 01:33:59 debian dhcpcd[696]: enp0s3: soliciting an IPv6 router
-Dec 21 01:33:59 debian dhcpcd[696]: enp0s3: Router Advertisement from fe80::2
-Dec 21 01:33:59 debian dhcpcd[696]: enp0s3: adding address fd17:625c:f037:2:c811:8e2d:4678:bcb/64
-Dec 21 01:33:59 debian dhcpcd[696]: enp0s3: adding route to fd17:625c:f037:2::/64
-Dec 21 01:33:59 debian dhcpcd[696]: enp0s3: adding default route via fe80::2
+Dec 21 01:33:59 debian dhcpcd[696]: enp0s3: rebinding lease of 10.0.2.15
+Dec 21 01:33:59 debian dhcpcd[696]: enp0s3: probing address 10.0.2.15/24
+Dec 21 01:34:00 debian dhcpcd[696]: enp0s3: soliciting an IPv6 router
+Dec 21 01:34:00 debian dhcpcd[696]: enp0s3: Router Advertisement from fe80::2
+Dec 21 01:34:00 debian dhcpcd[696]: enp0s3: adding address fd17:625c:f037:2:c811:8e2d:4678:bcb/64
+Dec 21 01:34:00 debian dhcpcd[696]: enp0s3: adding route to fd17:625c:f037:2::/64
+Dec 21 01:34:00 debian dhcpcd[696]: enp0s3: adding default route via fe80::2
 Dec 21 01:34:03 debian dhcpcd[965]: enp0s8: leased 192.168.56.108 for 600 seconds
 Dec 21 01:34:03 debian dhcpcd[965]: enp0s8: adding route to 192.168.56.0/24
-Dec 21 01:34:05 debian dhcpcd[696]: enp0s3: leased 10.0.2.15 for 86400 seconds
-Dec 21 01:34:05 debian dhcpcd[696]: enp0s3: adding route to 10.0.2.0/24
-Dec 21 01:34:05 debian dhcpcd[696]: enp0s3: adding default route via 10.0.2.2
-Dec 21 01:34:11 debian dhcpcd[965]: enp0s8: no IPv6 Routers available
-Dec 21 01:34:16 debian sshd-session[1291]: Accepted password for user from 192.168.56.1 port 16711 ssh2
-Dec 21 01:34:16 debian sshd-session[1291]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 21 01:34:16 debian systemd[1]: Created slice user-1000.slice - User Slice of UID 1000.
-Dec 21 01:34:16 debian systemd[1]: Starting user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
-Dec 21 01:34:16 debian systemd-logind[656]: New session 11 of user user.
-Dec 21 01:34:16 debian systemd[1]: Finished user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
-Dec 21 01:34:16 debian systemd[1]: Starting user@1000.service - User Manager for UID 1000...
-Dec 21 01:34:16 debian (systemd)[1297]: pam_unix(systemd-user:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 21 01:34:16 debian systemd-logind[656]: New session 12 of user user.
-Dec 21 01:34:16 debian systemd[1297]: Queued start job for default target default.target.
-Dec 21 01:34:16 debian systemd[1297]: Created slice app.slice - User Application Slice.
-Dec 21 01:34:16 debian systemd[1297]: Reached target paths.target - Paths.
-Dec 21 01:34:16 debian systemd[1297]: Reached target timers.target - Timers.
-Dec 21 01:34:16 debian systemd[1297]: Starting dbus.socket - D-Bus User Message Bus Socket...
-Dec 21 01:34:16 debian systemd[1297]: Starting ssh-agent.socket - OpenSSH Agent socket...
-Dec 21 01:34:16 debian systemd[1297]: Listening on dbus.socket - D-Bus User Message Bus Socket.
-Dec 21 01:34:16 debian systemd[1297]: Listening on ssh-agent.socket - OpenSSH Agent socket.
-Dec 21 01:34:16 debian systemd[1297]: Reached target sockets.target - Sockets.
-Dec 21 01:34:16 debian systemd[1297]: Reached target basic.target - Basic System.
-Dec 21 01:34:16 debian systemd[1]: Started user@1000.service - User Manager for UID 1000.
-Dec 21 01:34:16 debian systemd[1297]: Started mpris-proxy.service - Bluetooth mpris proxy.
-Dec 21 01:34:16 debian systemd[1297]: Reached target default.target - Main User Target.
-Dec 21 01:34:16 debian systemd[1297]: Startup finished in 218ms.
-Dec 21 01:34:16 debian systemd[1]: Started session-11.scope - Session 11 of User user.
-Dec 21 01:34:16 debian systemd[1297]: Created slice session.slice - User Core Session Slice.
-Dec 21 01:34:16 debian systemd[1297]: Starting dbus.service - D-Bus User Message Bus...
-Dec 21 01:34:16 debian systemd[1297]: Started dbus.service - D-Bus User Message Bus.
-Dec 22 00:15:19 debian systemd[1]: Starting apt-listchanges.service - Initialize apt-listchanges database for APT...
-Dec 22 00:15:19 debian systemd[1]: Starting dpkg-db-backup.service - Daily dpkg database backup service...
-Dec 22 00:15:19 debian systemd[1]: dpkg-db-backup.service: Deactivated successfully.
-Dec 22 00:15:19 debian systemd[1]: Finished dpkg-db-backup.service - Daily dpkg database backup service.
-Dec 22 00:15:23 debian systemctl[1724]: Removed '/etc/systemd/system/timers.target.wants/apt-listchanges.timer'.
-Dec 22 00:15:23 debian systemd[1]: Reload requested from client PID 1724 ('systemctl') (unit apt-listchanges.service)...
-Dec 22 00:15:23 debian systemd[1]: Reloading...
-Dec 22 00:15:23 debian systemd-ssh-generator[1752]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:15:23 debian (sd-exec-[1744]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:15:24 debian systemd[1]: Reloading finished in 125 ms.
-Dec 22 00:15:24 debian systemd[1]: apt-listchanges.timer: Deactivated successfully.
-Dec 22 00:15:24 debian systemd[1]: Stopped apt-listchanges.timer - Try hourly to initialize apt-listchanges database for APT.
-Dec 22 00:15:24 debian systemd[1]: apt-listchanges.service: Deactivated successfully.
-Dec 22 00:15:24 debian systemd[1]: Finished apt-listchanges.service - Initialize apt-listchanges database for APT.
-Dec 22 00:15:24 debian systemd[1]: apt-listchanges.service: Consumed 3.236s CPU time, 31M memory peak.
-Dec 22 00:16:45 debian anacron[642]: Job `cron.weekly' started
-Dec 22 00:16:45 debian anacron[1766]: Updated timestamp for job `cron.weekly' to 2026-12-22
-Dec 22 00:16:45 debian anacron[642]: Job `cron.weekly' terminated
-Dec 22 00:16:45 debian anacron[642]: Job `cron.monthly' started
-Dec 22 00:16:45 debian anacron[642]: Job `cron.monthly' terminated
-Dec 22 00:16:45 debian anacron[1772]: Updated timestamp for job `cron.monthly' to 2026-12-22
-Dec 22 00:16:45 debian anacron[642]: Job `cron.yearly' started
-Dec 22 00:16:45 debian anacron[1777]: Updated timestamp for job `cron.yearly' to 2026-12-22
-Dec 22 00:16:45 debian systemd[1]: anacron.service: Deactivated successfully.
-Dec 22 00:16:45 debian anacron[642]: Job `cron.yearly' terminated
-Dec 22 00:16:45 debian anacron[642]: Normal exit (4 jobs run)
-Dec 22 00:17:01 debian CRON[1781]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:17:01 debian CRON[1783]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
-Dec 22 00:17:01 debian CRON[1781]: pam_unix(cron:session): session closed for user root
-Dec 22 00:19:08 debian kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 7244722204 wd_nsec: 7244718487
-Dec 22 00:21:41 debian systemd[1]: Starting systemd-tmpfiles-clean.service - Cleanup of Temporary Directories...
-Dec 22 00:21:41 debian systemd-tmpfiles[1815]: /usr/lib/tmpfiles.d/legacy.conf:14: Duplicate line for path "/run/lock", ignoring.
-Dec 22 00:21:41 debian systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
-Dec 22 00:21:41 debian systemd[1]: Finished systemd-tmpfiles-clean.service - Cleanup of Temporary Directories.
-Dec 22 00:23:15 debian sshd-session[1836]: Connection closed by 192.168.56.1 port 27201
-Dec 22 00:24:05 debian sshd-session[1845]: Accepted publickey for root from 192.168.56.1 port 48077 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:24:05 debian sshd-session[1845]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:24:05 debian systemd-logind[656]: New session 14 of user root.
-Dec 22 00:24:05 debian systemd[1]: Started session-14.scope - Session 14 of User root.
-Dec 22 00:24:05 debian sshd-session[1852]: Received disconnect from 192.168.56.1 port 48077:11: disconnected by user
-Dec 22 00:24:05 debian sshd-session[1852]: Disconnected from user root 192.168.56.1 port 48077
-Dec 22 00:24:05 debian sshd-session[1845]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:24:05 debian systemd-logind[656]: Session 14 logged out. Waiting for processes to exit.
-Dec 22 00:24:05 debian systemd[1]: session-14.scope: Deactivated successfully.
-Dec 22 00:24:05 debian systemd-logind[656]: Removed session 14.
-Dec 22 00:24:05 debian sshd-session[1856]: Accepted publickey for user from 192.168.56.1 port 48078 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:24:05 debian sshd-session[1856]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 22 00:24:05 debian systemd-logind[656]: New session 15 of user user.
-Dec 22 00:24:05 debian systemd[1]: Started session-15.scope - Session 15 of User user.
-Dec 22 00:24:05 debian sshd-session[1864]: Received disconnect from 192.168.56.1 port 48078:11: disconnected by user
-Dec 22 00:24:05 debian sshd-session[1864]: Disconnected from user user 192.168.56.1 port 48078
-Dec 22 00:24:05 debian systemd[1]: session-15.scope: Deactivated successfully.
-Dec 22 00:24:05 debian sshd-session[1856]: pam_unix(sshd:session): session closed for user user
-Dec 22 00:24:05 debian systemd-logind[656]: Session 15 logged out. Waiting for processes to exit.
-Dec 22 00:24:05 debian systemd-logind[656]: Removed session 15.
-Dec 22 00:24:12 debian sshd-session[1868]: Accepted publickey for root from 192.168.56.1 port 34829 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:24:12 debian sshd-session[1868]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:24:12 debian systemd-logind[656]: New session 16 of user root.
-Dec 22 00:24:12 debian systemd[1]: Started session-16.scope - Session 16 of User root.
-Dec 22 00:24:32 debian sshd-session[1879]: Accepted publickey for root from 192.168.56.1 port 37869 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:24:32 debian sshd-session[1879]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:24:32 debian systemd-logind[656]: New session 17 of user root.
-Dec 22 00:24:32 debian systemd[1]: Started session-17.scope - Session 17 of User root.
-Dec 22 00:25:13 debian sshd-session[1891]: Accepted publickey for root from 192.168.56.1 port 20665 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:25:13 debian sshd-session[1891]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:25:13 debian systemd-logind[656]: New session 18 of user root.
-Dec 22 00:25:13 debian systemd[1]: Started session-18.scope - Session 18 of User root.
-Dec 22 00:25:27 debian sshd-session[1905]: Accepted publickey for root from 192.168.56.1 port 20669 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:25:27 debian sshd-session[1905]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:25:27 debian systemd-logind[656]: New session 19 of user root.
-Dec 22 00:25:27 debian systemd[1]: Started session-19.scope - Session 19 of User root.
-Dec 22 00:26:17 debian addgroup[2495]: Selecting GID from range 100 to 999 ...
-Dec 22 00:26:17 debian addgroup[2495]: Adding group `ssl-cert' (GID 104) ...
-Dec 22 00:26:17 debian groupadd[2498]: group added to /etc/group: name=ssl-cert, GID=104
-Dec 22 00:26:17 debian groupadd[2498]: group added to /etc/gshadow: name=ssl-cert
-Dec 22 00:26:17 debian groupadd[2498]: new group: name=ssl-cert, GID=104
-Dec 22 00:26:17 debian systemd[1]: Reload requested from client PID 2598 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:17 debian systemd[1]: Reloading...
-Dec 22 00:26:17 debian systemd-ssh-generator[2631]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:17 debian (sd-exec-[2621]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:17 debian systemd[1]: Reloading finished in 115 ms.
-Dec 22 00:26:17 debian systemd[1]: Starting apt-daily-upgrade.service - Daily apt upgrade and clean activities...
-Dec 22 00:26:17 debian systemd[1]: apt-daily-upgrade.service: Deactivated successfully.
-Dec 22 00:26:17 debian systemd[1]: Finished apt-daily-upgrade.service - Daily apt upgrade and clean activities.
-Dec 22 00:26:18 debian systemd[1]: Reload requested from client PID 2682 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:18 debian systemd[1]: Reloading...
-Dec 22 00:26:18 debian systemd-ssh-generator[2713]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:18 debian (sd-exec-[2703]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:18 debian systemd[1]: Reloading finished in 144 ms.
-Dec 22 00:26:18 debian systemd[1]: Reload requested from client PID 2719 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:18 debian systemd[1]: Reloading...
-Dec 22 00:26:18 debian systemd-ssh-generator[2750]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:18 debian (sd-exec-[2740]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:18 debian systemd[1]: Reloading finished in 139 ms.
-Dec 22 00:26:18 debian systemd[1]: Starting apt-daily.service - Daily apt download activities...
-Dec 22 00:26:18 debian systemd[1]: Reload requested from client PID 2761 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:18 debian systemd[1]: Reloading...
-Dec 22 00:26:18 debian systemd-ssh-generator[2794]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:18 debian (sd-exec-[2784]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:18 debian systemd[1]: Reloading finished in 149 ms.
-Dec 22 00:26:19 debian systemd[1]: Starting logrotate.service - Rotate log files...
-Dec 22 00:26:19 debian systemd[1]: Reload requested from client PID 2800 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:19 debian systemd[1]: Reloading...
-Dec 22 00:26:19 debian systemd-ssh-generator[2836]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:19 debian (sd-exec-[2826]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:19 debian systemd[1]: Reloading finished in 124 ms.
-Dec 22 00:26:19 debian systemd[1]: logrotate.service: Deactivated successfully.
-Dec 22 00:26:19 debian systemd[1]: Finished logrotate.service - Rotate log files.
-Dec 22 00:26:19 debian systemd[1]: Reload requested from client PID 2757 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:19 debian systemd[1]: Reloading...
-Dec 22 00:26:19 debian systemd-ssh-generator[2877]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:19 debian (sd-exec-[2867]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:19 debian systemd[1]: Reloading finished in 121 ms.
-Dec 22 00:26:19 debian systemd[1]: apt-daily.service: Deactivated successfully.
-Dec 22 00:26:19 debian systemd[1]: Finished apt-daily.service - Daily apt download activities.
-Dec 22 00:26:19 debian systemd[1]: Reload requested from client PID 2923 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:19 debian systemd[1]: Reloading...
-Dec 22 00:26:19 debian (sd-exec-[2944]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:19 debian systemd-ssh-generator[2954]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:19 debian systemd[1]: Reloading finished in 143 ms.
-Dec 22 00:26:20 debian systemd[1]: Reload requested from client PID 2973 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:20 debian systemd[1]: Reloading...
-Dec 22 00:26:20 debian systemd-ssh-generator[3004]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:20 debian (sd-exec-[2994]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:20 debian systemd[1]: Reloading finished in 132 ms.
-Dec 22 00:26:20 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
-Dec 22 00:26:20 debian augenrules[3018]: /usr/sbin/augenrules: No change
-Dec 22 00:26:20 debian augenrules[3033]: No rules
-Dec 22 00:26:20 debian augenrules[3033]: enabled 0
-Dec 22 00:26:20 debian augenrules[3033]: failure 1
-Dec 22 00:26:20 debian augenrules[3033]: pid 0
-Dec 22 00:26:20 debian augenrules[3033]: rate_limit 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog_limit 8192
-Dec 22 00:26:20 debian augenrules[3033]: lost 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog_wait_time 15000
-Dec 22 00:26:20 debian augenrules[3033]: backlog_wait_time_actual 0
-Dec 22 00:26:20 debian augenrules[3033]: enabled 0
-Dec 22 00:26:20 debian augenrules[3033]: failure 1
-Dec 22 00:26:20 debian augenrules[3033]: pid 0
-Dec 22 00:26:20 debian augenrules[3033]: rate_limit 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog_limit 8192
-Dec 22 00:26:20 debian augenrules[3033]: lost 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog_wait_time 15000
-Dec 22 00:26:20 debian augenrules[3033]: backlog_wait_time_actual 0
-Dec 22 00:26:20 debian augenrules[3033]: enabled 0
-Dec 22 00:26:20 debian augenrules[3033]: failure 1
-Dec 22 00:26:20 debian augenrules[3033]: pid 0
-Dec 22 00:26:20 debian augenrules[3033]: rate_limit 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog_limit 8192
-Dec 22 00:26:20 debian augenrules[3033]: lost 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog 0
-Dec 22 00:26:20 debian augenrules[3033]: backlog_wait_time 60000
-Dec 22 00:26:20 debian augenrules[3033]: backlog_wait_time_actual 0
-Dec 22 00:26:20 debian systemd[1]: audit-rules.service: Deactivated successfully.
-Dec 22 00:26:20 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
-Dec 22 00:26:20 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 22 00:26:20 debian auditd[3043]: No plugins found, not dispatching events
-Dec 22 00:26:20 debian auditd[3043]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 22 00:26:20 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 22 00:26:20 debian systemd[1]: Reload requested from client PID 3061 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:20 debian systemd[1]: Reloading...
-Dec 22 00:26:20 debian systemd-ssh-generator[3092]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:20 debian (sd-exec-[3082]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:20 debian systemd[1]: Reloading finished in 131 ms.
-Dec 22 00:26:20 debian systemd[1]: Listening on syslog.socket - Syslog Socket.
-Dec 22 00:26:20 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 22 00:26:20 debian rsyslogd[3103]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 22 00:26:20 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 22 00:26:20 debian rsyslogd[3103]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="3103" x-info="https://www.rsyslog.com"] start
-Dec 22 00:26:20 debian adduser[3112]: Selecting UID from range 100 to 999 ...
-Dec 22 00:26:20 debian adduser[3112]: Selecting GID from range 100 to 999 ...
-Dec 22 00:26:20 debian adduser[3112]: Adding system user `postgres' (UID 101) ...
-Dec 22 00:26:20 debian adduser[3112]: Adding new group `postgres' (GID 105) ...
-Dec 22 00:26:20 debian groupadd[3117]: group added to /etc/group: name=postgres, GID=105
-Dec 22 00:26:20 debian groupadd[3117]: group added to /etc/gshadow: name=postgres
-Dec 22 00:26:20 debian groupadd[3117]: new group: name=postgres, GID=105
-Dec 22 00:26:20 debian adduser[3112]: Adding new user `postgres' (UID 101) with group `postgres' ...
-Dec 22 00:26:20 debian useradd[3122]: new user: name=postgres, UID=101, GID=105, home=/var/lib/postgresql, shell=/bin/bash, from=none
-Dec 22 00:26:20 debian adduser[3112]: Not creating home directory `/var/lib/postgresql' as requested.
-Dec 22 00:26:20 debian su[3139]: (to postgres) root on none
-Dec 22 00:26:20 debian su[3139]: pam_unix(su:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:21 debian su[3139]: pam_unix(su:session): session closed for user postgres
-Dec 22 00:26:21 debian adduser[3152]: Adding user `postgres' to group `ssl-cert' ...
-Dec 22 00:26:21 debian usermod[3154]: add 'postgres' to group 'ssl-cert'
-Dec 22 00:26:21 debian usermod[3154]: add 'postgres' to shadow group 'ssl-cert'
-Dec 22 00:26:21 debian systemd[1]: Reload requested from client PID 3274 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:21 debian systemd[1]: Reloading...
-Dec 22 00:26:21 debian systemd-ssh-generator[3305]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:21 debian (sd-exec-[3295]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:21 debian systemd[1]: Reloading finished in 125 ms.
-Dec 22 00:26:21 debian systemd[1]: Reload requested from client PID 3319 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:21 debian systemd[1]: Reloading...
-Dec 22 00:26:21 debian systemd-ssh-generator[3350]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:21 debian (sd-exec-[3340]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:21 debian systemd[1]: Reloading finished in 150 ms.
-Dec 22 00:26:21 debian systemd[1]: Reload requested from client PID 3365 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:21 debian systemd[1]: Reloading...
-Dec 22 00:26:22 debian systemd-ssh-generator[3396]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:22 debian (sd-exec-[3386]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:22 debian systemd[1]: Reloading finished in 160 ms.
-Dec 22 00:26:22 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
-Dec 22 00:26:22 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
-Dec 22 00:26:23 debian systemd[1]: Reload requested from client PID 4289 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:23 debian systemd[1]: Reloading...
-Dec 22 00:26:23 debian systemd-ssh-generator[4320]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:23 debian (sd-exec-[4310]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:23 debian systemd[1]: Reloading finished in 129 ms.
-Dec 22 00:26:25 debian systemd[1]: Reload requested from client PID 5050 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:25 debian systemd[1]: Reloading...
-Dec 22 00:26:25 debian (sd-exec-[5071]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:25 debian systemd-ssh-generator[5083]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:25 debian systemd[1]: Reloading finished in 136 ms.
-Dec 22 00:26:25 debian systemd[1]: Reload requested from client PID 5110 ('systemctl') (unit session-19.scope)...
-Dec 22 00:26:25 debian systemd[1]: Reloading...
-Dec 22 00:26:25 debian systemd-ssh-generator[5141]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:25 debian (sd-exec-[5131]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:25 debian systemd[1]: Reloading finished in 117 ms.
-Dec 22 00:26:25 debian systemd[1]: Created slice system-postgresql.slice - Slice /system/postgresql.
-Dec 22 00:26:25 debian systemd[1]: Starting postgresql@17-main.service - PostgreSQL Cluster 17-main...
-Dec 22 00:26:28 debian systemd[1]: Started postgresql@17-main.service - PostgreSQL Cluster 17-main.
-Dec 22 00:26:29 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 22 00:26:29 debian rsyslogd[3103]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="3103" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 22 00:26:29 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 22 00:26:29 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 22 00:26:29 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 22 00:26:29 debian rsyslogd[5206]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 22 00:26:29 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 22 00:26:29 debian rsyslogd[5206]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="5206" x-info="https://www.rsyslog.com"] start
-Dec 22 00:26:29 debian sshd-session[1912]: Received disconnect from 192.168.56.1 port 20669:11: disconnected by user
-Dec 22 00:26:29 debian sshd-session[1912]: Disconnected from user root 192.168.56.1 port 20669
-Dec 22 00:26:29 debian sshd-session[1905]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:26:29 debian systemd[1]: session-19.scope: Deactivated successfully.
-Dec 22 00:26:29 debian systemd-logind[656]: Session 19 logged out. Waiting for processes to exit.
-Dec 22 00:26:29 debian systemd[1]: session-19.scope: Consumed 23.406s CPU time, 731.8M memory peak.
-Dec 22 00:26:29 debian systemd-logind[656]: Removed session 19.
-Dec 22 00:26:37 debian sshd-session[5214]: Accepted publickey for root from 192.168.56.1 port 17977 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:26:37 debian sshd-session[5214]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:26:37 debian systemd-logind[656]: New session 20 of user root.
-Dec 22 00:26:37 debian systemd[1]: Started session-20.scope - Session 20 of User root.
-Dec 22 00:26:37 debian systemd[1]: Reload requested from client PID 5227 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:37 debian systemd[1]: Reloading...
-Dec 22 00:26:37 debian systemd-ssh-generator[5258]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:37 debian (sd-exec-[5248]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:37 debian systemd[1]: Reloading finished in 149 ms.
-Dec 22 00:26:37 debian systemd[1]: Reload requested from client PID 5266 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:37 debian systemd[1]: Reloading...
-Dec 22 00:26:37 debian systemd-ssh-generator[5299]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:37 debian (sd-exec-[5287]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:37 debian systemd[1]: Reloading finished in 174 ms.
-Dec 22 00:26:37 debian systemd[1]: Reload requested from client PID 5307 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:37 debian systemd[1]: Reloading...
-Dec 22 00:26:38 debian systemd-ssh-generator[5339]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:38 debian (sd-exec-[5328]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:38 debian systemd[1]: Reloading finished in 176 ms.
-Dec 22 00:26:38 debian systemd[1]: Reload requested from client PID 5346 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:38 debian systemd[1]: Reloading...
-Dec 22 00:26:38 debian systemd-ssh-generator[5377]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:38 debian (sd-exec-[5367]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:38 debian systemd[1]: Reloading finished in 144 ms.
-Dec 22 00:26:38 debian systemd[1]: Reload requested from client PID 5387 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:38 debian systemd[1]: Reloading...
-Dec 22 00:26:38 debian systemd-ssh-generator[5419]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:38 debian (sd-exec-[5409]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:38 debian systemd[1]: Reloading finished in 147 ms.
-Dec 22 00:26:38 debian systemd[1]: Reload requested from client PID 5427 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:38 debian systemd[1]: Reloading...
-Dec 22 00:26:38 debian systemd-ssh-generator[5457]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:38 debian (sd-exec-[5448]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:38 debian systemd[1]: Reloading finished in 120 ms.
-Dec 22 00:26:38 debian systemd[1]: Reload requested from client PID 5468 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:38 debian systemd[1]: Reloading...
-Dec 22 00:26:38 debian systemd-ssh-generator[5498]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:38 debian (sd-exec-[5489]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:38 debian systemd[1]: Reloading finished in 176 ms.
-Dec 22 00:26:38 debian systemd[1]: Reload requested from client PID 5507 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:38 debian systemd[1]: Reloading...
-Dec 22 00:26:39 debian systemd-ssh-generator[5539]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:39 debian (sd-exec-[5528]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:39 debian systemd[1]: Reloading finished in 154 ms.
-Dec 22 00:26:39 debian systemd[1]: Reload requested from client PID 5223 ('systemctl') (unit session-20.scope)...
-Dec 22 00:26:39 debian systemd[1]: Reloading...
-Dec 22 00:26:39 debian systemd-ssh-generator[5575]: Failed to query local AF_VSOCK CID: Cannot assign requested address
-Dec 22 00:26:39 debian (sd-exec-[5565]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
-Dec 22 00:26:39 debian systemd[1]: Reloading finished in 152 ms.
-Dec 22 00:26:39 debian systemd[1]: Starting man-db.service - Daily man-db regeneration...
-Dec 22 00:26:39 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
-Dec 22 00:26:39 debian systemd[1]: sshd-keygen.service - Generate sshd host keys on first boot skipped, unmet condition check ConditionFirstBoot=yes
-Dec 22 00:26:39 debian augenrules[5583]: /usr/sbin/augenrules: No change
-Dec 22 00:26:39 debian augenrules[5600]: No rules
-Dec 22 00:26:39 debian augenrules[5600]: enabled 1
-Dec 22 00:26:39 debian augenrules[5600]: failure 1
-Dec 22 00:26:39 debian augenrules[5600]: pid 3043
-Dec 22 00:26:39 debian augenrules[5600]: rate_limit 0
-Dec 22 00:26:39 debian augenrules[5600]: backlog_limit 8192
-Dec 22 00:26:39 debian augenrules[5600]: lost 0
-Dec 22 00:26:39 debian augenrules[5600]: backlog 4
-Dec 22 00:26:39 debian augenrules[5600]: backlog_wait_time 60000
-Dec 22 00:26:39 debian augenrules[5600]: backlog_wait_time_actual 0
-Dec 22 00:26:39 debian augenrules[5600]: enabled 1
-Dec 22 00:26:39 debian augenrules[5600]: failure 1
-Dec 22 00:26:39 debian augenrules[5600]: pid 3043
-Dec 22 00:26:39 debian augenrules[5600]: rate_limit 0
-Dec 22 00:26:39 debian augenrules[5600]: backlog_limit 8192
-Dec 22 00:26:39 debian augenrules[5600]: lost 0
-Dec 22 00:26:39 debian augenrules[5600]: backlog 4
-Dec 22 00:26:39 debian augenrules[5600]: backlog_wait_time 60000
-Dec 22 00:26:39 debian augenrules[5600]: backlog_wait_time_actual 0
-Dec 22 00:26:39 debian augenrules[5600]: enabled 1
-Dec 22 00:26:39 debian augenrules[5600]: failure 1
-Dec 22 00:26:39 debian augenrules[5600]: pid 3043
-Dec 22 00:26:39 debian augenrules[5600]: rate_limit 0
-Dec 22 00:26:39 debian augenrules[5600]: backlog_limit 8192
-Dec 22 00:26:39 debian augenrules[5600]: lost 0
-Dec 22 00:26:39 debian augenrules[5600]: backlog 4
-Dec 22 00:26:39 debian augenrules[5600]: backlog_wait_time 60000
-Dec 22 00:26:39 debian augenrules[5600]: backlog_wait_time_actual 0
-Dec 22 00:26:39 debian systemd[1]: audit-rules.service: Deactivated successfully.
-Dec 22 00:26:39 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
-Dec 22 00:26:39 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 22 00:26:39 debian auditd[3043]: The audit daemon is exiting.
-Dec 22 00:26:39 debian kernel: kauditd_printk_skb: 96 callbacks suppressed
-Dec 22 00:26:39 debian kernel: audit: type=1305 audit(1797917199.452:241): op=set audit_pid=0 old=3043 auid=4294967295 ses=4294967295 subj=unconfined res=1
-Dec 22 00:26:39 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 22 00:26:39 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
-Dec 22 00:26:39 debian kernel: audit: type=1131 audit(1797917199.456:242): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=auditd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
-Dec 22 00:26:39 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
-Dec 22 00:26:39 debian augenrules[5612]: /usr/sbin/augenrules: No change
-Dec 22 00:26:39 debian augenrules[5628]: No rules
-Dec 22 00:26:39 debian augenrules[5628]: enabled 1
-Dec 22 00:26:39 debian augenrules[5628]: failure 1
-Dec 22 00:26:39 debian augenrules[5628]: pid 0
-Dec 22 00:26:39 debian augenrules[5628]: rate_limit 0
-Dec 22 00:26:39 debian augenrules[5628]: backlog_limit 8192
-Dec 22 00:26:39 debian augenrules[5628]: lost 0
-Dec 22 00:26:39 debian augenrules[5628]: backlog 4
-Dec 22 00:26:39 debian augenrules[5628]: backlog_wait_time 60000
-Dec 22 00:26:39 debian augenrules[5628]: backlog_wait_time_actual 0
-Dec 22 00:26:39 debian augenrules[5628]: enabled 1
-Dec 22 00:26:39 debian augenrules[5628]: failure 1
-Dec 22 00:26:39 debian augenrules[5628]: pid 0
-Dec 22 00:26:39 debian augenrules[5628]: rate_limit 0
-Dec 22 00:26:39 debian augenrules[5628]: backlog_limit 8192
-Dec 22 00:26:39 debian augenrules[5628]: lost 0
-Dec 22 00:26:39 debian augenrules[5628]: backlog 4
-Dec 22 00:26:39 debian augenrules[5628]: backlog_wait_time 60000
-Dec 22 00:26:39 debian augenrules[5628]: backlog_wait_time_actual 0
-Dec 22 00:26:39 debian augenrules[5628]: enabled 1
-Dec 22 00:26:39 debian augenrules[5628]: failure 1
-Dec 22 00:26:39 debian augenrules[5628]: pid 0
-Dec 22 00:26:39 debian augenrules[5628]: rate_limit 0
-Dec 22 00:26:39 debian augenrules[5628]: backlog_limit 8192
-Dec 22 00:26:39 debian augenrules[5628]: lost 0
-Dec 22 00:26:39 debian augenrules[5628]: backlog 4
-Dec 22 00:26:39 debian augenrules[5628]: backlog_wait_time 60000
-Dec 22 00:26:39 debian augenrules[5628]: backlog_wait_time_actual 0
-Dec 22 00:26:39 debian kernel: audit: type=1305 audit(1797917199.500:243): op=set audit_backlog_limit=8192 old=8192 auid=4294967295 ses=4294967295 subj=unconfined res=1
-Dec 22 00:26:39 debian kernel: audit: type=1300 audit(1797917199.500:243): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7fffdb660470 a2=3c a3=0 items=0 ppid=5612 pid=5628 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
-Dec 22 00:26:39 debian kernel: audit: type=1327 audit(1797917199.500:243): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
-Dec 22 00:26:39 debian kernel: audit: type=1305 audit(1797917199.500:244): op=set audit_failure=1 old=1 auid=4294967295 ses=4294967295 subj=unconfined res=1
-Dec 22 00:26:39 debian kernel: audit: type=1300 audit(1797917199.500:244): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7fffdb660470 a2=3c a3=0 items=0 ppid=5612 pid=5628 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
-Dec 22 00:26:39 debian kernel: audit: type=1327 audit(1797917199.500:244): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
-Dec 22 00:26:39 debian kernel: audit: type=1305 audit(1797917199.500:245): op=set audit_backlog_wait_time=60000 old=60000 auid=4294967295 ses=4294967295 subj=unconfined res=1
-Dec 22 00:26:39 debian kernel: audit: type=1300 audit(1797917199.500:245): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7fffdb660470 a2=3c a3=0 items=0 ppid=5612 pid=5628 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
-Dec 22 00:26:39 debian systemd[1]: audit-rules.service: Deactivated successfully.
-Dec 22 00:26:39 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
-Dec 22 00:26:39 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 22 00:26:39 debian auditd[5637]: No plugins found, not dispatching events
-Dec 22 00:26:39 debian auditd[5637]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 22 00:26:39 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 22 00:26:39 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 22 00:26:39 debian rsyslogd[5206]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="5206" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 22 00:26:39 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 22 00:26:39 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 22 00:26:39 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 22 00:26:39 debian systemd[1]: man-db.service: Deactivated successfully.
-Dec 22 00:26:39 debian systemd[1]: Finished man-db.service - Daily man-db regeneration.
-Dec 22 00:26:39 debian rsyslogd[5644]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 22 00:26:39 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 22 00:26:39 debian rsyslogd[5644]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="5644" x-info="https://www.rsyslog.com"] start
-Dec 22 00:26:41 debian kernel: [UFW AUDIT] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.1 LEN=136 TOS=0x00 PREC=0x20 TTL=64 ID=10468 DF PROTO=TCP SPT=22 DPT=17977 WINDOW=477 RES=0x00 ACK PSH URGP=0 
-Dec 22 00:26:41 debian kernel: [UFW ALLOW] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.1 LEN=136 TOS=0x00 PREC=0x20 TTL=64 ID=10468 DF PROTO=TCP SPT=22 DPT=17977 WINDOW=477 RES=0x00 ACK PSH URGP=0 
-Dec 22 00:26:41 debian kernel: [UFW AUDIT] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.1 LEN=128 TOS=0x00 PREC=0x20 TTL=64 ID=10469 DF PROTO=TCP SPT=22 DPT=17977 WINDOW=477 RES=0x00 ACK PSH URGP=0 
-Dec 22 00:26:41 debian kernel: [UFW ALLOW] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.1 LEN=128 TOS=0x00 PREC=0x20 TTL=64 ID=10469 DF PROTO=TCP SPT=22 DPT=17977 WINDOW=477 RES=0x00 ACK PSH URGP=0 
-Dec 22 00:26:41 debian sudo[5848]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'ALTER SYSTEM SET log_connections = on;'
-Dec 22 00:26:41 debian sudo[5848]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:41 debian sudo[5848]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:41 debian sudo[5852]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'ALTER SYSTEM SET log_disconnections = on;'
-Dec 22 00:26:41 debian sudo[5852]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:41 debian sudo[5852]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:41 debian sudo[5856]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'ALTER SYSTEM SET log_statement = \'all\';'
-Dec 22 00:26:41 debian sudo[5856]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:41 debian sudo[5856]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:41 debian sudo[5222]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'SELECT pg_reload_conf();'
-Dec 22 00:26:41 debian sudo[5222]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:41 debian sudo[5222]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:41 debian sshd-session[5221]: Received disconnect from 192.168.56.1 port 17977:11: disconnected by user
-Dec 22 00:26:41 debian sshd-session[5221]: Disconnected from user root 192.168.56.1 port 17977
-Dec 22 00:26:41 debian sshd-session[5214]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:26:41 debian systemd[1]: session-20.scope: Deactivated successfully.
-Dec 22 00:26:41 debian systemd-logind[656]: Session 20 logged out. Waiting for processes to exit.
-Dec 22 00:26:41 debian systemd-logind[656]: Removed session 20.
-Dec 22 00:26:49 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=3359 DF PROTO=TCP SPT=30422 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:26:51 debian sshd-session[5879]: Accepted publickey for root from 192.168.56.1 port 30422 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:26:51 debian sshd-session[5879]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:26:51 debian systemd-logind[656]: New session 21 of user root.
-Dec 22 00:26:51 debian systemd[1]: Started session-21.scope - Session 21 of User root.
-Dec 22 00:26:51 debian sudo[5888]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'CREATE DATABASE kindergarten;'
-Dec 22 00:26:51 debian sudo[5888]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:51 debian sudo[5888]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:51 debian sudo[5892]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -d kindergarten -c 'CREATE SCHEMA app; CREATE TABLE app.lab6_demo (id serial PRIMARY KEY, full_name text NOT NULL, note text); INSERT INTO app.lab6_demo (full_name, note) VALUES (\'Demo Child 1\',\'normal record\');'
-Dec 22 00:26:51 debian sudo[5892]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:51 debian sudo[5892]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:51 debian sudo[5896]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -d kindergarten -c 'CREATE ROLE app_user LOGIN PASSWORD \'AppUserLab6pass\';'
-Dec 22 00:26:51 debian sudo[5896]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:51 debian sudo[5896]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:51 debian sudo[5900]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -d kindergarten -c 'CREATE ROLE dev LOGIN PASSWORD \'DevLab6pass\';'
-Dec 22 00:26:51 debian sudo[5900]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:51 debian sudo[5900]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:51 debian sudo[5904]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -d kindergarten -c 'GRANT CONNECT ON DATABASE kindergarten TO app_user, dev; GRANT USAGE ON SCHEMA app TO app_user, dev; GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA app TO app_user; GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA app TO app_user; GRANT SELECT ON app.lab6_demo TO dev; GRANT CREATE ON SCHEMA app TO dev; GRANT TRIGGER ON app.lab6_demo TO dev;'
-Dec 22 00:26:51 debian sudo[5904]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:26:51 debian sudo[5904]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:26:51 debian useradd[5908]: new group: name=dev, GID=1001
-Dec 22 00:26:51 debian useradd[5908]: new user: name=dev, UID=1001, GID=1001, home=/home/dev, shell=/bin/bash, from=none
-Dec 22 00:26:51 debian sshd-session[5886]: Received disconnect from 192.168.56.1 port 30422:11: disconnected by user
-Dec 22 00:26:51 debian sshd-session[5886]: Disconnected from user root 192.168.56.1 port 30422
-Dec 22 00:26:51 debian sshd-session[5879]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:26:51 debian systemd[1]: session-21.scope: Deactivated successfully.
-Dec 22 00:26:51 debian systemd-logind[656]: Session 21 logged out. Waiting for processes to exit.
-Dec 22 00:26:51 debian systemd-logind[656]: Removed session 21.
-Dec 22 00:27:06 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=3387 DF PROTO=TCP SPT=28435 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:27:06 debian sshd-session[5923]: Accepted publickey for user from 192.168.56.1 port 28435 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:27:06 debian sshd-session[5923]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
-Dec 22 00:27:06 debian systemd-logind[656]: New session 22 of user user.
-Dec 22 00:27:06 debian systemd[1]: Started session-22.scope - Session 22 of User user.
-Dec 22 00:27:47 debian kernel: [UFW AUDIT] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.100 LEN=328 TOS=0x00 PREC=0x00 TTL=64 ID=25354 DF PROTO=UDP SPT=68 DPT=67 LEN=308 
-Dec 22 00:27:47 debian kernel: [UFW ALLOW] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.100 LEN=328 TOS=0x00 PREC=0x00 TTL=64 ID=25354 DF PROTO=UDP SPT=68 DPT=67 LEN=308 
-Dec 22 00:28:04 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=3733 DF PROTO=TCP SPT=50315 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:28:04 debian sshd-session[5958]: Accepted publickey for root from 192.168.56.1 port 50315 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:28:04 debian sshd-session[5958]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:28:04 debian systemd-logind[656]: New session 23 of user root.
-Dec 22 00:28:04 debian systemd[1]: Started session-23.scope - Session 23 of User root.
-Dec 22 00:28:12 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=3890 DF PROTO=TCP SPT=50322 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:28:12 debian sshd-session[5973]: Accepted publickey for root from 192.168.56.1 port 50322 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:28:12 debian sshd-session[5973]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:28:12 debian systemd-logind[656]: New session 24 of user root.
-Dec 22 00:28:12 debian systemd[1]: Started session-24.scope - Session 24 of User root.
-Dec 22 00:28:21 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=4114 DF PROTO=TCP SPT=11520 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:28:21 debian sshd-session[5999]: Accepted publickey for root from 192.168.56.1 port 11520 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:28:21 debian sshd-session[5999]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:28:21 debian systemd-logind[656]: New session 25 of user root.
-Dec 22 00:28:21 debian systemd[1]: Started session-25.scope - Session 25 of User root.
-Dec 22 00:28:26 debian sudo[6011]:     root : TTY=pts/7 ; PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -d kindergarten -c \\du
-Dec 22 00:28:26 debian sudo[6011]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:28:26 debian sudo[6011]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:28:27 debian sudo[6016]:     root : TTY=pts/7 ; PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -d kindergarten -c '\\dp app.lab6_demo'
-Dec 22 00:28:27 debian sudo[6016]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:28:27 debian sudo[6016]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:28:28 debian sudo[6021]:     root : TTY=pts/7 ; PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -d kindergarten -c 'SELECT id, full_name, note FROM app.lab6_demo;'
-Dec 22 00:28:28 debian sudo[6021]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:28:28 debian sudo[6021]: pam_unix(sudo:session): session closed for user postgres
-Dec 22 00:28:31 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=4390 DF PROTO=TCP SPT=25758 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:28:31 debian sshd-session[6026]: Accepted publickey for dev from 192.168.56.1 port 25758 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:28:31 debian sshd-session[6026]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:28:31 debian systemd[1]: Created slice user-1001.slice - User Slice of UID 1001.
-Dec 22 00:28:31 debian systemd[1]: Starting user-runtime-dir@1001.service - User Runtime Directory /run/user/1001...
-Dec 22 00:28:31 debian systemd-logind[656]: New session 26 of user dev.
-Dec 22 00:28:31 debian systemd[1]: Finished user-runtime-dir@1001.service - User Runtime Directory /run/user/1001.
-Dec 22 00:28:31 debian systemd[1]: Starting user@1001.service - User Manager for UID 1001...
-Dec 22 00:28:31 debian (systemd)[6031]: pam_unix(systemd-user:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:28:31 debian systemd-logind[656]: New session 27 of user dev.
-Dec 22 00:28:31 debian systemd[6031]: Queued start job for default target default.target.
-Dec 22 00:28:32 debian systemd[6031]: Created slice app.slice - User Application Slice.
-Dec 22 00:28:32 debian systemd[6031]: Reached target paths.target - Paths.
-Dec 22 00:28:32 debian systemd[6031]: Reached target timers.target - Timers.
-Dec 22 00:28:32 debian systemd[6031]: Starting dbus.socket - D-Bus User Message Bus Socket...
-Dec 22 00:28:32 debian systemd[6031]: Starting ssh-agent.socket - OpenSSH Agent socket...
-Dec 22 00:28:32 debian systemd[6031]: Listening on dbus.socket - D-Bus User Message Bus Socket.
-Dec 22 00:28:32 debian systemd[6031]: Listening on ssh-agent.socket - OpenSSH Agent socket.
-Dec 22 00:28:32 debian systemd[6031]: Reached target sockets.target - Sockets.
-Dec 22 00:28:32 debian systemd[6031]: Reached target basic.target - Basic System.
-Dec 22 00:28:32 debian systemd[1]: Started user@1001.service - User Manager for UID 1001.
-Dec 22 00:28:32 debian systemd[1]: Started session-26.scope - Session 26 of User dev.
-Dec 22 00:28:32 debian systemd[6031]: Started mpris-proxy.service - Bluetooth mpris proxy.
-Dec 22 00:28:32 debian systemd[6031]: Reached target default.target - Main User Target.
-Dec 22 00:28:32 debian systemd[6031]: Startup finished in 105ms.
-Dec 22 00:28:32 debian systemd[6031]: Created slice session.slice - User Core Session Slice.
-Dec 22 00:28:32 debian systemd[6031]: Starting dbus.service - D-Bus User Message Bus...
-Dec 22 00:28:32 debian systemd[6031]: Started dbus.service - D-Bus User Message Bus.
-Dec 22 00:29:04 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=4671 DF PROTO=TCP SPT=4620 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:29:04 debian sshd-session[6059]: Accepted publickey for dev from 192.168.56.1 port 4620 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:29:04 debian sshd-session[6059]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:29:04 debian systemd-logind[656]: New session 28 of user dev.
-Dec 22 00:29:04 debian systemd[1]: Started session-28.scope - Session 28 of User dev.
-Dec 22 00:29:15 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=4955 DF PROTO=TCP SPT=22095 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:29:15 debian sshd-session[6076]: Accepted publickey for dev from 192.168.56.1 port 22095 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:29:15 debian sshd-session[6076]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:29:15 debian systemd-logind[656]: New session 29 of user dev.
-Dec 22 00:29:15 debian systemd[1]: Started session-29.scope - Session 29 of User dev.
-Dec 22 00:29:23 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=5071 DF PROTO=TCP SPT=22096 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:29:23 debian sshd-session[6091]: Accepted publickey for dev from 192.168.56.1 port 22096 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:29:23 debian sshd-session[6091]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:29:23 debian systemd-logind[656]: New session 30 of user dev.
-Dec 22 00:29:23 debian systemd[1]: Started session-30.scope - Session 30 of User dev.
-Dec 22 00:29:34 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=5414 DF PROTO=TCP SPT=43246 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:29:34 debian sshd-session[6113]: Accepted publickey for dev from 192.168.56.1 port 43246 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:29:34 debian sshd-session[6113]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:29:34 debian systemd-logind[656]: New session 31 of user dev.
-Dec 22 00:29:34 debian systemd[1]: Started session-31.scope - Session 31 of User dev.
-Dec 22 00:29:44 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=5818 DF PROTO=TCP SPT=4237 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:29:44 debian sshd-session[6132]: Accepted publickey for dev from 192.168.56.1 port 4237 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:29:44 debian sshd-session[6132]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:29:44 debian systemd-logind[656]: New session 32 of user dev.
-Dec 22 00:29:44 debian systemd[1]: Started session-32.scope - Session 32 of User dev.
-Dec 22 00:29:49 debian kernel: [UFW AUDIT] IN= OUT=lo SRC=127.0.0.1 DST=127.0.0.1 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=14563 DF PROTO=TCP SPT=55762 DPT=5432 WINDOW=65495 RES=0x00 SYN URGP=0 
-Dec 22 00:29:49 debian kernel: [UFW AUDIT] IN=lo OUT= MAC=00:00:00:00:00:00:00:00:00:00:00:00:08:00 SRC=127.0.0.1 DST=127.0.0.1 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=14563 DF PROTO=TCP SPT=55762 DPT=5432 WINDOW=65495 RES=0x00 SYN URGP=0 
-Dec 22 00:30:12 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=6060 DF PROTO=TCP SPT=5017 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:30:12 debian sshd-session[6150]: Accepted publickey for dev from 192.168.56.1 port 5017 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:30:12 debian sshd-session[6150]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:30:12 debian systemd-logind[656]: New session 33 of user dev.
-Dec 22 00:30:12 debian systemd[1]: Started session-33.scope - Session 33 of User dev.
-Dec 22 00:30:23 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=6369 DF PROTO=TCP SPT=45914 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:30:23 debian sshd-session[6167]: Accepted publickey for dev from 192.168.56.1 port 45914 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:30:23 debian sshd-session[6167]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:30:23 debian systemd-logind[656]: New session 34 of user dev.
-Dec 22 00:30:23 debian systemd[1]: Started session-34.scope - Session 34 of User dev.
-Dec 22 00:30:36 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=6575 DF PROTO=TCP SPT=1757 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:30:36 debian sshd-session[6184]: Accepted publickey for root from 192.168.56.1 port 1757 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:30:36 debian sshd-session[6184]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:30:36 debian systemd-logind[656]: New session 35 of user root.
-Dec 22 00:30:36 debian systemd[1]: Started session-35.scope - Session 35 of User root.
-Dec 22 00:30:45 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=6754 DF PROTO=TCP SPT=1758 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:30:45 debian sshd-session[6198]: Accepted publickey for root from 192.168.56.1 port 1758 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:30:45 debian sshd-session[6198]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:30:45 debian systemd-logind[656]: New session 36 of user root.
-Dec 22 00:30:45 debian systemd[1]: Started session-36.scope - Session 36 of User root.
-Dec 22 00:30:59 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=6919 DF PROTO=TCP SPT=8387 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:30:59 debian sshd-session[6213]: Accepted publickey for root from 192.168.56.1 port 8387 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:30:59 debian sshd-session[6213]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:30:59 debian systemd-logind[656]: New session 37 of user root.
-Dec 22 00:30:59 debian systemd[1]: Started session-37.scope - Session 37 of User root.
-Dec 22 00:30:59 debian sshd-session[6220]: Received disconnect from 192.168.56.1 port 8387:11: disconnected by user
-Dec 22 00:30:59 debian sshd-session[6220]: Disconnected from user root 192.168.56.1 port 8387
-Dec 22 00:30:59 debian sshd-session[6213]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:30:59 debian systemd[1]: session-37.scope: Deactivated successfully.
-Dec 22 00:30:59 debian systemd-logind[656]: Session 37 logged out. Waiting for processes to exit.
-Dec 22 00:30:59 debian systemd-logind[656]: Removed session 37.
-Dec 22 00:30:59 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=6941 DF PROTO=TCP SPT=8388 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:30:59 debian sshd-session[6227]: Accepted publickey for root from 192.168.56.1 port 8388 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:30:59 debian sshd-session[6227]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:30:59 debian systemd-logind[656]: New session 38 of user root.
-Dec 22 00:30:59 debian systemd[1]: Started session-38.scope - Session 38 of User root.
-Dec 22 00:30:59 debian sshd-session[6235]: Received disconnect from 192.168.56.1 port 8388:11: disconnected by user
-Dec 22 00:30:59 debian sshd-session[6235]: Disconnected from user root 192.168.56.1 port 8388
-Dec 22 00:30:59 debian sshd-session[6227]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:30:59 debian systemd[1]: session-38.scope: Deactivated successfully.
-Dec 22 00:30:59 debian systemd-logind[656]: Session 38 logged out. Waiting for processes to exit.
-Dec 22 00:30:59 debian systemd-logind[656]: Removed session 38.
-Dec 22 00:30:59 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=6975 DF PROTO=TCP SPT=8389 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:30:59 debian sshd-session[6238]: Accepted publickey for root from 192.168.56.1 port 8389 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:30:59 debian sshd-session[6238]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:30:59 debian systemd-logind[656]: New session 39 of user root.
-Dec 22 00:30:59 debian systemd[1]: Started session-39.scope - Session 39 of User root.
-Dec 22 00:30:59 debian sshd-session[6245]: Received disconnect from 192.168.56.1 port 8389:11: disconnected by user
-Dec 22 00:30:59 debian sshd-session[6245]: Disconnected from user root 192.168.56.1 port 8389
-Dec 22 00:30:59 debian sshd-session[6238]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:30:59 debian systemd[1]: session-39.scope: Deactivated successfully.
-Dec 22 00:30:59 debian systemd-logind[656]: Session 39 logged out. Waiting for processes to exit.
-Dec 22 00:30:59 debian systemd-logind[656]: Removed session 39.
-Dec 22 00:31:00 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=7009 DF PROTO=TCP SPT=8390 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:31:00 debian sshd-session[6248]: Accepted publickey for root from 192.168.56.1 port 8390 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:00 debian sshd-session[6248]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:00 debian systemd-logind[656]: New session 40 of user root.
-Dec 22 00:31:00 debian systemd[1]: Started session-40.scope - Session 40 of User root.
-Dec 22 00:31:00 debian sshd-session[6255]: Received disconnect from 192.168.56.1 port 8390:11: disconnected by user
-Dec 22 00:31:00 debian sshd-session[6255]: Disconnected from user root 192.168.56.1 port 8390
-Dec 22 00:31:00 debian sshd-session[6248]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:00 debian systemd[1]: session-40.scope: Deactivated successfully.
-Dec 22 00:31:00 debian systemd-logind[656]: Session 40 logged out. Waiting for processes to exit.
-Dec 22 00:31:00 debian systemd-logind[656]: Removed session 40.
-Dec 22 00:31:00 debian sshd-session[6258]: Accepted publickey for root from 192.168.56.1 port 8391 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:00 debian sshd-session[6258]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:00 debian systemd-logind[656]: New session 41 of user root.
-Dec 22 00:31:00 debian systemd[1]: Started session-41.scope - Session 41 of User root.
-Dec 22 00:31:00 debian sshd-session[6265]: Received disconnect from 192.168.56.1 port 8391:11: disconnected by user
-Dec 22 00:31:00 debian sshd-session[6265]: Disconnected from user root 192.168.56.1 port 8391
-Dec 22 00:31:00 debian sshd-session[6258]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:00 debian systemd[1]: session-41.scope: Deactivated successfully.
-Dec 22 00:31:00 debian systemd-logind[656]: Session 41 logged out. Waiting for processes to exit.
-Dec 22 00:31:00 debian systemd-logind[656]: Removed session 41.
-Dec 22 00:31:00 debian sshd-session[6268]: Accepted publickey for root from 192.168.56.1 port 8392 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:00 debian sshd-session[6268]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:00 debian systemd-logind[656]: New session 42 of user root.
-Dec 22 00:31:00 debian systemd[1]: Started session-42.scope - Session 42 of User root.
-Dec 22 00:31:00 debian sshd-session[6275]: Received disconnect from 192.168.56.1 port 8392:11: disconnected by user
-Dec 22 00:31:00 debian sshd-session[6275]: Disconnected from user root 192.168.56.1 port 8392
-Dec 22 00:31:00 debian sshd-session[6268]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:00 debian systemd-logind[656]: Session 42 logged out. Waiting for processes to exit.
-Dec 22 00:31:00 debian systemd[1]: session-42.scope: Deactivated successfully.
-Dec 22 00:31:00 debian systemd-logind[656]: Removed session 42.
-Dec 22 00:31:00 debian sshd-session[6278]: Accepted publickey for root from 192.168.56.1 port 8393 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:00 debian sshd-session[6278]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:00 debian systemd-logind[656]: New session 43 of user root.
-Dec 22 00:31:00 debian systemd[1]: Started session-43.scope - Session 43 of User root.
-Dec 22 00:31:00 debian sshd-session[6285]: Received disconnect from 192.168.56.1 port 8393:11: disconnected by user
-Dec 22 00:31:00 debian sshd-session[6285]: Disconnected from user root 192.168.56.1 port 8393
-Dec 22 00:31:00 debian sshd-session[6278]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:00 debian systemd[1]: session-43.scope: Deactivated successfully.
-Dec 22 00:31:00 debian systemd-logind[656]: Session 43 logged out. Waiting for processes to exit.
-Dec 22 00:31:00 debian systemd-logind[656]: Removed session 43.
-Dec 22 00:31:00 debian sshd-session[6288]: Accepted publickey for root from 192.168.56.1 port 8394 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:00 debian sshd-session[6288]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:00 debian systemd-logind[656]: New session 44 of user root.
-Dec 22 00:31:00 debian systemd[1]: Started session-44.scope - Session 44 of User root.
-Dec 22 00:31:00 debian sshd-session[6295]: Received disconnect from 192.168.56.1 port 8394:11: disconnected by user
-Dec 22 00:31:00 debian sshd-session[6295]: Disconnected from user root 192.168.56.1 port 8394
-Dec 22 00:31:00 debian sshd-session[6288]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:00 debian systemd-logind[656]: Session 44 logged out. Waiting for processes to exit.
-Dec 22 00:31:00 debian systemd[1]: session-44.scope: Deactivated successfully.
-Dec 22 00:31:00 debian systemd-logind[656]: Removed session 44.
-Dec 22 00:31:01 debian sshd-session[6298]: Accepted publickey for root from 192.168.56.1 port 8395 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:01 debian sshd-session[6298]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:01 debian systemd-logind[656]: New session 45 of user root.
-Dec 22 00:31:01 debian systemd[1]: Started session-45.scope - Session 45 of User root.
-Dec 22 00:31:01 debian sshd-session[6305]: Received disconnect from 192.168.56.1 port 8395:11: disconnected by user
-Dec 22 00:31:01 debian sshd-session[6305]: Disconnected from user root 192.168.56.1 port 8395
-Dec 22 00:31:01 debian sshd-session[6298]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:01 debian systemd[1]: session-45.scope: Deactivated successfully.
-Dec 22 00:31:01 debian systemd-logind[656]: Session 45 logged out. Waiting for processes to exit.
-Dec 22 00:31:01 debian systemd-logind[656]: Removed session 45.
-Dec 22 00:31:01 debian sshd-session[6308]: Accepted publickey for root from 192.168.56.1 port 8396 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:01 debian sshd-session[6308]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:01 debian systemd-logind[656]: New session 46 of user root.
-Dec 22 00:31:01 debian systemd[1]: Started session-46.scope - Session 46 of User root.
-Dec 22 00:31:01 debian sshd-session[6315]: Received disconnect from 192.168.56.1 port 8396:11: disconnected by user
-Dec 22 00:31:01 debian sshd-session[6315]: Disconnected from user root 192.168.56.1 port 8396
-Dec 22 00:31:01 debian sshd-session[6308]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:01 debian systemd[1]: session-46.scope: Deactivated successfully.
-Dec 22 00:31:01 debian systemd-logind[656]: Session 46 logged out. Waiting for processes to exit.
-Dec 22 00:31:01 debian systemd-logind[656]: Removed session 46.
-Dec 22 00:31:01 debian sshd-session[6318]: Accepted publickey for root from 192.168.56.1 port 8397 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:01 debian sshd-session[6318]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:01 debian systemd-logind[656]: New session 47 of user root.
-Dec 22 00:31:01 debian systemd[1]: Started session-47.scope - Session 47 of User root.
-Dec 22 00:31:01 debian sshd-session[6325]: Received disconnect from 192.168.56.1 port 8397:11: disconnected by user
-Dec 22 00:31:01 debian sshd-session[6325]: Disconnected from user root 192.168.56.1 port 8397
-Dec 22 00:31:01 debian sshd-session[6318]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:01 debian systemd[1]: session-47.scope: Deactivated successfully.
-Dec 22 00:31:01 debian systemd-logind[656]: Session 47 logged out. Waiting for processes to exit.
-Dec 22 00:31:01 debian systemd-logind[656]: Removed session 47.
-Dec 22 00:31:01 debian sshd-session[6328]: Accepted publickey for root from 192.168.56.1 port 8398 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:01 debian sshd-session[6328]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:01 debian systemd-logind[656]: New session 48 of user root.
-Dec 22 00:31:01 debian systemd[1]: Started session-48.scope - Session 48 of User root.
-Dec 22 00:31:01 debian sshd-session[6335]: Received disconnect from 192.168.56.1 port 8398:11: disconnected by user
-Dec 22 00:31:01 debian sshd-session[6335]: Disconnected from user root 192.168.56.1 port 8398
-Dec 22 00:31:01 debian sshd-session[6328]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:01 debian systemd[1]: session-48.scope: Deactivated successfully.
-Dec 22 00:31:01 debian systemd-logind[656]: Session 48 logged out. Waiting for processes to exit.
-Dec 22 00:31:01 debian systemd-logind[656]: Removed session 48.
-Dec 22 00:31:02 debian sshd-session[6338]: Accepted publickey for root from 192.168.56.1 port 8399 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:02 debian sshd-session[6338]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:02 debian systemd-logind[656]: New session 49 of user root.
-Dec 22 00:31:02 debian systemd[1]: Started session-49.scope - Session 49 of User root.
-Dec 22 00:31:02 debian sshd-session[6345]: Received disconnect from 192.168.56.1 port 8399:11: disconnected by user
-Dec 22 00:31:02 debian sshd-session[6345]: Disconnected from user root 192.168.56.1 port 8399
-Dec 22 00:31:02 debian sshd-session[6338]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:02 debian systemd[1]: session-49.scope: Deactivated successfully.
-Dec 22 00:31:02 debian systemd-logind[656]: Session 49 logged out. Waiting for processes to exit.
-Dec 22 00:31:02 debian systemd-logind[656]: Removed session 49.
-Dec 22 00:31:02 debian sshd-session[6348]: Accepted publickey for root from 192.168.56.1 port 8401 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:02 debian sshd-session[6348]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:02 debian systemd-logind[656]: New session 50 of user root.
-Dec 22 00:31:02 debian systemd[1]: Started session-50.scope - Session 50 of User root.
-Dec 22 00:31:02 debian sshd-session[6355]: Received disconnect from 192.168.56.1 port 8401:11: disconnected by user
-Dec 22 00:31:02 debian sshd-session[6355]: Disconnected from user root 192.168.56.1 port 8401
-Dec 22 00:31:02 debian sshd-session[6348]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:02 debian systemd[1]: session-50.scope: Deactivated successfully.
-Dec 22 00:31:02 debian systemd-logind[656]: Session 50 logged out. Waiting for processes to exit.
-Dec 22 00:31:02 debian systemd-logind[656]: Removed session 50.
-Dec 22 00:31:02 debian sshd-session[6358]: Accepted publickey for root from 192.168.56.1 port 8402 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:02 debian sshd-session[6358]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:02 debian systemd-logind[656]: New session 51 of user root.
-Dec 22 00:31:02 debian systemd[1]: Started session-51.scope - Session 51 of User root.
-Dec 22 00:31:02 debian sshd-session[6365]: Received disconnect from 192.168.56.1 port 8402:11: disconnected by user
-Dec 22 00:31:02 debian sshd-session[6365]: Disconnected from user root 192.168.56.1 port 8402
-Dec 22 00:31:02 debian sshd-session[6358]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:02 debian systemd[1]: session-51.scope: Deactivated successfully.
-Dec 22 00:31:02 debian systemd-logind[656]: Session 51 logged out. Waiting for processes to exit.
-Dec 22 00:31:02 debian systemd-logind[656]: Removed session 51.
-Dec 22 00:31:02 debian sshd-session[6368]: Accepted publickey for root from 192.168.56.1 port 8403 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:02 debian sshd-session[6368]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:02 debian systemd-logind[656]: New session 52 of user root.
-Dec 22 00:31:02 debian systemd[1]: Started session-52.scope - Session 52 of User root.
-Dec 22 00:31:03 debian sshd-session[6375]: Received disconnect from 192.168.56.1 port 8403:11: disconnected by user
-Dec 22 00:31:03 debian sshd-session[6375]: Disconnected from user root 192.168.56.1 port 8403
-Dec 22 00:31:03 debian sshd-session[6368]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:03 debian systemd[1]: session-52.scope: Deactivated successfully.
-Dec 22 00:31:03 debian systemd-logind[656]: Session 52 logged out. Waiting for processes to exit.
-Dec 22 00:31:03 debian systemd-logind[656]: Removed session 52.
-Dec 22 00:31:03 debian sshd-session[6378]: Accepted publickey for root from 192.168.56.1 port 8404 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:03 debian sshd-session[6378]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:03 debian systemd-logind[656]: New session 53 of user root.
-Dec 22 00:31:03 debian systemd[1]: Started session-53.scope - Session 53 of User root.
-Dec 22 00:31:03 debian sshd-session[6385]: Received disconnect from 192.168.56.1 port 8404:11: disconnected by user
-Dec 22 00:31:03 debian sshd-session[6385]: Disconnected from user root 192.168.56.1 port 8404
-Dec 22 00:31:03 debian sshd-session[6378]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:03 debian systemd[1]: session-53.scope: Deactivated successfully.
-Dec 22 00:31:03 debian systemd-logind[656]: Session 53 logged out. Waiting for processes to exit.
-Dec 22 00:31:03 debian systemd-logind[656]: Removed session 53.
-Dec 22 00:31:03 debian sshd-session[6388]: Accepted publickey for root from 192.168.56.1 port 8405 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:03 debian sshd-session[6388]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:03 debian systemd-logind[656]: New session 54 of user root.
-Dec 22 00:31:03 debian systemd[1]: Started session-54.scope - Session 54 of User root.
-Dec 22 00:31:03 debian sshd-session[6395]: Received disconnect from 192.168.56.1 port 8405:11: disconnected by user
-Dec 22 00:31:03 debian sshd-session[6395]: Disconnected from user root 192.168.56.1 port 8405
-Dec 22 00:31:03 debian sshd-session[6388]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:03 debian systemd[1]: session-54.scope: Deactivated successfully.
-Dec 22 00:31:03 debian systemd-logind[656]: Session 54 logged out. Waiting for processes to exit.
-Dec 22 00:31:03 debian systemd-logind[656]: Removed session 54.
-Dec 22 00:31:03 debian sshd-session[6398]: Accepted publickey for root from 192.168.56.1 port 8406 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:03 debian sshd-session[6398]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:03 debian systemd-logind[656]: New session 55 of user root.
-Dec 22 00:31:03 debian systemd[1]: Started session-55.scope - Session 55 of User root.
-Dec 22 00:31:03 debian sshd-session[6405]: Received disconnect from 192.168.56.1 port 8406:11: disconnected by user
-Dec 22 00:31:03 debian sshd-session[6405]: Disconnected from user root 192.168.56.1 port 8406
-Dec 22 00:31:03 debian sshd-session[6398]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:03 debian systemd[1]: session-55.scope: Deactivated successfully.
-Dec 22 00:31:03 debian systemd-logind[656]: Session 55 logged out. Waiting for processes to exit.
-Dec 22 00:31:03 debian systemd-logind[656]: Removed session 55.
-Dec 22 00:31:03 debian sshd-session[6408]: Accepted publickey for root from 192.168.56.1 port 8407 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:03 debian sshd-session[6408]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:03 debian systemd-logind[656]: New session 56 of user root.
-Dec 22 00:31:03 debian systemd[1]: Started session-56.scope - Session 56 of User root.
-Dec 22 00:31:03 debian sshd-session[6415]: Received disconnect from 192.168.56.1 port 8407:11: disconnected by user
-Dec 22 00:31:03 debian sshd-session[6415]: Disconnected from user root 192.168.56.1 port 8407
-Dec 22 00:31:03 debian sshd-session[6408]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:03 debian systemd[1]: session-56.scope: Deactivated successfully.
-Dec 22 00:31:03 debian systemd-logind[656]: Session 56 logged out. Waiting for processes to exit.
-Dec 22 00:31:03 debian systemd-logind[656]: Removed session 56.
-Dec 22 00:31:10 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=7646 DF PROTO=TCP SPT=52139 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:31:10 debian sshd-session[6418]: Accepted publickey for root from 192.168.56.1 port 52139 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:10 debian sshd-session[6418]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:10 debian systemd-logind[656]: New session 57 of user root.
-Dec 22 00:31:10 debian systemd[1]: Started session-57.scope - Session 57 of User root.
-Dec 22 00:31:10 debian sshd-session[6425]: Received disconnect from 192.168.56.1 port 52139:11: disconnected by user
-Dec 22 00:31:10 debian sshd-session[6425]: Disconnected from user root 192.168.56.1 port 52139
-Dec 22 00:31:10 debian sshd-session[6418]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:10 debian systemd[1]: session-57.scope: Deactivated successfully.
-Dec 22 00:31:10 debian systemd-logind[656]: Session 57 logged out. Waiting for processes to exit.
-Dec 22 00:31:10 debian systemd-logind[656]: Removed session 57.
-Dec 22 00:31:10 debian sshd-session[6431]: Accepted publickey for root from 192.168.56.1 port 52140 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:10 debian sshd-session[6431]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:10 debian systemd-logind[656]: New session 58 of user root.
-Dec 22 00:31:10 debian systemd[1]: Started session-58.scope - Session 58 of User root.
-Dec 22 00:31:10 debian sshd-session[6438]: Received disconnect from 192.168.56.1 port 52140:11: disconnected by user
-Dec 22 00:31:10 debian sshd-session[6438]: Disconnected from user root 192.168.56.1 port 52140
-Dec 22 00:31:10 debian sshd-session[6431]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:10 debian systemd[1]: session-58.scope: Deactivated successfully.
-Dec 22 00:31:10 debian systemd-logind[656]: Session 58 logged out. Waiting for processes to exit.
-Dec 22 00:31:10 debian systemd-logind[656]: Removed session 58.
-Dec 22 00:31:11 debian sshd-session[6441]: Accepted publickey for root from 192.168.56.1 port 52141 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:11 debian sshd-session[6441]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:11 debian systemd-logind[656]: New session 59 of user root.
-Dec 22 00:31:11 debian systemd[1]: Started session-59.scope - Session 59 of User root.
-Dec 22 00:31:30 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=7984 DF PROTO=TCP SPT=34717 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:31:30 debian sshd-session[6458]: Accepted publickey for root from 192.168.56.1 port 34717 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:30 debian sshd-session[6458]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:30 debian systemd-logind[656]: New session 60 of user root.
-Dec 22 00:31:30 debian systemd[1]: Started session-60.scope - Session 60 of User root.
-Dec 22 00:31:30 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
-Dec 22 00:31:30 debian auditd[5637]: The audit daemon is exiting.
-Dec 22 00:31:30 debian systemd[1]: auditd.service: Deactivated successfully.
-Dec 22 00:31:30 debian kernel: kauditd_printk_skb: 3 callbacks suppressed
-Dec 22 00:31:30 debian kernel: audit: type=1305 audit(1797917490.259:721): op=set audit_pid=0 old=5637 auid=4294967295 ses=4294967295 subj=unconfined res=1
-Dec 22 00:31:30 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
-Dec 22 00:31:30 debian kernel: audit: type=1131 audit(1797917490.267:722): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=auditd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
-Dec 22 00:31:30 debian runuser[6470]: pam_unix(runuser:session): session opened for user postgres(uid=101) by root(uid=0)
-Dec 22 00:31:30 debian kernel: audit: type=1103 audit(1797917490.279:723): pid=6470 uid=0 auid=0 ses=60 subj=unconfined msg='op=PAM:setcred grantors=pam_rootok acct="postgres" exe="/usr/sbin/runuser" hostname=? addr=? terminal=? res=success'
-Dec 22 00:31:30 debian kernel: audit: type=1105 audit(1797917490.279:724): pid=6470 uid=0 auid=0 ses=60 subj=unconfined msg='op=PAM:session_open grantors=pam_keyinit,pam_limits,pam_unix acct="postgres" exe="/usr/sbin/runuser" hostname=? addr=? terminal=? res=success'
-Dec 22 00:31:30 debian runuser[6470]: pam_unix(runuser:session): session closed for user postgres
-Dec 22 00:31:30 debian kernel: audit: type=1106 audit(1797917490.279:725): pid=6470 uid=0 auid=0 ses=60 subj=unconfined msg='op=PAM:session_close grantors=pam_keyinit,pam_limits,pam_unix acct="postgres" exe="/usr/sbin/runuser" hostname=? addr=? terminal=? res=success'
-Dec 22 00:31:30 debian kernel: audit: type=1104 audit(1797917490.279:726): pid=6470 uid=0 auid=0 ses=60 subj=unconfined msg='op=PAM:setcred grantors=pam_rootok acct="postgres" exe="/usr/sbin/runuser" hostname=? addr=? terminal=? res=success'
-Dec 22 00:31:30 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
-Dec 22 00:31:30 debian augenrules[6473]: /usr/sbin/augenrules: No change
-Dec 22 00:31:30 debian kernel: audit: type=1305 audit(1797917490.335:727): auid=4294967295 ses=4294967295 subj=unconfined op=remove_rule key="lab6_identity" list=4 res=1
-Dec 22 00:31:30 debian kernel: audit: type=1300 audit(1797917490.335:727): arch=c000003e syscall=44 success=yes exit=1080 a0=3 a1=7ffd75a0a320 a2=438 a3=0 items=0 ppid=6473 pid=6488 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
-Dec 22 00:31:30 debian kernel: audit: type=1306 audit(1797917490.335:727): saddr=100000000000000000000000
-Dec 22 00:31:30 debian kernel: audit: type=1327 audit(1797917490.335:727): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
-Dec 22 00:31:30 debian augenrules[6488]: No rules
-Dec 22 00:31:30 debian augenrules[6488]: enabled 1
-Dec 22 00:31:30 debian augenrules[6488]: failure 1
-Dec 22 00:31:30 debian augenrules[6488]: pid 0
-Dec 22 00:31:30 debian augenrules[6488]: rate_limit 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog_limit 8192
-Dec 22 00:31:30 debian augenrules[6488]: lost 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog_wait_time 60000
-Dec 22 00:31:30 debian augenrules[6488]: backlog_wait_time_actual 0
-Dec 22 00:31:30 debian augenrules[6488]: enabled 1
-Dec 22 00:31:30 debian augenrules[6488]: failure 1
-Dec 22 00:31:30 debian augenrules[6488]: pid 0
-Dec 22 00:31:30 debian augenrules[6488]: rate_limit 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog_limit 8192
-Dec 22 00:31:30 debian augenrules[6488]: lost 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog_wait_time 60000
-Dec 22 00:31:30 debian augenrules[6488]: backlog_wait_time_actual 0
-Dec 22 00:31:30 debian augenrules[6488]: enabled 1
-Dec 22 00:31:30 debian augenrules[6488]: failure 1
-Dec 22 00:31:30 debian augenrules[6488]: pid 0
-Dec 22 00:31:30 debian augenrules[6488]: rate_limit 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog_limit 8192
-Dec 22 00:31:30 debian augenrules[6488]: lost 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog 0
-Dec 22 00:31:30 debian augenrules[6488]: backlog_wait_time 60000
-Dec 22 00:31:30 debian augenrules[6488]: backlog_wait_time_actual 0
-Dec 22 00:31:30 debian systemd[1]: audit-rules.service: Deactivated successfully.
-Dec 22 00:31:30 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
-Dec 22 00:31:30 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
-Dec 22 00:31:30 debian auditd[6497]: No plugins found, not dispatching events
-Dec 22 00:31:30 debian auditd[6497]: Init complete, auditd 4.0.2 listening for events (startup state enable)
-Dec 22 00:31:30 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
-Dec 22 00:31:30 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
-Dec 22 00:31:30 debian rsyslogd[5644]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="5644" x-info="https://www.rsyslog.com"] exiting on signal 15.
-Dec 22 00:31:30 debian systemd[1]: rsyslog.service: Deactivated successfully.
-Dec 22 00:31:30 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
-Dec 22 00:31:30 debian systemd[1]: Starting rsyslog.service - System Logging Service...
-Dec 22 00:31:30 debian rsyslogd[6504]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
-Dec 22 00:31:30 debian systemd[1]: Started rsyslog.service - System Logging Service.
-Dec 22 00:31:30 debian rsyslogd[6504]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="6504" x-info="https://www.rsyslog.com"] start
-Dec 22 00:31:30 debian sshd-session[6465]: Received disconnect from 192.168.56.1 port 34717:11: disconnected by user
-Dec 22 00:31:30 debian sshd-session[6465]: Disconnected from user root 192.168.56.1 port 34717
-Dec 22 00:31:30 debian sshd-session[6458]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:31:30 debian systemd[1]: session-60.scope: Deactivated successfully.
-Dec 22 00:31:30 debian systemd-logind[656]: Session 60 logged out. Waiting for processes to exit.
-Dec 22 00:31:30 debian systemd-logind[656]: Removed session 60.
-Dec 22 00:31:37 debian sshd-session[6520]: Accepted publickey for root from 192.168.56.1 port 34719 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:37 debian sshd-session[6520]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:37 debian systemd-logind[656]: New session 61 of user root.
-Dec 22 00:31:37 debian systemd[1]: Started session-61.scope - Session 61 of User root.
-Dec 22 00:31:46 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=8179 DF PROTO=TCP SPT=16953 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:31:46 debian sshd-session[6534]: Accepted publickey for root from 192.168.56.1 port 16953 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:46 debian sshd-session[6534]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:46 debian systemd-logind[656]: New session 62 of user root.
-Dec 22 00:31:46 debian systemd[1]: Started session-62.scope - Session 62 of User root.
-Dec 22 00:31:57 debian sshd-session[6552]: Accepted publickey for root from 192.168.56.1 port 17503 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:31:57 debian sshd-session[6552]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:31:57 debian systemd-logind[656]: New session 63 of user root.
-Dec 22 00:31:57 debian systemd[1]: Started session-63.scope - Session 63 of User root.
-Dec 22 00:32:06 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=8671 DF PROTO=TCP SPT=17504 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:32:06 debian sshd-session[6566]: Accepted publickey for dev from 192.168.56.1 port 17504 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:32:06 debian sshd-session[6566]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:32:06 debian systemd-logind[656]: New session 64 of user dev.
-Dec 22 00:32:06 debian systemd[1]: Started session-64.scope - Session 64 of User dev.
-Dec 22 00:32:15 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=89.109.251.22 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=60355 DF PROTO=UDP SPT=55027 DPT=123 LEN=56 
-Dec 22 00:32:15 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=89.109.251.22 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=60355 DF PROTO=UDP SPT=55027 DPT=123 LEN=56 
-Dec 22 00:32:24 debian sshd-session[6587]: Accepted publickey for dev from 192.168.56.1 port 21142 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:32:24 debian sshd-session[6587]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:32:24 debian systemd-logind[656]: New session 65 of user dev.
-Dec 22 00:32:24 debian systemd[1]: Started session-65.scope - Session 65 of User dev.
-Dec 22 00:32:34 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=9303 DF PROTO=TCP SPT=11398 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:32:34 debian sshd-session[6605]: Accepted publickey for dev from 192.168.56.1 port 11398 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:32:34 debian sshd-session[6605]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:32:34 debian systemd-logind[656]: New session 66 of user dev.
-Dec 22 00:32:34 debian systemd[1]: Started session-66.scope - Session 66 of User dev.
-Dec 22 00:32:40 debian crontab[6619]: (dev) LIST (dev)
-Dec 22 00:32:41 debian crontab[6637]: (dev) LIST (dev)
-Dec 22 00:32:41 debian crontab[6636]: (dev) REPLACE (dev)
-Dec 22 00:32:42 debian crontab[6638]: (dev) LIST (dev)
-Dec 22 00:32:45 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=9613 DF PROTO=TCP SPT=11165 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:32:45 debian sshd-session[6639]: Accepted publickey for dev from 192.168.56.1 port 11165 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:32:45 debian sshd-session[6639]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:32:45 debian systemd-logind[656]: New session 67 of user dev.
-Dec 22 00:32:45 debian systemd[1]: Started session-67.scope - Session 67 of User dev.
-Dec 22 00:32:47 debian kernel: [UFW AUDIT] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.100 LEN=328 TOS=0x00 PREC=0x00 TTL=64 ID=31809 DF PROTO=UDP SPT=68 DPT=67 LEN=308 
-Dec 22 00:32:47 debian kernel: [UFW ALLOW] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.100 LEN=328 TOS=0x00 PREC=0x00 TTL=64 ID=31809 DF PROTO=UDP SPT=68 DPT=67 LEN=308 
-Dec 22 00:32:51 debian sudo[6667]:      dev : TTY=pts/25 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/lab6-diag.sh
-Dec 22 00:32:51 debian sudo[6667]: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1001)
-Dec 22 00:32:51 debian sudo[6667]: pam_unix(sudo:session): session closed for user root
-Dec 22 00:32:54 debian sshd-session[6674]: Accepted publickey for dev from 192.168.56.1 port 45816 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:32:54 debian sshd-session[6674]: pam_unix(sshd:session): session opened for user dev(uid=1001) by dev(uid=0)
-Dec 22 00:32:54 debian systemd-logind[656]: New session 68 of user dev.
-Dec 22 00:32:54 debian systemd[1]: Started session-68.scope - Session 68 of User dev.
-Dec 22 00:33:01 debian sudo[6689]:      dev : TTY=pts/26 ; PWD=/home/dev ; USER=root ; COMMAND=/usr/local/bin/lab6-diag.sh
-Dec 22 00:33:01 debian sudo[6689]: pam_unix(sudo:session): session opened for user root(uid=0) by dev(uid=1001)
-Dec 22 00:33:01 debian sudo[6689]: pam_unix(sudo:session): session closed for user root
-Dec 22 00:33:16 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=10281 DF PROTO=TCP SPT=45819 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:33:16 debian sshd-session[6701]: Accepted publickey for root from 192.168.56.1 port 45819 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:16 debian sshd-session[6701]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:16 debian systemd-logind[656]: New session 69 of user root.
-Dec 22 00:33:16 debian systemd[1]: Started session-69.scope - Session 69 of User root.
-Dec 22 00:33:16 debian sshd-session[6708]: Received disconnect from 192.168.56.1 port 45819:11: disconnected by user
-Dec 22 00:33:16 debian sshd-session[6708]: Disconnected from user root 192.168.56.1 port 45819
-Dec 22 00:33:16 debian sshd-session[6701]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:16 debian systemd[1]: session-69.scope: Deactivated successfully.
-Dec 22 00:33:16 debian systemd-logind[656]: Session 69 logged out. Waiting for processes to exit.
-Dec 22 00:33:16 debian systemd-logind[656]: Removed session 69.
-Dec 22 00:33:17 debian sshd-session[6720]: Accepted publickey for root from 192.168.56.1 port 45820 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:17 debian sshd-session[6720]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:17 debian systemd-logind[656]: New session 70 of user root.
-Dec 22 00:33:17 debian systemd[1]: Started session-70.scope - Session 70 of User root.
-Dec 22 00:33:25 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=10501 DF PROTO=TCP SPT=45822 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:33:25 debian sshd-session[6736]: Accepted publickey for root from 192.168.56.1 port 45822 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:25 debian sshd-session[6736]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:25 debian systemd-logind[656]: New session 71 of user root.
-Dec 22 00:33:25 debian systemd[1]: Started session-71.scope - Session 71 of User root.
-Dec 22 00:33:33 debian sshd-session[6751]: Accepted publickey for root from 192.168.56.1 port 45825 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:33 debian sshd-session[6751]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:33 debian systemd-logind[656]: New session 72 of user root.
-Dec 22 00:33:33 debian systemd[1]: Started session-72.scope - Session 72 of User root.
-Dec 22 00:33:48 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=10769 DF PROTO=TCP SPT=45828 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
-Dec 22 00:33:48 debian sshd-session[6767]: Accepted publickey for root from 192.168.56.1 port 45828 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:48 debian sshd-session[6767]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:48 debian systemd-logind[656]: New session 73 of user root.
-Dec 22 00:33:48 debian systemd[1]: Started session-73.scope - Session 73 of User root.
-Dec 22 00:33:48 debian sshd-session[6774]: Received disconnect from 192.168.56.1 port 45828:11: disconnected by user
-Dec 22 00:33:48 debian sshd-session[6774]: Disconnected from user root 192.168.56.1 port 45828
-Dec 22 00:33:48 debian sshd-session[6767]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:48 debian systemd[1]: session-73.scope: Deactivated successfully.
-Dec 22 00:33:48 debian systemd-logind[656]: Session 73 logged out. Waiting for processes to exit.
-Dec 22 00:33:48 debian systemd-logind[656]: Removed session 73.
-Dec 22 00:33:48 debian sshd-session[6780]: Accepted publickey for root from 192.168.56.1 port 45829 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:48 debian sshd-session[6780]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:48 debian systemd-logind[656]: New session 74 of user root.
-Dec 22 00:33:48 debian systemd[1]: Started session-74.scope - Session 74 of User root.
-Dec 22 00:33:48 debian sshd-session[6787]: Received disconnect from 192.168.56.1 port 45829:11: disconnected by user
-Dec 22 00:33:48 debian sshd-session[6787]: Disconnected from user root 192.168.56.1 port 45829
-Dec 22 00:33:48 debian sshd-session[6780]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:48 debian systemd[1]: session-74.scope: Deactivated successfully.
-Dec 22 00:33:48 debian systemd-logind[656]: Session 74 logged out. Waiting for processes to exit.
-Dec 22 00:33:48 debian systemd-logind[656]: Removed session 74.
-Dec 22 00:33:48 debian sshd-session[6790]: Accepted publickey for root from 192.168.56.1 port 45830 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:48 debian sshd-session[6790]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:48 debian systemd-logind[656]: New session 75 of user root.
-Dec 22 00:33:48 debian systemd[1]: Started session-75.scope - Session 75 of User root.
-Dec 22 00:33:48 debian sshd-session[6797]: Received disconnect from 192.168.56.1 port 45830:11: disconnected by user
-Dec 22 00:33:48 debian sshd-session[6797]: Disconnected from user root 192.168.56.1 port 45830
-Dec 22 00:33:48 debian sshd-session[6790]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:48 debian systemd[1]: session-75.scope: Deactivated successfully.
-Dec 22 00:33:48 debian systemd-logind[656]: Session 75 logged out. Waiting for processes to exit.
-Dec 22 00:33:48 debian systemd-logind[656]: Removed session 75.
-Dec 22 00:33:48 debian sshd-session[6800]: Accepted publickey for root from 192.168.56.1 port 45831 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:48 debian sshd-session[6800]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:48 debian systemd-logind[656]: New session 76 of user root.
-Dec 22 00:33:48 debian systemd[1]: Started session-76.scope - Session 76 of User root.
-Dec 22 00:33:48 debian sshd-session[6807]: Received disconnect from 192.168.56.1 port 45831:11: disconnected by user
-Dec 22 00:33:48 debian sshd-session[6807]: Disconnected from user root 192.168.56.1 port 45831
-Dec 22 00:33:48 debian sshd-session[6800]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:48 debian systemd[1]: session-76.scope: Deactivated successfully.
-Dec 22 00:33:48 debian systemd-logind[656]: Session 76 logged out. Waiting for processes to exit.
-Dec 22 00:33:48 debian systemd-logind[656]: Removed session 76.
-Dec 22 00:33:49 debian sshd-session[6810]: Accepted publickey for root from 192.168.56.1 port 45832 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:49 debian sshd-session[6810]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:49 debian systemd-logind[656]: New session 77 of user root.
-Dec 22 00:33:49 debian systemd[1]: Started session-77.scope - Session 77 of User root.
-Dec 22 00:33:49 debian sshd-session[6817]: Received disconnect from 192.168.56.1 port 45832:11: disconnected by user
-Dec 22 00:33:49 debian sshd-session[6817]: Disconnected from user root 192.168.56.1 port 45832
-Dec 22 00:33:49 debian sshd-session[6810]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:49 debian systemd[1]: session-77.scope: Deactivated successfully.
-Dec 22 00:33:49 debian systemd-logind[656]: Session 77 logged out. Waiting for processes to exit.
-Dec 22 00:33:49 debian systemd-logind[656]: Removed session 77.
-Dec 22 00:33:49 debian sshd-session[6820]: Accepted publickey for root from 192.168.56.1 port 45833 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:49 debian sshd-session[6820]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:49 debian systemd-logind[656]: New session 78 of user root.
-Dec 22 00:33:49 debian systemd[1]: Started session-78.scope - Session 78 of User root.
-Dec 22 00:33:49 debian sshd-session[6827]: Received disconnect from 192.168.56.1 port 45833:11: disconnected by user
-Dec 22 00:33:49 debian sshd-session[6827]: Disconnected from user root 192.168.56.1 port 45833
-Dec 22 00:33:49 debian sshd-session[6820]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:49 debian systemd[1]: session-78.scope: Deactivated successfully.
-Dec 22 00:33:49 debian systemd-logind[656]: Session 78 logged out. Waiting for processes to exit.
-Dec 22 00:33:49 debian systemd-logind[656]: Removed session 78.
-Dec 22 00:33:49 debian sshd-session[6830]: Accepted publickey for root from 192.168.56.1 port 45834 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:49 debian sshd-session[6830]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:49 debian systemd-logind[656]: New session 79 of user root.
-Dec 22 00:33:49 debian systemd[1]: Started session-79.scope - Session 79 of User root.
-Dec 22 00:33:49 debian sshd-session[6837]: Received disconnect from 192.168.56.1 port 45834:11: disconnected by user
-Dec 22 00:33:49 debian sshd-session[6837]: Disconnected from user root 192.168.56.1 port 45834
-Dec 22 00:33:49 debian sshd-session[6830]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:49 debian systemd[1]: session-79.scope: Deactivated successfully.
-Dec 22 00:33:49 debian systemd-logind[656]: Session 79 logged out. Waiting for processes to exit.
-Dec 22 00:33:49 debian systemd-logind[656]: Removed session 79.
-Dec 22 00:33:49 debian sshd-session[6840]: Accepted publickey for root from 192.168.56.1 port 45835 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:49 debian sshd-session[6840]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:49 debian systemd-logind[656]: New session 80 of user root.
-Dec 22 00:33:49 debian systemd[1]: Started session-80.scope - Session 80 of User root.
-Dec 22 00:33:49 debian sshd-session[6847]: Received disconnect from 192.168.56.1 port 45835:11: disconnected by user
-Dec 22 00:33:49 debian sshd-session[6847]: Disconnected from user root 192.168.56.1 port 45835
-Dec 22 00:33:49 debian sshd-session[6840]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:49 debian systemd[1]: session-80.scope: Deactivated successfully.
-Dec 22 00:33:49 debian systemd-logind[656]: Session 80 logged out. Waiting for processes to exit.
-Dec 22 00:33:49 debian systemd-logind[656]: Removed session 80.
-Dec 22 00:33:49 debian sshd-session[6850]: Accepted publickey for root from 192.168.56.1 port 45836 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:49 debian sshd-session[6850]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:49 debian systemd-logind[656]: New session 81 of user root.
-Dec 22 00:33:50 debian systemd[1]: Started session-81.scope - Session 81 of User root.
-Dec 22 00:33:50 debian sshd-session[6858]: Received disconnect from 192.168.56.1 port 45836:11: disconnected by user
-Dec 22 00:33:50 debian sshd-session[6858]: Disconnected from user root 192.168.56.1 port 45836
-Dec 22 00:33:50 debian sshd-session[6850]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:50 debian systemd[1]: session-81.scope: Deactivated successfully.
-Dec 22 00:33:50 debian systemd-logind[656]: Session 81 logged out. Waiting for processes to exit.
-Dec 22 00:33:50 debian systemd-logind[656]: Removed session 81.
-Dec 22 00:33:50 debian sshd-session[6862]: Accepted publickey for root from 192.168.56.1 port 45837 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:50 debian sshd-session[6862]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:50 debian systemd-logind[656]: New session 82 of user root.
-Dec 22 00:33:50 debian systemd[1]: Started session-82.scope - Session 82 of User root.
-Dec 22 00:33:50 debian sshd-session[6869]: Received disconnect from 192.168.56.1 port 45837:11: disconnected by user
-Dec 22 00:33:50 debian sshd-session[6869]: Disconnected from user root 192.168.56.1 port 45837
-Dec 22 00:33:50 debian sshd-session[6862]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:50 debian systemd[1]: session-82.scope: Deactivated successfully.
-Dec 22 00:33:50 debian systemd-logind[656]: Session 82 logged out. Waiting for processes to exit.
-Dec 22 00:33:50 debian systemd-logind[656]: Removed session 82.
-Dec 22 00:33:50 debian sshd-session[6872]: Accepted publickey for root from 192.168.56.1 port 45838 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:50 debian sshd-session[6872]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:50 debian systemd-logind[656]: New session 83 of user root.
-Dec 22 00:33:50 debian systemd[1]: Started session-83.scope - Session 83 of User root.
-Dec 22 00:33:50 debian sshd-session[6879]: Received disconnect from 192.168.56.1 port 45838:11: disconnected by user
-Dec 22 00:33:50 debian sshd-session[6879]: Disconnected from user root 192.168.56.1 port 45838
-Dec 22 00:33:50 debian sshd-session[6872]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:50 debian systemd[1]: session-83.scope: Deactivated successfully.
-Dec 22 00:33:50 debian systemd-logind[656]: Session 83 logged out. Waiting for processes to exit.
-Dec 22 00:33:50 debian systemd-logind[656]: Removed session 83.
-Dec 22 00:33:50 debian sshd-session[6882]: Accepted publickey for root from 192.168.56.1 port 27883 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:50 debian sshd-session[6882]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:50 debian systemd-logind[656]: New session 84 of user root.
-Dec 22 00:33:50 debian systemd[1]: Started session-84.scope - Session 84 of User root.
-Dec 22 00:33:50 debian sshd-session[6889]: Received disconnect from 192.168.56.1 port 27883:11: disconnected by user
-Dec 22 00:33:50 debian sshd-session[6889]: Disconnected from user root 192.168.56.1 port 27883
-Dec 22 00:33:50 debian sshd-session[6882]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:50 debian systemd[1]: session-84.scope: Deactivated successfully.
-Dec 22 00:33:50 debian systemd-logind[656]: Session 84 logged out. Waiting for processes to exit.
-Dec 22 00:33:50 debian systemd-logind[656]: Removed session 84.
-Dec 22 00:33:50 debian sshd-session[6892]: Accepted publickey for root from 192.168.56.1 port 34384 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:50 debian sshd-session[6892]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:50 debian systemd-logind[656]: New session 85 of user root.
-Dec 22 00:33:50 debian systemd[1]: Started session-85.scope - Session 85 of User root.
-Dec 22 00:33:50 debian sshd-session[6899]: Received disconnect from 192.168.56.1 port 34384:11: disconnected by user
-Dec 22 00:33:50 debian sshd-session[6899]: Disconnected from user root 192.168.56.1 port 34384
-Dec 22 00:33:50 debian sshd-session[6892]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:50 debian systemd[1]: session-85.scope: Deactivated successfully.
-Dec 22 00:33:50 debian systemd-logind[656]: Session 85 logged out. Waiting for processes to exit.
-Dec 22 00:33:50 debian systemd-logind[656]: Removed session 85.
-Dec 22 00:33:50 debian sshd-session[6902]: Accepted publickey for root from 192.168.56.1 port 34385 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:50 debian sshd-session[6902]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:50 debian systemd-logind[656]: New session 86 of user root.
-Dec 22 00:33:50 debian systemd[1]: Started session-86.scope - Session 86 of User root.
-Dec 22 00:33:50 debian sshd-session[6909]: Received disconnect from 192.168.56.1 port 34385:11: disconnected by user
-Dec 22 00:33:50 debian sshd-session[6909]: Disconnected from user root 192.168.56.1 port 34385
-Dec 22 00:33:50 debian sshd-session[6902]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:50 debian systemd[1]: session-86.scope: Deactivated successfully.
-Dec 22 00:33:50 debian systemd-logind[656]: Session 86 logged out. Waiting for processes to exit.
-Dec 22 00:33:50 debian systemd-logind[656]: Removed session 86.
-Dec 22 00:33:51 debian sshd-session[6912]: Accepted publickey for root from 192.168.56.1 port 34386 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:51 debian sshd-session[6912]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:51 debian systemd-logind[656]: New session 87 of user root.
-Dec 22 00:33:51 debian systemd[1]: Started session-87.scope - Session 87 of User root.
-Dec 22 00:33:51 debian sshd-session[6919]: Received disconnect from 192.168.56.1 port 34386:11: disconnected by user
-Dec 22 00:33:51 debian sshd-session[6919]: Disconnected from user root 192.168.56.1 port 34386
-Dec 22 00:33:51 debian sshd-session[6912]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:51 debian systemd[1]: session-87.scope: Deactivated successfully.
-Dec 22 00:33:51 debian systemd-logind[656]: Session 87 logged out. Waiting for processes to exit.
-Dec 22 00:33:51 debian systemd-logind[656]: Removed session 87.
-Dec 22 00:33:51 debian sshd-session[6922]: Accepted publickey for root from 192.168.56.1 port 34388 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:51 debian sshd-session[6922]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:51 debian systemd-logind[656]: New session 88 of user root.
-Dec 22 00:33:51 debian systemd[1]: Started session-88.scope - Session 88 of User root.
-Dec 22 00:33:51 debian sshd-session[6929]: Received disconnect from 192.168.56.1 port 34388:11: disconnected by user
-Dec 22 00:33:51 debian sshd-session[6929]: Disconnected from user root 192.168.56.1 port 34388
-Dec 22 00:33:51 debian sshd-session[6922]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:51 debian systemd[1]: session-88.scope: Deactivated successfully.
-Dec 22 00:33:51 debian systemd-logind[656]: Session 88 logged out. Waiting for processes to exit.
-Dec 22 00:33:51 debian systemd-logind[656]: Removed session 88.
-Dec 22 00:33:51 debian sshd-session[6932]: Accepted publickey for root from 192.168.56.1 port 34389 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:51 debian sshd-session[6932]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:51 debian systemd-logind[656]: New session 89 of user root.
-Dec 22 00:33:51 debian systemd[1]: Started session-89.scope - Session 89 of User root.
-Dec 22 00:33:51 debian sshd-session[6939]: Received disconnect from 192.168.56.1 port 34389:11: disconnected by user
-Dec 22 00:33:51 debian sshd-session[6939]: Disconnected from user root 192.168.56.1 port 34389
-Dec 22 00:33:51 debian sshd-session[6932]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:51 debian systemd-logind[656]: Session 89 logged out. Waiting for processes to exit.
-Dec 22 00:33:51 debian systemd[1]: session-89.scope: Deactivated successfully.
-Dec 22 00:33:51 debian systemd-logind[656]: Removed session 89.
-Dec 22 00:33:51 debian sshd-session[6942]: Accepted publickey for root from 192.168.56.1 port 34390 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:51 debian sshd-session[6942]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:51 debian systemd-logind[656]: New session 90 of user root.
-Dec 22 00:33:51 debian systemd[1]: Started session-90.scope - Session 90 of User root.
-Dec 22 00:33:51 debian sshd-session[6949]: Received disconnect from 192.168.56.1 port 34390:11: disconnected by user
-Dec 22 00:33:51 debian sshd-session[6949]: Disconnected from user root 192.168.56.1 port 34390
-Dec 22 00:33:51 debian sshd-session[6942]: pam_unix(sshd:session): session closed for user root
-Dec 22 00:33:51 debian systemd[1]: session-90.scope: Deactivated successfully.
-Dec 22 00:33:51 debian systemd-logind[656]: Session 90 logged out. Waiting for processes to exit.
-Dec 22 00:33:51 debian systemd-logind[656]: Removed session 90.
-Dec 22 00:33:51 debian sshd-session[6952]: Accepted publickey for root from 192.168.56.1 port 34391 ssh2: ED25519 SHA256:OnkgFeJ8XSPi5R5vl3LXFTuSQc5QoxHoP3qUxwS0gUM
-Dec 22 00:33:51 debian sshd-session[6952]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
-Dec 22 00:33:51 debian systemd-logind[656]: New session 91 of user root.
-Dec 22 00:33:51 debian systemd[1]: Started session-91.scope - Session 91 of User root.
+Dec 21 01:34:06 debian dhcpcd[696]: enp0s3: leased 10.0.2.15 for 86400 seconds
+Dec 21 01:34:06 debian dhcpcd[696]: enp0s3: adding route to 10.0.2.0/24
+Dec 21 01:34:06 debian dhcpcd[696]: enp0s3: adding default route via 10.0.2.2
+Dec 21 01:34:10 debian dhcpcd[965]: enp0s8: no IPv6 Routers available
+Dec 21 01:34:28 debian dhcpcd[1293]: sending signal ALRM to pid 964
+Dec 21 01:34:28 debian dhcpcd[1293]: waiting for pid 964 to exit
+Dec 21 01:34:28 debian dhcpcd[965]: received SIGALRM, releasing
+Dec 21 01:34:28 debian dhcpcd[965]: enp0s8: removing interface
+Dec 21 01:34:28 debian dhcpcd[965]: enp0s8: deleting address fe80::7ad5:4626:27c9:5c1
+Dec 21 01:34:28 debian dhcpcd[965]: enp0s8: releasing lease of 192.168.56.108
+Dec 21 01:34:28 debian dhcpcd[965]: enp0s8: deleting route to 192.168.56.0/24
+Dec 21 01:34:29 debian dhcpcd[965]: dhcpcd exited
+Dec 21 01:34:47 debian sshd-session[1330]: Accepted publickey for root from 192.168.56.1 port 5945 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 21 01:34:47 debian sshd-session[1330]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 21 01:34:47 debian systemd-logind[656]: New session 11 of user root.
+Dec 21 01:34:47 debian systemd[1]: Started session-11.scope - Session 11 of User root.
+Dec 21 01:34:47 debian sshd-session[1337]: Received disconnect from 192.168.56.1 port 5945:11: disconnected by user
+Dec 21 01:34:47 debian sshd-session[1337]: Disconnected from user root 192.168.56.1 port 5945
+Dec 21 01:34:47 debian sshd-session[1330]: pam_unix(sshd:session): session closed for user root
+Dec 21 01:34:47 debian systemd[1]: session-11.scope: Deactivated successfully.
+Dec 21 01:34:47 debian systemd-logind[656]: Session 11 logged out. Waiting for processes to exit.
+Dec 21 01:34:47 debian systemd-logind[656]: Removed session 11.
+Dec 21 01:34:47 debian sshd-session[1342]: Accepted publickey for root from 192.168.56.1 port 5946 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 21 01:34:47 debian sshd-session[1342]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 21 01:34:47 debian systemd-logind[656]: New session 12 of user root.
+Dec 21 01:34:47 debian systemd[1]: Started session-12.scope - Session 12 of User root.
+Dec 21 01:35:49 debian addgroup[1932]: Selecting GID from range 100 to 999 ...
+Dec 21 01:35:49 debian addgroup[1932]: Adding group `ssl-cert' (GID 104) ...
+Dec 21 01:35:49 debian groupadd[1935]: group added to /etc/group: name=ssl-cert, GID=104
+Dec 21 01:35:49 debian groupadd[1935]: group added to /etc/gshadow: name=ssl-cert
+Dec 21 01:35:49 debian groupadd[1935]: new group: name=ssl-cert, GID=104
+Dec 21 01:35:51 debian systemd[1]: Reload requested from client PID 2035 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:51 debian systemd[1]: Reloading...
+Dec 21 01:35:51 debian systemd-ssh-generator[2059]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:51 debian (sd-exec-[2050]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:51 debian systemd[1]: Reloading finished in 415 ms.
+Dec 21 01:35:52 debian systemd[1]: Reload requested from client PID 2084 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:52 debian systemd[1]: Reloading...
+Dec 21 01:35:52 debian systemd-ssh-generator[2108]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:52 debian (sd-exec-[2098]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:53 debian systemd[1]: Reloading finished in 341 ms.
+Dec 21 01:35:53 debian systemd[1]: Reload requested from client PID 2114 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:53 debian systemd[1]: Reloading...
+Dec 21 01:35:53 debian systemd-ssh-generator[2138]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:53 debian (sd-exec-[2128]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:53 debian systemd[1]: Reloading finished in 311 ms.
+Dec 21 01:35:53 debian systemd[1]: Reload requested from client PID 2148 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:53 debian systemd[1]: Reloading...
+Dec 21 01:35:53 debian systemd-ssh-generator[2173]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:53 debian (sd-exec-[2163]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:54 debian systemd[1]: Reloading finished in 331 ms.
+Dec 21 01:35:54 debian systemd[1]: Reload requested from client PID 2179 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:54 debian systemd[1]: Reloading...
+Dec 21 01:35:54 debian systemd-ssh-generator[2203]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:54 debian (sd-exec-[2193]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:54 debian systemd[1]: Reloading finished in 328 ms.
+Dec 21 01:35:54 debian systemd[1]: Reload requested from client PID 2144 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:54 debian systemd[1]: Reloading...
+Dec 21 01:35:54 debian systemd-ssh-generator[2230]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:54 debian (sd-exec-[2221]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:54 debian systemd[1]: Reloading finished in 419 ms.
+Dec 21 01:35:55 debian systemd[1]: Reload requested from client PID 2264 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:55 debian systemd[1]: Reloading...
+Dec 21 01:35:55 debian systemd-ssh-generator[2287]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:55 debian (sd-exec-[2278]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:55 debian systemd[1]: Reloading finished in 415 ms.
+Dec 21 01:35:56 debian systemd[1]: Reload requested from client PID 2307 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:56 debian systemd[1]: Reloading...
+Dec 21 01:35:56 debian systemd-ssh-generator[2331]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:56 debian (sd-exec-[2321]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:56 debian systemd[1]: Reloading finished in 353 ms.
+Dec 21 01:35:57 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
+Dec 21 01:35:57 debian augenrules[2345]: /usr/sbin/augenrules: No change
+Dec 21 01:35:57 debian augenrules[2360]: No rules
+Dec 21 01:35:57 debian augenrules[2360]: enabled 0
+Dec 21 01:35:57 debian augenrules[2360]: failure 1
+Dec 21 01:35:57 debian augenrules[2360]: pid 0
+Dec 21 01:35:57 debian augenrules[2360]: rate_limit 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog_limit 8192
+Dec 21 01:35:57 debian augenrules[2360]: lost 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog_wait_time 15000
+Dec 21 01:35:57 debian augenrules[2360]: backlog_wait_time_actual 0
+Dec 21 01:35:57 debian augenrules[2360]: enabled 0
+Dec 21 01:35:57 debian augenrules[2360]: failure 1
+Dec 21 01:35:57 debian augenrules[2360]: pid 0
+Dec 21 01:35:57 debian augenrules[2360]: rate_limit 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog_limit 8192
+Dec 21 01:35:57 debian augenrules[2360]: lost 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog_wait_time 15000
+Dec 21 01:35:57 debian augenrules[2360]: backlog_wait_time_actual 0
+Dec 21 01:35:57 debian augenrules[2360]: enabled 0
+Dec 21 01:35:57 debian augenrules[2360]: failure 1
+Dec 21 01:35:57 debian augenrules[2360]: pid 0
+Dec 21 01:35:57 debian augenrules[2360]: rate_limit 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog_limit 8192
+Dec 21 01:35:57 debian augenrules[2360]: lost 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog 0
+Dec 21 01:35:57 debian augenrules[2360]: backlog_wait_time 60000
+Dec 21 01:35:57 debian augenrules[2360]: backlog_wait_time_actual 0
+Dec 21 01:35:57 debian systemd[1]: audit-rules.service: Deactivated successfully.
+Dec 21 01:35:57 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
+Dec 21 01:35:57 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
+Dec 21 01:35:57 debian auditd[2369]: No plugins found, not dispatching events
+Dec 21 01:35:57 debian auditd[2369]: Init complete, auditd 4.0.2 listening for events (startup state enable)
+Dec 21 01:35:57 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
+Dec 21 01:35:57 debian systemd[1]: Reload requested from client PID 2387 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:57 debian systemd[1]: Reloading...
+Dec 21 01:35:57 debian systemd-ssh-generator[2411]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:57 debian (sd-exec-[2401]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:35:57 debian systemd[1]: Reloading finished in 336 ms.
+Dec 21 01:35:58 debian systemd[1]: Listening on syslog.socket - Syslog Socket.
+Dec 21 01:35:58 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 21 01:35:58 debian rsyslogd[2422]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+Dec 21 01:35:58 debian systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 21 01:35:58 debian rsyslogd[2422]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="2422" x-info="https://www.rsyslog.com"] start
+Dec 21 01:35:58 debian adduser[2431]: Selecting UID from range 100 to 999 ...
+Dec 21 01:35:58 debian adduser[2431]: Selecting GID from range 100 to 999 ...
+Dec 21 01:35:58 debian adduser[2431]: Adding system user `postgres' (UID 101) ...
+Dec 21 01:35:58 debian adduser[2431]: Adding new group `postgres' (GID 105) ...
+Dec 21 01:35:58 debian groupadd[2436]: group added to /etc/group: name=postgres, GID=105
+Dec 21 01:35:58 debian groupadd[2436]: group added to /etc/gshadow: name=postgres
+Dec 21 01:35:58 debian groupadd[2436]: new group: name=postgres, GID=105
+Dec 21 01:35:58 debian adduser[2431]: Adding new user `postgres' (UID 101) with group `postgres' ...
+Dec 21 01:35:58 debian useradd[2441]: new user: name=postgres, UID=101, GID=105, home=/var/lib/postgresql, shell=/bin/bash, from=none
+Dec 21 01:35:58 debian adduser[2431]: Not creating home directory `/var/lib/postgresql' as requested.
+Dec 21 01:35:58 debian su[2458]: (to postgres) root on none
+Dec 21 01:35:58 debian su[2458]: pam_unix(su:session): session opened for user postgres(uid=101) by root(uid=0)
+Dec 21 01:35:58 debian su[2458]: pam_unix(su:session): session closed for user postgres
+Dec 21 01:35:59 debian adduser[2471]: Adding user `postgres' to group `ssl-cert' ...
+Dec 21 01:35:59 debian usermod[2473]: add 'postgres' to group 'ssl-cert'
+Dec 21 01:35:59 debian usermod[2473]: add 'postgres' to shadow group 'ssl-cert'
+Dec 21 01:35:59 debian systemd[1]: Reload requested from client PID 2593 ('systemctl') (unit session-12.scope)...
+Dec 21 01:35:59 debian systemd[1]: Reloading...
+Dec 21 01:35:59 debian systemd-ssh-generator[2616]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:35:59 debian (sd-exec-[2607]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:00 debian systemd[1]: Reloading finished in 337 ms.
+Dec 21 01:36:00 debian systemd[1]: Reload requested from client PID 2631 ('systemctl') (unit session-12.scope)...
+Dec 21 01:36:00 debian systemd[1]: Reloading...
+Dec 21 01:36:00 debian systemd-ssh-generator[2654]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:00 debian (sd-exec-[2645]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:00 debian systemd[1]: Reloading finished in 363 ms.
+Dec 21 01:36:00 debian systemd[1]: Reload requested from client PID 2670 ('systemctl') (unit session-12.scope)...
+Dec 21 01:36:00 debian systemd[1]: Reloading...
+Dec 21 01:36:00 debian systemd-ssh-generator[2694]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:00 debian (sd-exec-[2684]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:01 debian systemd[1]: Reloading finished in 324 ms.
+Dec 21 01:36:01 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
+Dec 21 01:36:01 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
+Dec 21 01:36:04 debian systemd[1]: Reload requested from client PID 3587 ('systemctl') (unit session-12.scope)...
+Dec 21 01:36:04 debian systemd[1]: Reloading...
+Dec 21 01:36:04 debian systemd-ssh-generator[3611]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:04 debian (sd-exec-[3601]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:04 debian systemd[1]: Reloading finished in 324 ms.
+Dec 21 01:36:10 debian systemd[1]: Reload requested from client PID 4341 ('systemctl') (unit session-12.scope)...
+Dec 21 01:36:10 debian systemd[1]: Reloading...
+Dec 21 01:36:10 debian systemd-ssh-generator[4364]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:10 debian (sd-exec-[4355]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:10 debian systemd[1]: Reloading finished in 343 ms.
+Dec 21 01:36:10 debian systemd[1]: Reload requested from client PID 4394 ('systemctl') (unit session-12.scope)...
+Dec 21 01:36:10 debian systemd[1]: Reloading...
+Dec 21 01:36:10 debian systemd-ssh-generator[4418]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:10 debian (sd-exec-[4408]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:11 debian systemd[1]: Reloading finished in 358 ms.
+Dec 21 01:36:11 debian systemd[1]: Created slice system-postgresql.slice - Slice /system/postgresql.
+Dec 21 01:36:11 debian systemd[1]: Starting postgresql@17-main.service - PostgreSQL Cluster 17-main...
+Dec 21 01:36:15 debian systemd[1]: Started postgresql@17-main.service - PostgreSQL Cluster 17-main.
+Dec 21 01:36:18 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
+Dec 21 01:36:18 debian rsyslogd[2422]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="2422" x-info="https://www.rsyslog.com"] exiting on signal 15.
+Dec 21 01:36:18 debian systemd[1]: rsyslog.service: Deactivated successfully.
+Dec 21 01:36:18 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
+Dec 21 01:36:18 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 21 01:36:18 debian rsyslogd[4483]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+Dec 21 01:36:18 debian rsyslogd[4483]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4483" x-info="https://www.rsyslog.com"] start
+Dec 21 01:36:18 debian systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 21 01:36:18 debian sshd-session[1349]: Received disconnect from 192.168.56.1 port 5946:11: disconnected by user
+Dec 21 01:36:18 debian sshd-session[1349]: Disconnected from user root 192.168.56.1 port 5946
+Dec 21 01:36:18 debian sshd-session[1342]: pam_unix(sshd:session): session closed for user root
+Dec 21 01:36:18 debian systemd[1]: session-12.scope: Deactivated successfully.
+Dec 21 01:36:18 debian systemd-logind[656]: Session 12 logged out. Waiting for processes to exit.
+Dec 21 01:36:18 debian systemd[1]: session-12.scope: Consumed 58.344s CPU time, 723.8M memory peak.
+Dec 21 01:36:18 debian systemd-logind[656]: Removed session 12.
+Dec 21 01:36:27 debian sshd-session[4491]: Accepted publickey for root from 192.168.56.1 port 18192 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 21 01:36:27 debian sshd-session[4491]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 21 01:36:27 debian systemd-logind[656]: New session 13 of user root.
+Dec 21 01:36:27 debian systemd[1]: Started session-13.scope - Session 13 of User root.
+Dec 21 01:36:27 debian systemd[1]: Reload requested from client PID 4504 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:27 debian systemd[1]: Reloading...
+Dec 21 01:36:27 debian systemd-ssh-generator[4529]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:27 debian (sd-exec-[4518]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:28 debian systemd[1]: Reloading finished in 347 ms.
+Dec 21 01:36:28 debian systemd[1]: Reload requested from client PID 4536 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:28 debian systemd[1]: Reloading...
+Dec 21 01:36:28 debian systemd-ssh-generator[4560]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:28 debian (sd-exec-[4550]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:28 debian systemd[1]: Reloading finished in 329 ms.
+Dec 21 01:36:28 debian systemd[1]: Reload requested from client PID 4570 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:28 debian systemd[1]: Reloading...
+Dec 21 01:36:28 debian systemd-ssh-generator[4594]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:28 debian (sd-exec-[4584]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:29 debian systemd[1]: Reloading finished in 340 ms.
+Dec 21 01:36:29 debian systemd[1]: Reload requested from client PID 4602 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:29 debian systemd[1]: Reloading...
+Dec 21 01:36:29 debian systemd-ssh-generator[4625]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:29 debian (sd-exec-[4616]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:29 debian systemd[1]: Reloading finished in 357 ms.
+Dec 21 01:36:29 debian systemd[1]: Reload requested from client PID 4636 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:29 debian systemd[1]: Reloading...
+Dec 21 01:36:29 debian systemd-ssh-generator[4660]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:29 debian (sd-exec-[4650]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:29 debian systemd[1]: Reloading finished in 362 ms.
+Dec 21 01:36:29 debian systemd[1]: Reload requested from client PID 4668 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:29 debian systemd[1]: Reloading...
+Dec 21 01:36:30 debian systemd-ssh-generator[4691]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:30 debian (sd-exec-[4682]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:30 debian systemd[1]: Reloading finished in 351 ms.
+Dec 21 01:36:30 debian systemd[1]: Reload requested from client PID 4702 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:30 debian systemd[1]: Reloading...
+Dec 21 01:36:30 debian systemd-ssh-generator[4728]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:30 debian (sd-exec-[4716]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:30 debian systemd[1]: Reloading finished in 354 ms.
+Dec 21 01:36:30 debian systemd[1]: Reload requested from client PID 4734 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:30 debian systemd[1]: Reloading...
+Dec 21 01:36:30 debian systemd-ssh-generator[4758]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:31 debian (sd-exec-[4748]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:31 debian systemd[1]: Reloading finished in 385 ms.
+Dec 21 01:36:31 debian systemd[1]: Reload requested from client PID 4500 ('systemctl') (unit session-13.scope)...
+Dec 21 01:36:31 debian systemd[1]: Reloading...
+Dec 21 01:36:31 debian systemd-ssh-generator[4790]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 21 01:36:31 debian (sd-exec-[4778]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 21 01:36:31 debian systemd[1]: Reloading finished in 389 ms.
+Dec 21 01:36:31 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
+Dec 21 01:36:31 debian systemd[1]: sshd-keygen.service - Generate sshd host keys on first boot skipped, unmet condition check ConditionFirstBoot=yes
+Dec 21 01:36:31 debian augenrules[4795]: /usr/sbin/augenrules: No change
+Dec 21 01:36:31 debian augenrules[4810]: No rules
+Dec 21 01:36:31 debian augenrules[4810]: enabled 1
+Dec 21 01:36:31 debian augenrules[4810]: failure 1
+Dec 21 01:36:31 debian augenrules[4810]: pid 2369
+Dec 21 01:36:31 debian augenrules[4810]: rate_limit 0
+Dec 21 01:36:31 debian augenrules[4810]: backlog_limit 8192
+Dec 21 01:36:31 debian augenrules[4810]: lost 0
+Dec 21 01:36:31 debian augenrules[4810]: backlog 4
+Dec 21 01:36:31 debian augenrules[4810]: backlog_wait_time 60000
+Dec 21 01:36:31 debian augenrules[4810]: backlog_wait_time_actual 0
+Dec 21 01:36:31 debian augenrules[4810]: enabled 1
+Dec 21 01:36:31 debian augenrules[4810]: failure 1
+Dec 21 01:36:31 debian augenrules[4810]: pid 2369
+Dec 21 01:36:31 debian augenrules[4810]: rate_limit 0
+Dec 21 01:36:31 debian augenrules[4810]: backlog_limit 8192
+Dec 21 01:36:31 debian augenrules[4810]: lost 0
+Dec 21 01:36:31 debian augenrules[4810]: backlog 4
+Dec 21 01:36:31 debian augenrules[4810]: backlog_wait_time 60000
+Dec 21 01:36:31 debian augenrules[4810]: backlog_wait_time_actual 0
+Dec 21 01:36:31 debian augenrules[4810]: enabled 1
+Dec 21 01:36:31 debian augenrules[4810]: failure 1
+Dec 21 01:36:31 debian augenrules[4810]: pid 2369
+Dec 21 01:36:31 debian augenrules[4810]: rate_limit 0
+Dec 21 01:36:31 debian augenrules[4810]: backlog_limit 8192
+Dec 21 01:36:31 debian augenrules[4810]: lost 0
+Dec 21 01:36:31 debian augenrules[4810]: backlog 4
+Dec 21 01:36:31 debian augenrules[4810]: backlog_wait_time 60000
+Dec 21 01:36:31 debian augenrules[4810]: backlog_wait_time_actual 0
+Dec 21 01:36:31 debian systemd[1]: audit-rules.service: Deactivated successfully.
+Dec 21 01:36:31 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
+Dec 21 01:36:31 debian systemd[1]: Stopping auditd.service - Security Audit Logging Service...
+Dec 21 01:36:31 debian auditd[2369]: The audit daemon is exiting.
+Dec 21 01:36:31 debian systemd[1]: auditd.service: Deactivated successfully.
+Dec 21 01:36:31 debian kernel: kauditd_printk_skb: 96 callbacks suppressed
+Dec 21 01:36:31 debian kernel: audit: type=1305 audit(1797834991.888:240): op=set audit_pid=0 old=2369 auid=4294967295 ses=4294967295 subj=unconfined res=1
+Dec 21 01:36:31 debian kernel: audit: type=1131 audit(1797834991.892:241): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=auditd comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+Dec 21 01:36:31 debian systemd[1]: Stopped auditd.service - Security Audit Logging Service.
+Dec 21 01:36:31 debian systemd[1]: Starting audit-rules.service - Load Audit Rules...
+Dec 21 01:36:31 debian augenrules[4822]: /usr/sbin/augenrules: No change
+Dec 21 01:36:31 debian kernel: audit: type=1305 audit(1797834991.992:242): op=set audit_backlog_limit=8192 old=8192 auid=4294967295 ses=4294967295 subj=unconfined res=1
+Dec 21 01:36:31 debian kernel: audit: type=1300 audit(1797834991.992:242): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7ffdd6113500 a2=3c a3=0 items=0 ppid=4822 pid=4837 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
+Dec 21 01:36:31 debian kernel: audit: type=1327 audit(1797834991.992:242): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+Dec 21 01:36:31 debian kernel: audit: type=1305 audit(1797834991.996:243): op=set audit_failure=1 old=1 auid=4294967295 ses=4294967295 subj=unconfined res=1
+Dec 21 01:36:31 debian kernel: audit: type=1300 audit(1797834991.996:243): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7ffdd6113500 a2=3c a3=0 items=0 ppid=4822 pid=4837 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
+Dec 21 01:36:31 debian kernel: audit: type=1327 audit(1797834991.996:243): proctitle=2F7362696E2F617564697463746C002D52002F6574632F61756469742F61756469742E72756C6573
+Dec 21 01:36:31 debian augenrules[4837]: No rules
+Dec 21 01:36:31 debian augenrules[4837]: enabled 1
+Dec 21 01:36:31 debian augenrules[4837]: failure 1
+Dec 21 01:36:31 debian augenrules[4837]: pid 0
+Dec 21 01:36:31 debian augenrules[4837]: rate_limit 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog_limit 8192
+Dec 21 01:36:31 debian augenrules[4837]: lost 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog_wait_time 60000
+Dec 21 01:36:31 debian augenrules[4837]: backlog_wait_time_actual 0
+Dec 21 01:36:31 debian augenrules[4837]: enabled 1
+Dec 21 01:36:31 debian augenrules[4837]: failure 1
+Dec 21 01:36:31 debian augenrules[4837]: pid 0
+Dec 21 01:36:31 debian augenrules[4837]: rate_limit 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog_limit 8192
+Dec 21 01:36:31 debian augenrules[4837]: lost 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog_wait_time 60000
+Dec 21 01:36:31 debian augenrules[4837]: backlog_wait_time_actual 0
+Dec 21 01:36:31 debian augenrules[4837]: enabled 1
+Dec 21 01:36:31 debian augenrules[4837]: failure 1
+Dec 21 01:36:31 debian augenrules[4837]: pid 0
+Dec 21 01:36:31 debian augenrules[4837]: rate_limit 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog_limit 8192
+Dec 21 01:36:31 debian augenrules[4837]: lost 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog 0
+Dec 21 01:36:31 debian augenrules[4837]: backlog_wait_time 60000
+Dec 21 01:36:31 debian augenrules[4837]: backlog_wait_time_actual 0
+Dec 21 01:36:32 debian kernel: audit: type=1305 audit(1797834991.996:244): op=set audit_backlog_wait_time=60000 old=60000 auid=4294967295 ses=4294967295 subj=unconfined res=1
+Dec 21 01:36:32 debian kernel: audit: type=1300 audit(1797834991.996:244): arch=c000003e syscall=44 success=yes exit=60 a0=3 a1=7ffdd6113500 a2=3c a3=0 items=0 ppid=4822 pid=4837 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="auditctl" exe="/usr/sbin/auditctl" subj=unconfined key=(null)
+Dec 21 01:36:32 debian systemd[1]: audit-rules.service: Deactivated successfully.
+Dec 21 01:36:32 debian systemd[1]: Finished audit-rules.service - Load Audit Rules.
+Dec 21 01:36:32 debian systemd[1]: Starting auditd.service - Security Audit Logging Service...
+Dec 21 01:36:32 debian auditd[4846]: No plugins found, not dispatching events
+Dec 21 01:36:32 debian auditd[4846]: Init complete, auditd 4.0.2 listening for events (startup state enable)
+Dec 21 01:36:32 debian systemd[1]: Started auditd.service - Security Audit Logging Service.
+Dec 21 01:36:32 debian systemd[1]: Stopping rsyslog.service - System Logging Service...
+Dec 21 01:36:32 debian rsyslogd[4483]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4483" x-info="https://www.rsyslog.com"] exiting on signal 15.
+Dec 21 01:36:32 debian systemd[1]: rsyslog.service: Deactivated successfully.
+Dec 21 01:36:32 debian systemd[1]: Stopped rsyslog.service - System Logging Service.
+Dec 21 01:36:32 debian systemd[1]: Starting rsyslog.service - System Logging Service...
+Dec 21 01:36:32 debian rsyslogd[4853]: imuxsock: Acquired UNIX socket '/run/systemd/journal/syslog' (fd 3) from systemd.  [v8.2504.0]
+Dec 21 01:36:32 debian systemd[1]: Started rsyslog.service - System Logging Service.
+Dec 21 01:36:32 debian rsyslogd[4853]: [origin software="rsyslogd" swVersion="8.2504.0" x-pid="4853" x-info="https://www.rsyslog.com"] start
+Dec 21 01:36:35 debian kernel: [UFW AUDIT] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.1 LEN=136 TOS=0x00 PREC=0x20 TTL=64 ID=15732 DF PROTO=TCP SPT=22 DPT=18192 WINDOW=468 RES=0x00 ACK PSH URGP=0 
+Dec 21 01:36:35 debian kernel: [UFW ALLOW] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.1 LEN=136 TOS=0x00 PREC=0x20 TTL=64 ID=15732 DF PROTO=TCP SPT=22 DPT=18192 WINDOW=468 RES=0x00 ACK PSH URGP=0 
+Dec 21 01:36:35 debian kernel: [UFW AUDIT] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.1 LEN=128 TOS=0x00 PREC=0x20 TTL=64 ID=15733 DF PROTO=TCP SPT=22 DPT=18192 WINDOW=468 RES=0x00 ACK PSH URGP=0 
+Dec 21 01:36:35 debian kernel: [UFW ALLOW] IN= OUT=enp0s8 SRC=192.168.56.108 DST=192.168.56.1 LEN=128 TOS=0x00 PREC=0x20 TTL=64 ID=15733 DF PROTO=TCP SPT=22 DPT=18192 WINDOW=468 RES=0x00 ACK PSH URGP=0 
+Dec 21 01:36:35 debian sudo[5055]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'ALTER SYSTEM SET log_connections = on;'
+Dec 21 01:36:35 debian sudo[5055]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
+Dec 21 01:36:35 debian sudo[5055]: pam_unix(sudo:session): session closed for user postgres
+Dec 21 01:36:35 debian sudo[5059]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'ALTER SYSTEM SET log_disconnections = on;'
+Dec 21 01:36:35 debian sudo[5059]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
+Dec 21 01:36:35 debian sudo[5059]: pam_unix(sudo:session): session closed for user postgres
+Dec 21 01:36:35 debian sudo[5063]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'ALTER SYSTEM SET log_statement = \'all\';'
+Dec 21 01:36:35 debian sudo[5063]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
+Dec 21 01:36:35 debian sudo[5063]: pam_unix(sudo:session): session closed for user postgres
+Dec 21 01:36:35 debian sudo[5067]:     root : PWD=/root ; USER=postgres ; COMMAND=/usr/bin/psql -c 'SELECT pg_reload_conf();'
+Dec 21 01:36:35 debian sudo[5067]: pam_unix(sudo:session): session opened for user postgres(uid=101) by root(uid=0)
+Dec 21 01:36:36 debian sudo[5067]: pam_unix(sudo:session): session closed for user postgres
+Dec 21 01:36:36 debian useradd[5071]: new group: name=installer, GID=1001
+Dec 21 01:36:36 debian useradd[5071]: new user: name=installer, UID=1001, GID=1001, home=/home/installer, shell=/bin/bash, from=none
+Dec 21 01:36:36 debian sshd-session[4498]: Received disconnect from 192.168.56.1 port 18192:11: disconnected by user
+Dec 21 01:36:36 debian sshd-session[4498]: Disconnected from user root 192.168.56.1 port 18192
+Dec 21 01:36:36 debian sshd-session[4491]: pam_unix(sshd:session): session closed for user root
+Dec 21 01:36:36 debian systemd[1]: session-13.scope: Deactivated successfully.
+Dec 21 01:36:36 debian systemd[1]: session-13.scope: Consumed 2.642s CPU time, 11.7M memory peak.
+Dec 21 01:36:36 debian systemd-logind[656]: Session 13 logged out. Waiting for processes to exit.
+Dec 21 01:36:36 debian systemd-logind[656]: Removed session 13.
+Dec 21 01:36:36 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=89.109.251.22 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=46028 DF PROTO=UDP SPT=39711 DPT=123 LEN=56 
+Dec 21 01:36:36 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=89.109.251.22 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=46028 DF PROTO=UDP SPT=39711 DPT=123 LEN=56 
+Dec 23 01:01:24 debian systemd[1]: Starting apt-listchanges.service - Initialize apt-listchanges database for APT...
+Dec 23 01:01:24 debian systemd[1]: Starting dpkg-db-backup.service - Daily dpkg database backup service...
+Dec 23 01:01:24 debian systemd[1]: dpkg-db-backup.service: Deactivated successfully.
+Dec 23 01:01:24 debian systemd[1]: Finished dpkg-db-backup.service - Daily dpkg database backup service.
+Dec 23 01:01:25 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=88 TOS=0x00 PREC=0x00 TTL=64 ID=56370 DF PROTO=UDP SPT=35492 DPT=53 LEN=68 
+Dec 23 01:01:25 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=88 TOS=0x00 PREC=0x00 TTL=64 ID=56370 DF PROTO=UDP SPT=35492 DPT=53 LEN=68 
+Dec 23 01:01:30 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=fd17:625c:f037:0002:c811:8e2d:4678:0bcb DST=fd17:625c:f037:0002:0000:0000:0000:0003 LEN=108 TC=0 HOPLIMIT=64 FLOWLBL=499571 PROTO=UDP SPT=41831 DPT=53 LEN=68 
+Dec 23 01:01:30 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=fd17:625c:f037:0002:c811:8e2d:4678:0bcb DST=fd17:625c:f037:0002:0000:0000:0000:0003 LEN=108 TC=0 HOPLIMIT=64 FLOWLBL=499571 PROTO=UDP SPT=41831 DPT=53 LEN=68 
+Dec 23 01:01:31 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=88 TOS=0x00 PREC=0x00 TTL=64 ID=10838 DF PROTO=UDP SPT=58028 DPT=53 LEN=68 
+Dec 23 01:01:31 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=88 TOS=0x00 PREC=0x00 TTL=64 ID=10838 DF PROTO=UDP SPT=58028 DPT=53 LEN=68 
+Dec 23 01:01:31 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=76 TOS=0x00 PREC=0x00 TTL=64 ID=43955 DF PROTO=UDP SPT=37311 DPT=53 LEN=56 
+Dec 23 01:01:31 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=76 TOS=0x00 PREC=0x00 TTL=64 ID=43955 DF PROTO=UDP SPT=37311 DPT=53 LEN=56 
+Dec 23 01:01:31 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=76 TOS=0x00 PREC=0x00 TTL=64 ID=43956 DF PROTO=UDP SPT=37311 DPT=53 LEN=56 
+Dec 23 01:01:31 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=76 TOS=0x00 PREC=0x00 TTL=64 ID=43956 DF PROTO=UDP SPT=37311 DPT=53 LEN=56 
+Dec 23 01:01:31 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=151.101.130.132 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=29687 DF PROTO=TCP SPT=48286 DPT=443 WINDOW=64240 RES=0x00 SYN URGP=0 
+Dec 23 01:01:31 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=151.101.130.132 LEN=60 TOS=0x00 PREC=0x00 TTL=64 ID=29687 DF PROTO=TCP SPT=48286 DPT=443 WINDOW=64240 RES=0x00 SYN URGP=0 
+Dec 23 01:01:33 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=88 TOS=0x00 PREC=0x00 TTL=64 ID=47758 DF PROTO=UDP SPT=45776 DPT=53 LEN=68 
+Dec 23 01:01:33 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=88 TOS=0x00 PREC=0x00 TTL=64 ID=47758 DF PROTO=UDP SPT=45776 DPT=53 LEN=68 
+Dec 23 01:01:33 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=76 TOS=0x00 PREC=0x00 TTL=64 ID=35007 DF PROTO=UDP SPT=34569 DPT=53 LEN=56 
+Dec 23 01:01:33 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=172.18.36.1 LEN=76 TOS=0x00 PREC=0x00 TTL=64 ID=35007 DF PROTO=UDP SPT=34569 DPT=53 LEN=56 
+Dec 23 01:01:34 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=31338 DF PROTO=TCP SPT=20191 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:01:34 debian sshd-session[5271]: Accepted publickey for root from 192.168.56.1 port 20191 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:01:34 debian sshd-session[5271]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:01:34 debian systemd-logind[656]: New session 14 of user root.
+Dec 23 01:01:34 debian systemd[1]: Started session-14.scope - Session 14 of User root.
+Dec 23 01:01:34 debian sshd-session[5284]: Received disconnect from 192.168.56.1 port 20191:11: disconnected by user
+Dec 23 01:01:34 debian sshd-session[5284]: Disconnected from user root 192.168.56.1 port 20191
+Dec 23 01:01:34 debian sshd-session[5271]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:01:34 debian systemd[1]: session-14.scope: Deactivated successfully.
+Dec 23 01:01:34 debian systemd-logind[656]: Session 14 logged out. Waiting for processes to exit.
+Dec 23 01:01:34 debian systemd-logind[656]: Removed session 14.
+Dec 23 01:01:35 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=31359 DF PROTO=TCP SPT=20192 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:01:35 debian sshd-session[5338]: Accepted publickey for user from 192.168.56.1 port 20192 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:01:35 debian sshd-session[5338]: pam_unix(sshd:session): session opened for user user(uid=1000) by user(uid=0)
+Dec 23 01:01:35 debian systemd[1]: Created slice user-1000.slice - User Slice of UID 1000.
+Dec 23 01:01:35 debian systemd[1]: Starting user-runtime-dir@1000.service - User Runtime Directory /run/user/1000...
+Dec 23 01:01:35 debian systemd-logind[656]: New session 15 of user user.
+Dec 23 01:01:36 debian systemd[1]: Finished user-runtime-dir@1000.service - User Runtime Directory /run/user/1000.
+Dec 23 01:01:36 debian systemd[1]: Starting user@1000.service - User Manager for UID 1000...
+Dec 23 01:01:36 debian (systemd)[5352]: pam_unix(systemd-user:session): session opened for user user(uid=1000) by user(uid=0)
+Dec 23 01:01:36 debian systemd-logind[656]: New session 16 of user user.
+Dec 23 01:01:36 debian systemd[5352]: Queued start job for default target default.target.
+Dec 23 01:01:36 debian systemd[5352]: Created slice app.slice - User Application Slice.
+Dec 23 01:01:36 debian systemd[5352]: Reached target paths.target - Paths.
+Dec 23 01:01:36 debian systemd[5352]: Reached target timers.target - Timers.
+Dec 23 01:01:36 debian systemd[5352]: Starting dbus.socket - D-Bus User Message Bus Socket...
+Dec 23 01:01:36 debian systemd[5352]: Starting ssh-agent.socket - OpenSSH Agent socket...
+Dec 23 01:01:36 debian systemd[5352]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+Dec 23 01:01:36 debian systemd[5352]: Listening on ssh-agent.socket - OpenSSH Agent socket.
+Dec 23 01:01:36 debian systemd[5352]: Reached target sockets.target - Sockets.
+Dec 23 01:01:36 debian systemd[5352]: Reached target basic.target - Basic System.
+Dec 23 01:01:36 debian systemd[1]: Started user@1000.service - User Manager for UID 1000.
+Dec 23 01:01:36 debian systemd[5352]: Started mpris-proxy.service - Bluetooth mpris proxy.
+Dec 23 01:01:36 debian systemd[5352]: Reached target default.target - Main User Target.
+Dec 23 01:01:36 debian systemd[5352]: Startup finished in 251ms.
+Dec 23 01:01:36 debian systemd[1]: Started session-15.scope - Session 15 of User user.
+Dec 23 01:01:36 debian systemd[5352]: Created slice session.slice - User Core Session Slice.
+Dec 23 01:01:36 debian systemd[5352]: Starting dbus.service - D-Bus User Message Bus...
+Dec 23 01:01:36 debian systemd[5352]: Started dbus.service - D-Bus User Message Bus.
+Dec 23 01:01:41 debian systemctl[5578]: Removed '/etc/systemd/system/timers.target.wants/apt-listchanges.timer'.
+Dec 23 01:01:41 debian systemd[1]: Reload requested from client PID 5578 ('systemctl') (unit apt-listchanges.service)...
+Dec 23 01:01:41 debian systemd[1]: Reloading...
+Dec 23 01:01:41 debian systemd-ssh-generator[5609]: Failed to query local AF_VSOCK CID: Cannot assign requested address
+Dec 23 01:01:41 debian (sd-exec-[5598]: /usr/lib/systemd/system-generators/systemd-ssh-generator failed with exit status 1.
+Dec 23 01:01:41 debian systemd[1]: Reloading finished in 376 ms.
+Dec 23 01:01:41 debian systemd[1]: apt-listchanges.timer: Deactivated successfully.
+Dec 23 01:01:41 debian systemd[1]: Stopped apt-listchanges.timer - Try hourly to initialize apt-listchanges database for APT.
+Dec 23 01:01:41 debian systemd[1]: apt-listchanges.service: Deactivated successfully.
+Dec 23 01:01:41 debian systemd[1]: Finished apt-listchanges.service - Initialize apt-listchanges database for APT.
+Dec 23 01:01:41 debian systemd[1]: apt-listchanges.service: Consumed 9.547s CPU time, 30.4M memory peak.
+Dec 23 01:01:56 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=31756 DF PROTO=TCP SPT=18598 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:01:56 debian sshd-session[5623]: Accepted publickey for root from 192.168.56.1 port 18598 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:01:56 debian sshd-session[5623]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:01:56 debian systemd-logind[656]: New session 17 of user root.
+Dec 23 01:01:56 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=89.109.251.22 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=52162 DF PROTO=UDP SPT=41561 DPT=123 LEN=56 
+Dec 23 01:01:56 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=89.109.251.22 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=52162 DF PROTO=UDP SPT=41561 DPT=123 LEN=56 
+Dec 23 01:01:56 debian systemd[1]: Started session-17.scope - Session 17 of User root.
+Dec 23 01:02:07 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=32094 DF PROTO=TCP SPT=15135 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:02:07 debian sshd-session[5640]: Accepted publickey for root from 192.168.56.1 port 15135 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:02:07 debian sshd-session[5640]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:02:07 debian systemd-logind[656]: New session 18 of user root.
+Dec 23 01:02:07 debian systemd[1]: Started session-18.scope - Session 18 of User root.
+Dec 23 01:02:16 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=32333 DF PROTO=TCP SPT=50838 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:02:16 debian sshd-session[5655]: Accepted publickey for installer from 192.168.56.1 port 50838 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:02:16 debian sshd-session[5655]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:02:16 debian systemd[1]: Created slice user-1001.slice - User Slice of UID 1001.
+Dec 23 01:02:16 debian systemd[1]: Starting user-runtime-dir@1001.service - User Runtime Directory /run/user/1001...
+Dec 23 01:02:16 debian systemd-logind[656]: New session 19 of user installer.
+Dec 23 01:02:16 debian systemd[1]: Finished user-runtime-dir@1001.service - User Runtime Directory /run/user/1001.
+Dec 23 01:02:16 debian systemd[1]: Starting user@1001.service - User Manager for UID 1001...
+Dec 23 01:02:17 debian (systemd)[5660]: pam_unix(systemd-user:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:02:17 debian systemd-logind[656]: New session 20 of user installer.
+Dec 23 01:02:17 debian systemd[5660]: Queued start job for default target default.target.
+Dec 23 01:02:17 debian systemd[5660]: Created slice app.slice - User Application Slice.
+Dec 23 01:02:17 debian systemd[5660]: Reached target paths.target - Paths.
+Dec 23 01:02:17 debian systemd[5660]: Reached target timers.target - Timers.
+Dec 23 01:02:17 debian systemd[5660]: Starting dbus.socket - D-Bus User Message Bus Socket...
+Dec 23 01:02:17 debian systemd[5660]: Starting ssh-agent.socket - OpenSSH Agent socket...
+Dec 23 01:02:17 debian systemd[5660]: Listening on dbus.socket - D-Bus User Message Bus Socket.
+Dec 23 01:02:17 debian systemd[5660]: Listening on ssh-agent.socket - OpenSSH Agent socket.
+Dec 23 01:02:17 debian systemd[5660]: Reached target sockets.target - Sockets.
+Dec 23 01:02:17 debian systemd[5660]: Reached target basic.target - Basic System.
+Dec 23 01:02:17 debian systemd[1]: Started user@1001.service - User Manager for UID 1001.
+Dec 23 01:02:17 debian systemd[5660]: Started mpris-proxy.service - Bluetooth mpris proxy.
+Dec 23 01:02:17 debian systemd[5660]: Reached target default.target - Main User Target.
+Dec 23 01:02:17 debian systemd[5660]: Startup finished in 251ms.
+Dec 23 01:02:17 debian systemd[1]: Started session-19.scope - Session 19 of User installer.
+Dec 23 01:02:17 debian systemd[5660]: Created slice session.slice - User Core Session Slice.
+Dec 23 01:02:17 debian systemd[5660]: Starting dbus.service - D-Bus User Message Bus...
+Dec 23 01:02:17 debian systemd[5660]: Started dbus.service - D-Bus User Message Bus.
+Dec 23 01:02:35 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=32604 DF PROTO=TCP SPT=17336 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:02:35 debian sshd-session[5692]: Accepted publickey for installer from 192.168.56.1 port 17336 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:02:35 debian sshd-session[5692]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:02:35 debian systemd-logind[656]: New session 21 of user installer.
+Dec 23 01:02:35 debian systemd[1]: Started session-21.scope - Session 21 of User installer.
+Dec 23 01:02:45 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=32868 DF PROTO=TCP SPT=46653 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:02:45 debian sshd-session[5709]: Accepted publickey for installer from 192.168.56.1 port 46653 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:02:45 debian sshd-session[5709]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:02:45 debian systemd-logind[656]: New session 22 of user installer.
+Dec 23 01:02:45 debian systemd[1]: Started session-22.scope - Session 22 of User installer.
+Dec 23 01:02:50 debian anacron[642]: Job `cron.weekly' started
+Dec 23 01:02:50 debian anacron[5727]: Updated timestamp for job `cron.weekly' to 2026-12-23
+Dec 23 01:02:50 debian anacron[642]: Job `cron.weekly' terminated
+Dec 23 01:02:50 debian anacron[642]: Job `cron.monthly' started
+Dec 23 01:02:50 debian anacron[5733]: Updated timestamp for job `cron.monthly' to 2026-12-23
+Dec 23 01:02:50 debian anacron[642]: Job `cron.monthly' terminated
+Dec 23 01:02:50 debian anacron[642]: Job `cron.yearly' started
+Dec 23 01:02:50 debian anacron[5738]: Updated timestamp for job `cron.yearly' to 2026-12-23
+Dec 23 01:02:50 debian anacron[642]: Job `cron.yearly' terminated
+Dec 23 01:02:50 debian anacron[642]: Normal exit (4 jobs run)
+Dec 23 01:02:50 debian systemd[1]: anacron.service: Deactivated successfully.
+Dec 23 01:02:51 debian crontab[5755]: (installer) LIST (installer)
+Dec 23 01:02:52 debian crontab[5761]: (installer) LIST (installer)
+Dec 23 01:02:52 debian crontab[5760]: (installer) REPLACE (installer)
+Dec 23 01:02:53 debian crontab[5762]: (installer) LIST (installer)
+Dec 23 01:02:56 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=33185 DF PROTO=TCP SPT=2958 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:02:56 debian sshd-session[5764]: Accepted publickey for installer from 192.168.56.1 port 2958 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:02:56 debian sshd-session[5764]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:02:56 debian systemd-logind[656]: New session 23 of user installer.
+Dec 23 01:02:56 debian systemd[1]: Started session-23.scope - Session 23 of User installer.
+Dec 23 01:03:01 debian kernel: [UFW AUDIT] IN= OUT=enp0s3 SRC=10.0.2.15 DST=89.109.251.22 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=60709 DF PROTO=UDP SPT=53527 DPT=123 LEN=56 
+Dec 23 01:03:01 debian kernel: [UFW ALLOW] IN= OUT=enp0s3 SRC=10.0.2.15 DST=89.109.251.22 LEN=76 TOS=0x18 PREC=0xA0 TTL=64 ID=60709 DF PROTO=UDP SPT=53527 DPT=123 LEN=56 
+Dec 23 01:03:02 debian sudo[5779]: installer : TTY=pts/6 ; PWD=/home/installer ; USER=root ; COMMAND=/usr/local/bin/lab6-diag.sh
+Dec 23 01:03:02 debian sudo[5779]: pam_unix(sudo:session): session opened for user root(uid=0) by installer(uid=1001)
+Dec 23 01:03:02 debian sudo[5779]: pam_unix(sudo:session): session closed for user root
+Dec 23 01:03:05 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=33389 DF PROTO=TCP SPT=2959 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:03:05 debian sshd-session[5785]: Accepted publickey for installer from 192.168.56.1 port 2959 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:03:05 debian sshd-session[5785]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:03:05 debian systemd-logind[656]: New session 24 of user installer.
+Dec 23 01:03:05 debian systemd[1]: Started session-24.scope - Session 24 of User installer.
+Dec 23 01:03:11 debian sudo[5800]: installer : TTY=pts/7 ; PWD=/home/installer ; USER=root ; COMMAND=/usr/local/bin/lab6-diag.sh
+Dec 23 01:03:11 debian sudo[5800]: pam_unix(sudo:session): session opened for user root(uid=0) by installer(uid=1001)
+Dec 23 01:03:11 debian sudo[5800]: pam_unix(sudo:session): session closed for user root
+Dec 23 01:03:26 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=33692 DF PROTO=TCP SPT=53396 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:03:27 debian sshd-session[5812]: Accepted publickey for installer from 192.168.56.1 port 53396 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:03:27 debian sshd-session[5812]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:03:27 debian systemd-logind[656]: New session 25 of user installer.
+Dec 23 01:03:27 debian systemd[1]: Started session-25.scope - Session 25 of User installer.
+Dec 23 01:03:37 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=33970 DF PROTO=TCP SPT=53398 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:03:37 debian sshd-session[5829]: Accepted publickey for installer from 192.168.56.1 port 53398 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:03:37 debian sshd-session[5829]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:03:37 debian systemd-logind[656]: New session 26 of user installer.
+Dec 23 01:03:37 debian systemd[1]: Started session-26.scope - Session 26 of User installer.
+Dec 23 01:03:43 debian sudo[5843]: installer : TTY=pts/9 ; PWD=/home/installer ; USER=root ; COMMAND=/usr/local/bin/lab6-diag.sh
+Dec 23 01:03:43 debian sudo[5843]: pam_unix(sudo:session): session opened for user root(uid=0) by installer(uid=1001)
+Dec 23 01:03:43 debian sudo[5843]: pam_unix(sudo:session): session closed for user root
+Dec 23 01:03:46 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=34231 DF PROTO=TCP SPT=30781 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:03:46 debian sshd-session[5849]: Accepted publickey for installer from 192.168.56.1 port 30781 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:03:46 debian sshd-session[5849]: pam_unix(sshd:session): session opened for user installer(uid=1001) by installer(uid=0)
+Dec 23 01:03:46 debian systemd-logind[656]: New session 27 of user installer.
+Dec 23 01:03:46 debian systemd[1]: Started session-27.scope - Session 27 of User installer.
+Dec 23 01:03:53 debian sudo[5864]: installer : TTY=pts/10 ; PWD=/home/installer ; USER=root ; COMMAND=/usr/local/bin/lab6-diag.sh
+Dec 23 01:03:53 debian sudo[5864]: pam_unix(sudo:session): session opened for user root(uid=0) by installer(uid=1001)
+Dec 23 01:03:53 debian sudo[5864]: pam_unix(sudo:session): session closed for user root
+Dec 23 01:04:07 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=34503 DF PROTO=TCP SPT=47392 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:04:07 debian sshd-session[5876]: Accepted publickey for root from 192.168.56.1 port 47392 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:07 debian sshd-session[5876]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:07 debian systemd-logind[656]: New session 28 of user root.
+Dec 23 01:04:07 debian systemd[1]: Started session-28.scope - Session 28 of User root.
+Dec 23 01:04:07 debian sshd-session[5883]: Received disconnect from 192.168.56.1 port 47392:11: disconnected by user
+Dec 23 01:04:07 debian sshd-session[5883]: Disconnected from user root 192.168.56.1 port 47392
+Dec 23 01:04:07 debian sshd-session[5876]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:07 debian systemd[1]: session-28.scope: Deactivated successfully.
+Dec 23 01:04:07 debian systemd-logind[656]: Session 28 logged out. Waiting for processes to exit.
+Dec 23 01:04:07 debian systemd-logind[656]: Removed session 28.
+Dec 23 01:04:07 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=34524 DF PROTO=TCP SPT=47393 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:04:07 debian sshd-session[5889]: Accepted publickey for root from 192.168.56.1 port 47393 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:07 debian sshd-session[5889]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:08 debian systemd-logind[656]: New session 29 of user root.
+Dec 23 01:04:08 debian systemd[1]: Started session-29.scope - Session 29 of User root.
+Dec 23 01:04:08 debian sshd-session[5896]: Received disconnect from 192.168.56.1 port 47393:11: disconnected by user
+Dec 23 01:04:08 debian sshd-session[5896]: Disconnected from user root 192.168.56.1 port 47393
+Dec 23 01:04:08 debian sshd-session[5889]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:08 debian systemd[1]: session-29.scope: Deactivated successfully.
+Dec 23 01:04:08 debian systemd-logind[656]: Session 29 logged out. Waiting for processes to exit.
+Dec 23 01:04:08 debian systemd-logind[656]: Removed session 29.
+Dec 23 01:04:08 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=34557 DF PROTO=TCP SPT=47394 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:04:08 debian sshd-session[5899]: Accepted publickey for root from 192.168.56.1 port 47394 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:08 debian sshd-session[5899]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:08 debian systemd-logind[656]: New session 30 of user root.
+Dec 23 01:04:08 debian systemd[1]: Started session-30.scope - Session 30 of User root.
+Dec 23 01:04:08 debian sshd-session[5907]: Received disconnect from 192.168.56.1 port 47394:11: disconnected by user
+Dec 23 01:04:08 debian sshd-session[5907]: Disconnected from user root 192.168.56.1 port 47394
+Dec 23 01:04:08 debian sshd-session[5899]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:08 debian systemd[1]: session-30.scope: Deactivated successfully.
+Dec 23 01:04:08 debian systemd-logind[656]: Session 30 logged out. Waiting for processes to exit.
+Dec 23 01:04:08 debian systemd-logind[656]: Removed session 30.
+Dec 23 01:04:08 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=34593 DF PROTO=TCP SPT=47395 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:04:08 debian sshd-session[5910]: Accepted publickey for root from 192.168.56.1 port 47395 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:08 debian sshd-session[5910]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:08 debian systemd-logind[656]: New session 31 of user root.
+Dec 23 01:04:08 debian systemd[1]: Started session-31.scope - Session 31 of User root.
+Dec 23 01:04:08 debian sshd-session[5917]: Received disconnect from 192.168.56.1 port 47395:11: disconnected by user
+Dec 23 01:04:08 debian sshd-session[5917]: Disconnected from user root 192.168.56.1 port 47395
+Dec 23 01:04:08 debian sshd-session[5910]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:08 debian systemd[1]: session-31.scope: Deactivated successfully.
+Dec 23 01:04:08 debian systemd-logind[656]: Session 31 logged out. Waiting for processes to exit.
+Dec 23 01:04:08 debian systemd-logind[656]: Removed session 31.
+Dec 23 01:04:08 debian kernel: [UFW AUDIT] IN=enp0s8 OUT= MAC=08:00:27:ba:b1:34:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.108 LEN=60 TOS=0x00 PREC=0x00 TTL=128 ID=34625 DF PROTO=TCP SPT=47396 DPT=22 WINDOW=65535 RES=0x00 SYN URGP=0 
+Dec 23 01:04:08 debian sshd-session[5920]: Accepted publickey for root from 192.168.56.1 port 47396 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:08 debian sshd-session[5920]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:08 debian systemd-logind[656]: New session 32 of user root.
+Dec 23 01:04:08 debian systemd[1]: Started session-32.scope - Session 32 of User root.
+Dec 23 01:04:08 debian sshd-session[5927]: Received disconnect from 192.168.56.1 port 47396:11: disconnected by user
+Dec 23 01:04:08 debian sshd-session[5927]: Disconnected from user root 192.168.56.1 port 47396
+Dec 23 01:04:08 debian sshd-session[5920]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:08 debian systemd[1]: session-32.scope: Deactivated successfully.
+Dec 23 01:04:08 debian systemd-logind[656]: Session 32 logged out. Waiting for processes to exit.
+Dec 23 01:04:08 debian systemd-logind[656]: Removed session 32.
+Dec 23 01:04:09 debian sshd-session[5930]: Accepted publickey for root from 192.168.56.1 port 47397 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:09 debian sshd-session[5930]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:09 debian systemd-logind[656]: New session 33 of user root.
+Dec 23 01:04:09 debian systemd[1]: Started session-33.scope - Session 33 of User root.
+Dec 23 01:04:09 debian sshd-session[5937]: Received disconnect from 192.168.56.1 port 47397:11: disconnected by user
+Dec 23 01:04:09 debian sshd-session[5937]: Disconnected from user root 192.168.56.1 port 47397
+Dec 23 01:04:09 debian sshd-session[5930]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:09 debian systemd[1]: session-33.scope: Deactivated successfully.
+Dec 23 01:04:09 debian systemd-logind[656]: Session 33 logged out. Waiting for processes to exit.
+Dec 23 01:04:09 debian systemd-logind[656]: Removed session 33.
+Dec 23 01:04:09 debian sshd-session[5940]: Accepted publickey for root from 192.168.56.1 port 18647 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:09 debian sshd-session[5940]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:09 debian systemd-logind[656]: New session 34 of user root.
+Dec 23 01:04:09 debian systemd[1]: Started session-34.scope - Session 34 of User root.
+Dec 23 01:04:09 debian sshd-session[5947]: Received disconnect from 192.168.56.1 port 18647:11: disconnected by user
+Dec 23 01:04:09 debian sshd-session[5947]: Disconnected from user root 192.168.56.1 port 18647
+Dec 23 01:04:09 debian sshd-session[5940]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:09 debian systemd[1]: session-34.scope: Deactivated successfully.
+Dec 23 01:04:09 debian systemd-logind[656]: Session 34 logged out. Waiting for processes to exit.
+Dec 23 01:04:09 debian systemd-logind[656]: Removed session 34.
+Dec 23 01:04:09 debian sshd-session[5950]: Accepted publickey for root from 192.168.56.1 port 1829 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:09 debian sshd-session[5950]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:09 debian systemd-logind[656]: New session 35 of user root.
+Dec 23 01:04:09 debian systemd[1]: Started session-35.scope - Session 35 of User root.
+Dec 23 01:04:09 debian sshd-session[5958]: Received disconnect from 192.168.56.1 port 1829:11: disconnected by user
+Dec 23 01:04:09 debian sshd-session[5958]: Disconnected from user root 192.168.56.1 port 1829
+Dec 23 01:04:09 debian sshd-session[5950]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:09 debian systemd[1]: session-35.scope: Deactivated successfully.
+Dec 23 01:04:09 debian systemd-logind[656]: Session 35 logged out. Waiting for processes to exit.
+Dec 23 01:04:09 debian systemd-logind[656]: Removed session 35.
+Dec 23 01:04:10 debian sshd-session[5961]: Accepted publickey for root from 192.168.56.1 port 1830 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:10 debian sshd-session[5961]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:10 debian systemd-logind[656]: New session 36 of user root.
+Dec 23 01:04:10 debian systemd[1]: Started session-36.scope - Session 36 of User root.
+Dec 23 01:04:10 debian sshd-session[5968]: Received disconnect from 192.168.56.1 port 1830:11: disconnected by user
+Dec 23 01:04:10 debian sshd-session[5968]: Disconnected from user root 192.168.56.1 port 1830
+Dec 23 01:04:10 debian sshd-session[5961]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:10 debian systemd[1]: session-36.scope: Deactivated successfully.
+Dec 23 01:04:10 debian systemd-logind[656]: Session 36 logged out. Waiting for processes to exit.
+Dec 23 01:04:10 debian systemd-logind[656]: Removed session 36.
+Dec 23 01:04:10 debian sshd-session[5971]: Accepted publickey for root from 192.168.56.1 port 1832 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:10 debian sshd-session[5971]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:10 debian systemd-logind[656]: New session 37 of user root.
+Dec 23 01:04:10 debian systemd[1]: Started session-37.scope - Session 37 of User root.
+Dec 23 01:04:10 debian sshd-session[5978]: Received disconnect from 192.168.56.1 port 1832:11: disconnected by user
+Dec 23 01:04:10 debian sshd-session[5978]: Disconnected from user root 192.168.56.1 port 1832
+Dec 23 01:04:10 debian sshd-session[5971]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:10 debian systemd[1]: session-37.scope: Deactivated successfully.
+Dec 23 01:04:10 debian systemd-logind[656]: Session 37 logged out. Waiting for processes to exit.
+Dec 23 01:04:10 debian systemd-logind[656]: Removed session 37.
+Dec 23 01:04:10 debian sshd-session[5981]: Accepted publickey for root from 192.168.56.1 port 1833 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:10 debian sshd-session[5981]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:10 debian systemd-logind[656]: New session 38 of user root.
+Dec 23 01:04:10 debian systemd[1]: Started session-38.scope - Session 38 of User root.
+Dec 23 01:04:10 debian sshd-session[5988]: Received disconnect from 192.168.56.1 port 1833:11: disconnected by user
+Dec 23 01:04:10 debian sshd-session[5988]: Disconnected from user root 192.168.56.1 port 1833
+Dec 23 01:04:10 debian sshd-session[5981]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:10 debian systemd[1]: session-38.scope: Deactivated successfully.
+Dec 23 01:04:10 debian systemd-logind[656]: Session 38 logged out. Waiting for processes to exit.
+Dec 23 01:04:10 debian systemd-logind[656]: Removed session 38.
+Dec 23 01:04:11 debian sshd-session[5991]: Accepted publickey for root from 192.168.56.1 port 1834 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:11 debian sshd-session[5991]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:11 debian systemd-logind[656]: New session 39 of user root.
+Dec 23 01:04:11 debian systemd[1]: Started session-39.scope - Session 39 of User root.
+Dec 23 01:04:11 debian sshd-session[5998]: Received disconnect from 192.168.56.1 port 1834:11: disconnected by user
+Dec 23 01:04:11 debian sshd-session[5998]: Disconnected from user root 192.168.56.1 port 1834
+Dec 23 01:04:11 debian sshd-session[5991]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:11 debian systemd[1]: session-39.scope: Deactivated successfully.
+Dec 23 01:04:11 debian systemd-logind[656]: Session 39 logged out. Waiting for processes to exit.
+Dec 23 01:04:11 debian systemd-logind[656]: Removed session 39.
+Dec 23 01:04:11 debian sshd-session[6001]: Accepted publickey for root from 192.168.56.1 port 1835 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:11 debian sshd-session[6001]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:11 debian systemd-logind[656]: New session 40 of user root.
+Dec 23 01:04:11 debian systemd[1]: Started session-40.scope - Session 40 of User root.
+Dec 23 01:04:11 debian sshd-session[6008]: Received disconnect from 192.168.56.1 port 1835:11: disconnected by user
+Dec 23 01:04:11 debian sshd-session[6008]: Disconnected from user root 192.168.56.1 port 1835
+Dec 23 01:04:11 debian sshd-session[6001]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:11 debian systemd[1]: session-40.scope: Deactivated successfully.
+Dec 23 01:04:11 debian systemd-logind[656]: Session 40 logged out. Waiting for processes to exit.
+Dec 23 01:04:11 debian systemd-logind[656]: Removed session 40.
+Dec 23 01:04:11 debian sshd-session[6011]: Accepted publickey for root from 192.168.56.1 port 1836 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:11 debian sshd-session[6011]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:11 debian systemd-logind[656]: New session 41 of user root.
+Dec 23 01:04:11 debian systemd[1]: Started session-41.scope - Session 41 of User root.
+Dec 23 01:04:11 debian sshd-session[6018]: Received disconnect from 192.168.56.1 port 1836:11: disconnected by user
+Dec 23 01:04:11 debian sshd-session[6018]: Disconnected from user root 192.168.56.1 port 1836
+Dec 23 01:04:11 debian sshd-session[6011]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:11 debian systemd[1]: session-41.scope: Deactivated successfully.
+Dec 23 01:04:11 debian systemd-logind[656]: Session 41 logged out. Waiting for processes to exit.
+Dec 23 01:04:11 debian systemd-logind[656]: Removed session 41.
+Dec 23 01:04:11 debian sshd-session[6021]: Accepted publickey for root from 192.168.56.1 port 1837 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:11 debian sshd-session[6021]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:11 debian systemd-logind[656]: New session 42 of user root.
+Dec 23 01:04:12 debian systemd[1]: Started session-42.scope - Session 42 of User root.
+Dec 23 01:04:12 debian sshd-session[6028]: Received disconnect from 192.168.56.1 port 1837:11: disconnected by user
+Dec 23 01:04:12 debian sshd-session[6028]: Disconnected from user root 192.168.56.1 port 1837
+Dec 23 01:04:12 debian sshd-session[6021]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:12 debian systemd[1]: session-42.scope: Deactivated successfully.
+Dec 23 01:04:12 debian systemd-logind[656]: Session 42 logged out. Waiting for processes to exit.
+Dec 23 01:04:12 debian systemd-logind[656]: Removed session 42.
+Dec 23 01:04:12 debian sshd-session[6031]: Accepted publickey for root from 192.168.56.1 port 1838 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:12 debian sshd-session[6031]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:12 debian systemd-logind[656]: New session 43 of user root.
+Dec 23 01:04:12 debian systemd[1]: Started session-43.scope - Session 43 of User root.
+Dec 23 01:04:12 debian sshd-session[6038]: Received disconnect from 192.168.56.1 port 1838:11: disconnected by user
+Dec 23 01:04:12 debian sshd-session[6038]: Disconnected from user root 192.168.56.1 port 1838
+Dec 23 01:04:12 debian sshd-session[6031]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:12 debian systemd[1]: session-43.scope: Deactivated successfully.
+Dec 23 01:04:12 debian systemd-logind[656]: Session 43 logged out. Waiting for processes to exit.
+Dec 23 01:04:12 debian systemd-logind[656]: Removed session 43.
+Dec 23 01:04:12 debian sshd-session[6041]: Accepted publickey for root from 192.168.56.1 port 1839 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:12 debian sshd-session[6041]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:12 debian systemd-logind[656]: New session 44 of user root.
+Dec 23 01:04:12 debian systemd[1]: Started session-44.scope - Session 44 of User root.
+Dec 23 01:04:12 debian sshd-session[6048]: Received disconnect from 192.168.56.1 port 1839:11: disconnected by user
+Dec 23 01:04:12 debian sshd-session[6048]: Disconnected from user root 192.168.56.1 port 1839
+Dec 23 01:04:12 debian sshd-session[6041]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:12 debian systemd[1]: session-44.scope: Deactivated successfully.
+Dec 23 01:04:12 debian systemd-logind[656]: Session 44 logged out. Waiting for processes to exit.
+Dec 23 01:04:12 debian systemd-logind[656]: Removed session 44.
+Dec 23 01:04:12 debian sshd-session[6051]: Accepted publickey for root from 192.168.56.1 port 1840 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:12 debian sshd-session[6051]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:12 debian systemd-logind[656]: New session 45 of user root.
+Dec 23 01:04:12 debian systemd[1]: Started session-45.scope - Session 45 of User root.
+Dec 23 01:04:13 debian sshd-session[6058]: Received disconnect from 192.168.56.1 port 1840:11: disconnected by user
+Dec 23 01:04:13 debian sshd-session[6058]: Disconnected from user root 192.168.56.1 port 1840
+Dec 23 01:04:13 debian sshd-session[6051]: pam_unix(sshd:session): session closed for user root
+Dec 23 01:04:13 debian systemd[1]: session-45.scope: Deactivated successfully.
+Dec 23 01:04:13 debian systemd-logind[656]: Session 45 logged out. Waiting for processes to exit.
+Dec 23 01:04:13 debian systemd-logind[656]: Removed session 45.
+Dec 23 01:04:13 debian sshd-session[6061]: Accepted publickey for root from 192.168.56.1 port 1841 ssh2: ED25519 SHA256:oglEQRvjP+HxbRiI4EFK7sB+6hmOJhSCNu+Dlt0wMQE
+Dec 23 01:04:13 debian sshd-session[6061]: pam_unix(sshd:session): session opened for user root(uid=0) by root(uid=0)
+Dec 23 01:04:13 debian systemd-logind[656]: New session 46 of user root.
+Dec 23 01:04:13 debian systemd[1]: Started session-46.scope - Session 46 of User root.
