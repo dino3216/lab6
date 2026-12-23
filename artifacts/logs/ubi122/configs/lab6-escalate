@@ -1,1 +1,1 @@
-installer ALL=(root) NOPASSWD: /usr/local/bin/lab6-diag.sh
+developer ALL=(root) NOPASSWD: /usr/local/bin/lab6-diag.sh

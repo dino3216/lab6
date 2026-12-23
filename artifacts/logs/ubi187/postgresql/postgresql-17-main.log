@@ -1,2 +1,0 @@
-2026-12-23 01:05:58.344 EST [4438] LOG:  checkpoint starting: time
-2026-12-23 01:06:04.691 EST [4438] LOG:  checkpoint complete: wrote 45 buffers (0.3%); 0 WAL file(s) added, 0 removed, 0 recycled; write=6.306 s, sync=0.017 s, total=6.348 s; sync files=11, longest=0.004 s, average=0.002 s; distance=269 kB, estimate=269 kB; lsn=0/1544378, redo lsn=0/15442E8
